@@ -1,0 +1,182 @@
+[
+  {
+    "name": ".github",
+    "group": "Foundation",
+    "description": "Organization profile, shared policies and PR templates",
+    "status": "foundation-proposed"
+  },
+  {
+    "name": "science",
+    "group": "Foundation",
+    "description": "Canonical governance, catalog, decisions and standards",
+    "status": "foundation-proposed"
+  },
+  {
+    "name": "core",
+    "group": "Foundation",
+    "description": "Shared concept schemas, validators and reproducibility utilities",
+    "status": "foundation-proposed"
+  },
+  {
+    "name": "mathematics",
+    "group": "Foundation",
+    "description": "Mathematical theory, proofs and executable examples",
+    "status": "foundation-proposed"
+  },
+  {
+    "name": "physics",
+    "group": "Foundation",
+    "description": "Physical science theory and safe virtual models",
+    "status": "foundation-proposed"
+  },
+  {
+    "name": "chemistry",
+    "group": "Fundamental Sciences",
+    "description": "Conceptual chemistry, properties and safe virtual models",
+    "status": "reserved"
+  },
+  {
+    "name": "biology",
+    "group": "Fundamental Sciences",
+    "description": "Biological concepts and educational public datasets",
+    "status": "reserved"
+  },
+  {
+    "name": "statistics",
+    "group": "Fundamental Sciences",
+    "description": "Probability, descriptive statistics and inference",
+    "status": "reserved"
+  },
+  {
+    "name": "computer-science",
+    "group": "Fundamental Sciences",
+    "description": "Algorithms, data structures and computational theory",
+    "status": "reserved"
+  },
+  {
+    "name": "astronomy",
+    "group": "Fundamental Sciences",
+    "description": "Observational astronomy and astrophysical concepts",
+    "status": "reserved"
+  },
+  {
+    "name": "earth-science",
+    "group": "Fundamental Sciences",
+    "description": "Geology, climate and Earth systems",
+    "status": "reserved"
+  },
+  {
+    "name": "artificial-intelligence",
+    "group": "Applied & Advanced Sciences",
+    "description": "Machine learning, educational models and evaluation",
+    "status": "reserved"
+  },
+  {
+    "name": "robotics",
+    "group": "Applied & Advanced Sciences",
+    "description": "Virtual robotics, kinematics and control concepts",
+    "status": "reserved"
+  },
+  {
+    "name": "quantum",
+    "group": "Applied & Advanced Sciences",
+    "description": "Quantum theory and educational computing",
+    "status": "reserved"
+  },
+  {
+    "name": "engineering",
+    "group": "Applied & Advanced Sciences",
+    "description": "General engineering principles and modeling",
+    "status": "reserved"
+  },
+  {
+    "name": "energy",
+    "group": "Applied & Advanced Sciences",
+    "description": "Energy systems, efficiency and sustainability",
+    "status": "reserved"
+  },
+  {
+    "name": "materials-science",
+    "group": "Applied & Advanced Sciences",
+    "description": "Material properties and conceptual models",
+    "status": "reserved"
+  },
+  {
+    "name": "neuroscience",
+    "group": "Applied & Advanced Sciences",
+    "description": "Neuroscience education and safe computational models",
+    "status": "reserved"
+  },
+  {
+    "name": "aerospace",
+    "group": "Applied & Advanced Sciences",
+    "description": "Civil aerospace education and astronomy-related models",
+    "status": "reserved"
+  },
+  {
+    "name": "simulation",
+    "group": "Research & Infrastructure",
+    "description": "Shared bounded simulation interfaces",
+    "status": "reserved"
+  },
+  {
+    "name": "datasets",
+    "group": "Research & Infrastructure",
+    "description": "Licensed dataset manifests and provenance",
+    "status": "reserved"
+  },
+  {
+    "name": "research",
+    "group": "Research & Infrastructure",
+    "description": "Reproducible research records",
+    "status": "reserved"
+  },
+  {
+    "name": "validation",
+    "group": "Research & Infrastructure",
+    "description": "Cross-domain validation protocols",
+    "status": "reserved"
+  },
+  {
+    "name": "benchmarks",
+    "group": "Research & Infrastructure",
+    "description": "Versioned benchmark cases and tolerances",
+    "status": "reserved"
+  },
+  {
+    "name": "knowledge-graph",
+    "group": "Research & Infrastructure",
+    "description": "Concept identifiers, prerequisites and discovery",
+    "status": "reserved"
+  },
+  {
+    "name": "agents",
+    "group": "Research & Infrastructure",
+    "description": "Scoped AI-assisted research workflows",
+    "status": "reserved"
+  },
+  {
+    "name": "mcp",
+    "group": "Research & Infrastructure",
+    "description": "Read-only knowledge gateway and bounded computations",
+    "status": "reserved"
+  },
+  {
+    "name": "api",
+    "group": "Research & Infrastructure",
+    "description": "Versioned scientific interfaces",
+    "status": "reserved"
+  },
+  {
+    "name": "web",
+    "group": "Research & Infrastructure",
+    "description": "Accessible public learning platform",
+    "status": "reserved"
+  },
+  {
+    "name": "visualization",
+    "group": "Research & Infrastructure",
+    "description": "Reusable scientific graphics and accessibility",
+    "status": "reserved"
+  }
+]
