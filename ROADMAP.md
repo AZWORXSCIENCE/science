@@ -104,3 +104,7 @@ The historical hold notes above precede the founder's subsequent scoped authoriz
 [Post-merge engineering checkpoint](evidence/mission-05-06-post-merge.md): Mathematics, Physics and Science verified at final main revisions; both domain main CI runs passed. Human scientific review and rights checks are deferred on founder instruction, not completed or waived. No license grants or promotion of validation levels.
 
 [Chemistry activation proposal](proposals/mission-07-chemistry.md) and [proposed research handoff](proposals/mission-07-chemistry-research.md) define a safe six-concept draft scope. Core currently supports Mathematics and Physics only. Chemistry stays reserved pending explicit activation approval and reviewed Core compatibility; all other reserved domains remain unchanged.
+
+## Mission 07 staged Chemistry activation — 2026-12-16
+
+Founder approval recorded in [Decision 0003](decisions/0003-chemistry-draft-activation.md): draft-active Chemistry only, effective after required Core and central merges. [Core compatibility PR #9](https://github.com/AZWORXSCIENCE/core/pull/9) adds schema 1.1.0; 36/36 contract tests, 12/12 legacy record structural checks, [PR CI passed](https://github.com/AZWORXSCIENCE/core/actions/runs/49845133175). The [research handoff](proposals/mission-07-chemistry-research.md) remains for Gemini; no research or curriculum implementation has started. Human scientific and rights reviews remain deferred, no validation promotion or license grant. Other reserved domains remain reserved.
