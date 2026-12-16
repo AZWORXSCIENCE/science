@@ -1,0 +1,77 @@
+{
+  "status": "planned_research_inventory",
+  "schema_version": "1.1.0",
+  "core_candidate_commit": "1c6efa83f4371135c10834d5437e956d53298b07",
+  "version": "0.1.0",
+  "note": "Separate Earth Science planning only. Keep earlier five-domain inventory and prompts unchanged. Activation approval and merged/pinned Core revision required before integration. Prompt and research await owner instruction; all future drafts L0 / NOASSERTION.",
+  "external_prerequisite_revisions": {
+    "mathematics": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be",
+    "physics": "bd667b13729a9453057008b7325aedb71e62f21d"
+  },
+  "planned_prerequisite_inventory": "proposals/mission-07-fundamentals-inventory.json",
+  "concepts": [
+    {
+      "id": "earth-science.geology.earth-structure",
+      "domain": "earth-science",
+      "title": "Earth structure and composition",
+      "title_id": "Struktur dan komposisi Bumi",
+      "prerequisites": [
+        "physics.measurement.si-units",
+        "astronomy.planetary.solar-system"
+      ]
+    },
+    {
+      "id": "earth-science.geology.minerals-rocks",
+      "domain": "earth-science",
+      "title": "Minerals and rocks",
+      "title_id": "Mineral dan batuan",
+      "prerequisites": [
+        "earth-science.geology.earth-structure",
+        "chemistry.fundamentals.chemical-bonding"
+      ]
+    },
+    {
+      "id": "earth-science.geology.plate-tectonics",
+      "domain": "earth-science",
+      "title": "Plate tectonics",
+      "title_id": "Tektonik lempeng",
+      "prerequisites": [
+        "earth-science.geology.earth-structure",
+        "earth-science.geology.minerals-rocks",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "id": "earth-science.geology.geologic-processes",
+      "domain": "earth-science",
+      "title": "Geologic processes",
+      "title_id": "Proses geologi",
+      "prerequisites": [
+        "earth-science.geology.minerals-rocks",
+        "earth-science.geology.plate-tectonics"
+      ]
+    },
+    {
+      "id": "earth-science.atmosphere.weather-climate",
+      "domain": "earth-science",
+      "title": "Atmosphere, weather and climate",
+      "title_id": "Atmosfer, cuaca, dan iklim",
+      "prerequisites": [
+        "earth-science.geology.earth-structure",
+        "physics.mechanics.energy-conservation",
+        "statistics.descriptive.summary"
+      ]
+    },
+    {
+      "id": "earth-science.hydrology.earth-systems",
+      "domain": "earth-science",
+      "title": "Hydrology and Earth systems",
+      "title_id": "Hidrologi dan sistem Bumi",
+      "prerequisites": [
+        "earth-science.geology.geologic-processes",
+        "earth-science.atmosphere.weather-climate",
+        "chemistry.quantitative.solution-concentration"
+      ]
+    }
+  ]
+}
