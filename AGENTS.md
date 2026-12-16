@@ -1,6 +1,6 @@
 # AGENTS.md — AZWORX Science
 
-Status: proposed instructions; adopt only after owner approval. Scope: repository and descendants unless more specific approved instructions apply.
+Governance: [V2 foundation decision](https://github.com/AZWORXSCIENCE/science/blob/main/decisions/0001-foundation.md). Scope: repository and descendants unless more specific approved instructions apply.
 
 ## Mission
 Build a sourced, reproducible scientific education library. Read `MASTER_BLUEPRINT.md` and repository-specific instructions before changing files. Inspect Git history and current work; continue from verified checkpoints. Use the smallest effective solution.
@@ -31,4 +31,4 @@ Build a sourced, reproducible scientific education library. Read `MASTER_BLUEPRI
 Include repository, branch, exact commit, files changed, tests passed/failed/skipped, actual CI run links if available, evidence status, licensing notes, open blockers and next step. Never claim inaccessible work is complete.
 
 ## Repository-specific scope
-Canonical governance, catalog, decisions and standards. Next gate: approve V2 and review V1 compatibility.
+Canonical governance, catalog, decisions and standards. Next gate: maintain the approved V2 baseline and preserve the V1 archive.
