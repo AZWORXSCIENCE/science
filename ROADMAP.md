@@ -98,3 +98,9 @@ Founder approval is recorded in Decision 0002. Five foundation and 25 reserved; 
 ## Mission 05 / Mission 06 candidate checkpoint — 2026-12-16
 
 The historical hold notes above precede the founder's subsequent scoped authorizations. Mathematics PR #6 is merged, and Physics PR #6 is open with successful CI; twelve concept packages are implemented without release or license grants. See [Mission 06 reproduction checkpoint](evidence/mission-06/REPORT.md), [reproduction script](evidence/mission-06/reproduce.py) and [observed results](evidence/mission-06/results.json). Existing suites reran 130/130; additional alternative-oracle cases passed 36/36; Core 12/12 and external prerequisites 5/5. This is AI-assisted candidate evidence against frozen revisions, not human independent reproduction. Physics merge, post-merge verification, full scientific and rights review remain open. No domain activation or Mission 07 work is authorized.
+
+## Mission 05–06 post-merge / Mission 07 readiness — 2026-12-16
+
+[Post-merge engineering checkpoint](evidence/mission-05-06-post-merge.md): Mathematics, Physics and Science verified at final main revisions; both domain main CI runs passed. Human scientific review and rights checks are deferred on founder instruction, not completed or waived. No license grants or promotion of validation levels.
+
+[Chemistry activation proposal](proposals/mission-07-chemistry.md) and [proposed research handoff](proposals/mission-07-chemistry-research.md) define a safe six-concept draft scope. Core currently supports Mathematics and Physics only. Chemistry stays reserved pending explicit activation approval and reviewed Core compatibility; all other reserved domains remain unchanged.
