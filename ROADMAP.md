@@ -5,10 +5,10 @@
 | Mission | Evidence and next decision |
 | --- | --- |
 | 00 | 30 public repositories with main as the default branch, matching the [registry](registry/repositories.json). |
-| 01 | [Profile](https://github.com/AZWORXSCIENCE) and [Atlas gallery](https://github.com/AZWORXSCIENCE/.github/blob/main/branding/GALLERY.md) integrated. All 30 repositories have their existing description and two verified topics (`azworxscience` and one scope-specific topic). Native social-preview uploads remain separate. |
+| 01 | [Profile](https://github.com/AZWORXSCIENCE) and [Atlas gallery](https://github.com/AZWORXSCIENCE/.github/blob/main/branding/GALLERY.md) integrated. All 30 repositories have their existing description and two verified topics (`azworxscience` and one scope-specific topic). Native social previews subsequently completed; see the foundation closeout. |
 | 02 | [Decision 0002](decisions/0002-governance-v2.1.md) adopts Governance V2.1 and multi-license policy; [Decision 0001](decisions/0001-foundation.md) preserves the completed 9-file V1 archive check. |
 | 03 | All 30 documentation PRs merged; README, AGENTS and CONTRIBUTING read back on main. All Atlas headers preserved. Reserved scope remains inactive. |
-| 04 | [Core](https://github.com/AZWORXSCIENCE/core/tree/46b19bfead19ddebf3462302915ae448273e2425) implements structural checks. [Latest main CI passed](https://github.com/AZWORXSCIENCE/core/actions/runs/49704608130) at commit `5aa21c11d860b39ca18bf6a67a04fac1a99b5b8b`. Independent review remains open. |
+| 04 | [Core](https://github.com/AZWORXSCIENCE/core/tree/46b19bfead19ddebf3462302915ae448273e2425) implements structural checks. [Final engineering audit](https://github.com/AZWORXSCIENCE/core/blob/main/evidence/mission-04-final-audit.md) passed; independent human review remains open. |
 
 ## Reserved scope reviews (all merged)
 
@@ -90,3 +90,7 @@ Existing descriptions were preserved. All repositories have `azworxscience` plus
 
 ## Governance V2.1 — 2026-12-16
 Founder approval is recorded in Decision 0002. Five foundation and 25 reserved; Mission 05 remains on hold. The approved multi-license policy requires work-specific clearance; no unverified rights are granted. All 30 governance PRs merged and verified on main; see [implementation evidence](evidence/governance-v2.1.md). Repository synchronization is distinct from scientific evidence and releases.
+
+## Foundation closeout — 2026-12-16
+
+[Asset rights, final Core audit, native GitHub administration](evidence/foundation-closeout.md). Rights clearance remains work-specific, independent human review is tracked in Core, and Mission 05 remains on hold.

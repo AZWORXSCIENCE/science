@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-16",
+  "scope": "administrative snapshot, pre-audit PR heads; no permissions or activation changes",
+  "org": {
+    "slug": "AZWORXSCIENCE",
+    "display_name": "AZWORX SCIENCE",
+    "description": "Scientific education and reproducible research infrastructure for humans and AI. Open Knowledge. Verifiable Science. Intelligent Research.",
+    "avatar": "existing Atlas avatar visually verified, retained",
+    "profile_banner": "loaded 1600x500 in browser",
+    "profile_avatar": "loaded 200x200 in browser"
+  },
+  "repositories": [
+    {
+      "name": ".github",
+      "registry_status": "foundation",
+      "description": "Profil dan identitas organisasi",
+      "topics": [
+        "azworxscience",
+        "github-profile"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "b6136603757c874601025391abdade5644cbc8e56e7d1c9d962ecdf6d25ad744",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56924
+      },
+      "baseline_commit": "a32cbbd7b070c2aacd99f38630c90d303e331f53"
+    },
+    {
+      "name": "science",
+      "registry_status": "foundation",
+      "description": "Master Blueprint, roadmap, dan aturan organisasi",
+      "topics": [
+        "azworxscience",
+        "open-science"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "f407ab83cbff18018e95d2ec19e74180b4bad8372453ff5c3a0002eac41663da",
+        "width": 1280,
+        "height": 640,
+        "bytes": 57797
+      },
+      "baseline_commit": "f23e6962109f90c576509e1a9ad2497c864eba38"
+    },
+    {
+      "name": "core",
+      "registry_status": "foundation",
+      "description": "Infrastruktur komputasi ilmiah",
+      "topics": [
+        "azworxscience",
+        "scientific-computing"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "0b77a5fa5b5f5835455b47247173c7b527397481fe69e63f3458494bd0a4ceb5",
+        "width": 1280,
+        "height": 640,
+        "bytes": 55324
+      },
+      "baseline_commit": "868d8d71ba8c3660efc3ed91b7a580e3844234a1"
+    },
+    {
+      "name": "mathematics",
+      "registry_status": "foundation",
+      "description": "Perpustakaan matematika",
+      "topics": [
+        "azworxscience",
+        "mathematics"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "5bf20063426db3762fe914358917234976f53ad1f3811b2284a3a841674cabc3",
+        "width": 1280,
+        "height": 640,
+        "bytes": 60074
+      },
+      "baseline_commit": "81fadc2e3a1cb7141eb3543128aa19f07b84efc7"
+    },
+    {
+      "name": "physics",
+      "registry_status": "foundation",
+      "description": "Perpustakaan fisika",
+      "topics": [
+        "azworxscience",
+        "physics"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "8f4f30d30c06826b01e0349e712d4543a983df2f5a5985826cf89b1a7936b8b5",
+        "width": 1280,
+        "height": 640,
+        "bytes": 57923
+      },
+      "baseline_commit": "6fb57622687f8224590e304497b969fe93a66d12"
+    },
+    {
+      "name": "chemistry",
+      "registry_status": "reserved",
+      "description": "Kimia",
+      "topics": [
+        "azworxscience",
+        "chemistry"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "08d802621673b70ee15b0d870e48d6dc5d1789880e50f5c25c581846053102fb",
+        "width": 1280,
+        "height": 640,
+        "bytes": 58526
+      },
+      "baseline_commit": "36a264f088a2b395f57b4d8abc4ed116228b905d"
+    },
+    {
+      "name": "biology",
+      "registry_status": "reserved",
+      "description": "Biologi",
+      "topics": [
+        "azworxscience",
+        "biology"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "6b670c67d6eaddffece978ee08bd395f4f8ca1c8a3bd3641614e4bc6dc3d327f",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56055
+      },
+      "baseline_commit": "8529520002ce2ddadc65223a8d0a4798ed9bd7e4"
+    },
+    {
+      "name": "statistics",
+      "registry_status": "reserved",
+      "description": "Statistika dan probabilitas",
+      "topics": [
+        "azworxscience",
+        "statistics"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "5f91ad8c4a9a2a94fe7c75b227bc0c6ad696db6c8010aa1e7e40aee78a618300",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56891
+      },
+      "baseline_commit": "1e6c753ba25ac25be87537a6288a1140683bc0d9"
+    },
+    {
+      "name": "computer-science",
+      "registry_status": "reserved",
+      "description": "Ilmu komputer",
+      "topics": [
+        "azworxscience",
+        "computer-science"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "04ea3b421542e8c8992afbedf934c7b74a062384a86a2cd874678debabec822b",
+        "width": 1280,
+        "height": 640,
+        "bytes": 67774
+      },
+      "baseline_commit": "35e588e8cb7331fa0f5816b88424c4eb74e81dbc"
+    },
+    {
+      "name": "astronomy",
+      "registry_status": "reserved",
+      "description": "Astronomi dan astrofisika",
+      "topics": [
+        "astronomy",
+        "azworxscience"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "42d2119f87ba1c9b7ad91b3cef3ac893579aa0ee97b2e8fb273f3288b14f0240",
+        "width": 1280,
+        "height": 640,
+        "bytes": 60755
+      },
+      "baseline_commit": "7fc1cc5e026d11a2a793254f52478056a7e1cb0d"
+    },
+    {
+      "name": "earth-science",
+      "registry_status": "reserved",
+      "description": "Ilmu kebumian",
+      "topics": [
+        "azworxscience",
+        "earth-science"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "af6571a89514e8796b2a29eed5fc5ffbae180aedb5e20b16507a6b2650c509ef",
+        "width": 1280,
+        "height": 640,
+        "bytes": 63539
+      },
+      "baseline_commit": "2599d120d0cd16b44db7439780a7b9c38a719a0a"
+    },
+    {
+      "name": "artificial-intelligence",
+      "registry_status": "reserved",
+      "description": "AI dan machine learning",
+      "topics": [
+        "artificial-intelligence",
+        "azworxscience"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "605b9fd8d2e95963116cc0f43c07d4649f569f3046e014c36c70ff405cf948f2",
+        "width": 1280,
+        "height": 640,
+        "bytes": 57109
+      },
+      "baseline_commit": "90ba7f894198854d411b31d97091c5619c5196cf"
+    },
+    {
+      "name": "robotics",
+      "registry_status": "reserved",
+      "description": "Robotika",
+      "topics": [
+        "azworxscience",
+        "robotics"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "5a5ae4c8fd4c48cd80bd8ffec4cc61c519404bbfa41fc9597efbaf4a07238b1f",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56178
+      },
+      "baseline_commit": "21e4f3ab2c463fa154a88a5ac29b3651ec0afd15"
+    },
+    {
+      "name": "quantum",
+      "registry_status": "reserved",
+      "description": "Fisika dan komputasi kuantum",
+      "topics": [
+        "azworxscience",
+        "quantum-computing"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "f71597cd4e7745f74a18969795a34142d89c013155c6489ae17520e18a298c8e",
+        "width": 1280,
+        "height": 640,
+        "bytes": 63900
+      },
+      "baseline_commit": "5eb64e94a14020cc05c92e32f4d2bf74dae1542f"
+    },
+    {
+      "name": "engineering",
+      "registry_status": "reserved",
+      "description": "Ilmu rekayasa",
+      "topics": [
+        "azworxscience",
+        "engineering"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "cfd945cdb89984a068d8742238859e4693899e7f97d77058d8bdea8d306b6a09",
+        "width": 1280,
+        "height": 640,
+        "bytes": 54884
+      },
+      "baseline_commit": "bf9121832137aaeeebb862c2b786fdf38ea8306b"
+    },
+    {
+      "name": "energy",
+      "registry_status": "reserved",
+      "description": "Ilmu dan teknologi energi",
+      "topics": [
+        "azworxscience",
+        "energy"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "16489a1a368f5c5d6b2d8928747e438d5cb6be9590d4e13cbd9e3473147368d2",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56024
+      },
+      "baseline_commit": "7b5502f712d4d20585b028efdddf9395cf588e2e"
+    },
+    {
+      "name": "materials-science",
+      "registry_status": "reserved",
+      "description": "Ilmu material",
+      "topics": [
+        "azworxscience",
+        "materials-science"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "f5f70a625e50da58bfc47272170a634a88aa5a55eec9a88a692416d7b944241b",
+        "width": 1280,
+        "height": 640,
+        "bytes": 59199
+      },
+      "baseline_commit": "36be0d8c16ef6e74c4d49b6e17e3b0ee84a4f0b5"
+    },
+    {
+      "name": "neuroscience",
+      "registry_status": "reserved",
+      "description": "Ilmu saraf",
+      "topics": [
+        "azworxscience",
+        "neuroscience"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "3eb7c181403bf8529d40c8be692de0f88b6acb564caa4e625d911f00b9a2fabc",
+        "width": 1280,
+        "height": 640,
+        "bytes": 61429
+      },
+      "baseline_commit": "1eeca2fad2df78767dd543632f6ca9298aca08d3"
+    },
+    {
+      "name": "aerospace",
+      "registry_status": "reserved",
+      "description": "Ilmu penerbangan dan antariksa",
+      "topics": [
+        "aerospace",
+        "azworxscience"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "143b4d9a62cc0999f23686a53a90922bdee210118007b9db50ada7b8cafe62d4",
+        "width": 1280,
+        "height": 640,
+        "bytes": 62567
+      },
+      "baseline_commit": "f8daf2ae407a1a0c384bcfdce842273c441b721f"
+    },
+    {
+      "name": "simulation",
+      "registry_status": "reserved",
+      "description": "Mesin simulasi ilmiah",
+      "topics": [
+        "azworxscience",
+        "simulation"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "0e7d86aff788575efcf1ce866db15fff590c01390b10d0e8e6b919e78d6b80be",
+        "width": 1280,
+        "height": 640,
+        "bytes": 57200
+      },
+      "baseline_commit": "fabf6caf2d1c63f4d1fdd05ee23cc7f1bcac059b"
+    },
+    {
+      "name": "datasets",
+      "registry_status": "reserved",
+      "description": "Perpustakaan dataset",
+      "topics": [
+        "azworxscience",
+        "datasets"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "7c3f52d8fa2e9b1d409f72786f6eb2f5d2c8f31db0662e128302429da756a568",
+        "width": 1280,
+        "height": 640,
+        "bytes": 52855
+      },
+      "baseline_commit": "c0141441dd7059b9ebf2fc72b7898d042d4403ed"
+    },
+    {
+      "name": "research",
+      "registry_status": "reserved",
+      "description": "Penelitian dan eksperimen",
+      "topics": [
+        "azworxscience",
+        "reproducible-research"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "abbc2b7c10a7bd13adc0e123c95cb593d517172949220d4057935a98455a7824",
+        "width": 1280,
+        "height": 640,
+        "bytes": 55445
+      },
+      "baseline_commit": "6a89ca1dae86ed1bb7859c7285ec0ecf7e54d984"
+    },
+    {
+      "name": "validation",
+      "registry_status": "reserved",
+      "description": "Validasi ilmiah",
+      "topics": [
+        "azworxscience",
+        "scientific-validation"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "c4abbdedb2267bc2bca1d1fc8e781be8b2a744fd479e620ed784098f36e2d235",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56170
+      },
+      "baseline_commit": "4b04770f61eaa08a16e4bb007094c9d08869e228"
+    },
+    {
+      "name": "benchmarks",
+      "registry_status": "reserved",
+      "description": "Standar pengujian",
+      "topics": [
+        "azworxscience",
+        "benchmarking"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "078427160799e102d9a28db2d5930636d04a56e7209445f5958857ea0059a7f5",
+        "width": 1280,
+        "height": 640,
+        "bytes": 57799
+      },
+      "baseline_commit": "08902e684ee99dc5e55c392b258bdd67e55a7638"
+    },
+    {
+      "name": "knowledge-graph",
+      "registry_status": "reserved",
+      "description": "Hubungan antarpengetahuan",
+      "topics": [
+        "azworxscience",
+        "knowledge-graph"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "fdd3d70e92079395c0373a10e438849736b80052b91b248052ec9812e6537296",
+        "width": 1280,
+        "height": 640,
+        "bytes": 65307
+      },
+      "baseline_commit": "1b4636e327a68ea285ebc7937ce089026b29e652"
+    },
+    {
+      "name": "agents",
+      "registry_status": "reserved",
+      "description": "Sistem agen penelitian AI",
+      "topics": [
+        "ai-agents",
+        "azworxscience"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "3e37c8326b590bc1d8b8c93a64bfba7a8336b34466765ad95ebca961e14fc84e",
+        "width": 1280,
+        "height": 640,
+        "bytes": 56502
+      },
+      "baseline_commit": "d2f57ec5046fd690266e546c527d6cc027f9975c"
+    },
+    {
+      "name": "mcp",
+      "registry_status": "reserved",
+      "description": "Penghubung perpustakaan dengan AI",
+      "topics": [
+        "azworxscience",
+        "model-context-protocol"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "4d96a97a8c64fb228a7ccea2dd158d5266b93d3e5cfeb7c83c7353871fe0b9e5",
+        "width": 1280,
+        "height": 640,
+        "bytes": 49848
+      },
+      "baseline_commit": "1d26cdd5e20099169f54c9ef4a13c6c54a0b505b"
+    },
+    {
+      "name": "api",
+      "registry_status": "reserved",
+      "description": "Akses komputasi dan pengetahuan",
+      "topics": [
+        "api",
+        "azworxscience"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "cf05e68ec0a2c82854720a72f1f684b909ff03821a500693d2a6bce88917cabc",
+        "width": 1280,
+        "height": 640,
+        "bytes": 48451
+      },
+      "baseline_commit": "1f355671e24af9c427f586a9c4035f40c6b42c63"
+    },
+    {
+      "name": "web",
+      "registry_status": "reserved",
+      "description": "Website resmi perpustakaan",
+      "topics": [
+        "azworxscience",
+        "science-education"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "1160afc7fe7eb3e65ecc336d15ef6ad2498dc43593d237706e0d4edf00739dc5",
+        "width": 1280,
+        "height": 640,
+        "bytes": 51455
+      },
+      "baseline_commit": "36657c364a99755896899e276d5a78ff8d3af2d6"
+    },
+    {
+      "name": "visualization",
+      "registry_status": "reserved",
+      "description": "Visualisasi dan animasi ilmiah",
+      "topics": [
+        "azworxscience",
+        "data-visualization"
+      ],
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "has_wiki": true,
+      "openPRs": 0,
+      "homepage": "",
+      "license": null,
+      "preview": {
+        "status": "uploaded_confirmed_in_ui",
+        "sha256": "a0392d00becf7e75c11b9d99df5adb75fe39d243d7f02d08e7405abc67b1eaf9",
+        "width": 1280,
+        "height": 640,
+        "bytes": 59329
+      },
+      "baseline_commit": "a851cd766a76860d157d08067514e5e21a93be79"
+    }
+  ]
+}
