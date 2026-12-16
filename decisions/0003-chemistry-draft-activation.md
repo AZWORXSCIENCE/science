@@ -17,3 +17,7 @@ Status: accepted by founder Muhammad Fahrul Azwar on 2026-12-16; effective upon 
 3. Owner supplies the research handoff. Integrate only the approved six topics, with structural/numerical checks and source provenance. No other domain activation without a separate founder decision.
 
 No automatic merge or release. Reviewers remain unassigned until the founder reopens that work. This record does not amend the multi-license policy or elevate the earlier engineering results to L3/L4.
+
+## Batch research preparation addendum — 2026-12-16
+
+The founder subsequently requested one Gemini research task for all five Fundamental Sciences. That request authorizes preparing scope and a common prompt, not silently changing the four other reserved repositories' activation state. Chemistry's authorization is unchanged. The Core PR #9 initial candidate/CI above is historical; latest Core candidate 16d090220a187edf243872b5ce0cd663b1ad7dd5 supports all five and passed 48/48 local contract checks and 12/12 legacy record checks. Verify CI for this latest head and pin the final merged revision. Use the [combined handoff](../proposals/mission-07-fundamentals-gemini-prompt.md) rather than the separate Chemistry prompt. No Deep Research by ChatGPT, publication, license grant, or validation promotion.

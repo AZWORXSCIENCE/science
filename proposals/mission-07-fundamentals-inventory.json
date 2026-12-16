@@ -1,0 +1,304 @@
+{
+  "status": "planned_research_inventory",
+  "schema_version": "1.1.0",
+  "core_candidate_commit": "16d090220a187edf243872b5ce0cd663b1ad7dd5",
+  "version": "0.1.0",
+  "note": "Planning only. Chemistry approval conditional on merges; other four domains remain reserved pending explicit activation. Research handoff by Gemini only. All future proposals L0 / NOASSERTION.",
+  "external_prerequisite_revisions": {
+    "mathematics": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be",
+    "physics": "bd667b13729a9453057008b7325aedb71e62f21d"
+  },
+  "concepts": [
+    {
+      "id": "chemistry.fundamentals.atomic-structure",
+      "domain": "chemistry",
+      "title": "Atomic structure",
+      "title_id": "Struktur atom",
+      "prerequisites": [
+        "physics.measurement.si-units"
+      ]
+    },
+    {
+      "id": "chemistry.fundamentals.periodic-trends",
+      "domain": "chemistry",
+      "title": "Periodic table and trends",
+      "title_id": "Tabel periodik dan tren",
+      "prerequisites": [
+        "chemistry.fundamentals.atomic-structure"
+      ]
+    },
+    {
+      "id": "chemistry.fundamentals.chemical-bonding",
+      "domain": "chemistry",
+      "title": "Chemical bonding",
+      "title_id": "Ikatan kimia",
+      "prerequisites": [
+        "chemistry.fundamentals.atomic-structure",
+        "chemistry.fundamentals.periodic-trends"
+      ]
+    },
+    {
+      "id": "chemistry.fundamentals.formulas-equations",
+      "domain": "chemistry",
+      "title": "Chemical formulas and symbolic equations",
+      "title_id": "Rumus dan persamaan kimia",
+      "prerequisites": [
+        "chemistry.fundamentals.atomic-structure",
+        "chemistry.fundamentals.chemical-bonding"
+      ]
+    },
+    {
+      "id": "chemistry.quantitative.stoichiometry",
+      "domain": "chemistry",
+      "title": "Stoichiometry and mole ratios",
+      "title_id": "Stoikiometri dan perbandingan mol",
+      "prerequisites": [
+        "chemistry.fundamentals.formulas-equations",
+        "physics.measurement.si-units",
+        "math.algebra.linear-equations"
+      ]
+    },
+    {
+      "id": "chemistry.quantitative.solution-concentration",
+      "domain": "chemistry",
+      "title": "Solution concentration",
+      "title_id": "Konsentrasi larutan",
+      "prerequisites": [
+        "chemistry.quantitative.stoichiometry",
+        "math.functions.linear-functions"
+      ]
+    },
+    {
+      "id": "biology.cell.cell-structure",
+      "domain": "biology",
+      "title": "Cell structure and organization",
+      "title_id": "Struktur dan organisasi sel",
+      "prerequisites": [
+        "chemistry.fundamentals.chemical-bonding"
+      ]
+    },
+    {
+      "id": "biology.cell.membrane-transport",
+      "domain": "biology",
+      "title": "Cell membranes and transport",
+      "title_id": "Membran dan transport sel",
+      "prerequisites": [
+        "biology.cell.cell-structure",
+        "chemistry.quantitative.solution-concentration"
+      ]
+    },
+    {
+      "id": "biology.metabolism.biomolecules-energy",
+      "domain": "biology",
+      "title": "Biomolecules and metabolism",
+      "title_id": "Biomolekul dan metabolisme",
+      "prerequisites": [
+        "biology.cell.cell-structure",
+        "chemistry.fundamentals.chemical-bonding",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "id": "biology.genetics.dna-gene-expression",
+      "domain": "biology",
+      "title": "DNA and gene expression",
+      "title_id": "DNA dan ekspresi gen",
+      "prerequisites": [
+        "biology.cell.cell-structure",
+        "biology.metabolism.biomolecules-energy"
+      ]
+    },
+    {
+      "id": "biology.genetics.inheritance",
+      "domain": "biology",
+      "title": "Inheritance and genetic variation",
+      "title_id": "Pewarisan dan variasi genetik",
+      "prerequisites": [
+        "biology.genetics.dna-gene-expression",
+        "math.probability.discrete-intro"
+      ]
+    },
+    {
+      "id": "biology.evolution.natural-selection",
+      "domain": "biology",
+      "title": "Evolution and natural selection",
+      "title_id": "Evolusi dan seleksi alam",
+      "prerequisites": [
+        "biology.genetics.inheritance"
+      ]
+    },
+    {
+      "id": "statistics.descriptive.summary",
+      "domain": "statistics",
+      "title": "Descriptive statistics",
+      "title_id": "Statistik deskriptif",
+      "prerequisites": [
+        "math.algebra.linear-equations"
+      ]
+    },
+    {
+      "id": "statistics.probability.distributions",
+      "domain": "statistics",
+      "title": "Probability distributions",
+      "title_id": "Distribusi probabilitas",
+      "prerequisites": [
+        "math.probability.discrete-intro",
+        "statistics.descriptive.summary"
+      ]
+    },
+    {
+      "id": "statistics.inference.sampling",
+      "domain": "statistics",
+      "title": "Sampling and sampling distributions",
+      "title_id": "Sampling dan distribusi sampling",
+      "prerequisites": [
+        "statistics.probability.distributions"
+      ]
+    },
+    {
+      "id": "statistics.inference.estimation",
+      "domain": "statistics",
+      "title": "Estimation and confidence intervals",
+      "title_id": "Estimasi dan interval kepercayaan",
+      "prerequisites": [
+        "statistics.inference.sampling"
+      ]
+    },
+    {
+      "id": "statistics.inference.hypothesis-tests",
+      "domain": "statistics",
+      "title": "Hypothesis testing",
+      "title_id": "Pengujian hipotesis",
+      "prerequisites": [
+        "statistics.inference.estimation"
+      ]
+    },
+    {
+      "id": "statistics.modeling.correlation-regression",
+      "domain": "statistics",
+      "title": "Correlation and simple linear regression",
+      "title_id": "Korelasi dan regresi linear sederhana",
+      "prerequisites": [
+        "statistics.descriptive.summary",
+        "statistics.inference.estimation",
+        "math.functions.linear-functions"
+      ]
+    },
+    {
+      "id": "computer-science.fundamentals.representation",
+      "domain": "computer-science",
+      "title": "Data representation and computation",
+      "title_id": "Representasi data dan komputasi",
+      "prerequisites": [
+        "math.algebra.linear-equations"
+      ]
+    },
+    {
+      "id": "computer-science.algorithms.algorithm-design",
+      "domain": "computer-science",
+      "title": "Algorithm design and correctness",
+      "title_id": "Perancangan dan kebenaran algoritma",
+      "prerequisites": [
+        "computer-science.fundamentals.representation"
+      ]
+    },
+    {
+      "id": "computer-science.algorithms.complexity",
+      "domain": "computer-science",
+      "title": "Time and space complexity",
+      "title_id": "Kompleksitas waktu dan ruang",
+      "prerequisites": [
+        "computer-science.algorithms.algorithm-design",
+        "math.functions.linear-functions"
+      ]
+    },
+    {
+      "id": "computer-science.data-structures.linear",
+      "domain": "computer-science",
+      "title": "Linear data structures",
+      "title_id": "Struktur data linear",
+      "prerequisites": [
+        "computer-science.algorithms.algorithm-design",
+        "computer-science.algorithms.complexity"
+      ]
+    },
+    {
+      "id": "computer-science.data-structures.trees-graphs",
+      "domain": "computer-science",
+      "title": "Trees and graphs",
+      "title_id": "Pohon dan graf",
+      "prerequisites": [
+        "computer-science.data-structures.linear"
+      ]
+    },
+    {
+      "id": "computer-science.algorithms.search-sort",
+      "domain": "computer-science",
+      "title": "Searching and sorting",
+      "title_id": "Pencarian dan pengurutan",
+      "prerequisites": [
+        "computer-science.data-structures.linear",
+        "computer-science.algorithms.complexity"
+      ]
+    },
+    {
+      "id": "astronomy.fundamentals.scales-distances",
+      "domain": "astronomy",
+      "title": "Astronomical scales and distances",
+      "title_id": "Skala dan jarak astronomis",
+      "prerequisites": [
+        "physics.measurement.si-units",
+        "math.algebra.linear-equations"
+      ]
+    },
+    {
+      "id": "astronomy.mechanics.gravitation-orbits",
+      "domain": "astronomy",
+      "title": "Gravitation and orbital motion",
+      "title_id": "Gravitasi dan gerak orbit",
+      "prerequisites": [
+        "astronomy.fundamentals.scales-distances",
+        "physics.mechanics.newtons-second-law",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "id": "astronomy.planetary.solar-system",
+      "domain": "astronomy",
+      "title": "Solar system and planetary properties",
+      "title_id": "Tata surya dan sifat planet",
+      "prerequisites": [
+        "astronomy.mechanics.gravitation-orbits"
+      ]
+    },
+    {
+      "id": "astronomy.stellar.stars-evolution",
+      "domain": "astronomy",
+      "title": "Stellar properties and evolution",
+      "title_id": "Sifat dan evolusi bintang",
+      "prerequisites": [
+        "astronomy.fundamentals.scales-distances",
+        "astronomy.planetary.solar-system"
+      ]
+    },
+    {
+      "id": "astronomy.extragalactic.galaxies",
+      "domain": "astronomy",
+      "title": "Galaxies and large-scale structure",
+      "title_id": "Galaksi dan struktur skala besar",
+      "prerequisites": [
+        "astronomy.stellar.stars-evolution"
+      ]
+    },
+    {
+      "id": "astronomy.cosmology.expansion",
+      "domain": "astronomy",
+      "title": "Cosmology and cosmic expansion",
+      "title_id": "Kosmologi dan ekspansi alam semesta",
+      "prerequisites": [
+        "astronomy.extragalactic.galaxies",
+        "math.functions.linear-functions"
+      ]
+    }
+  ]
+}
