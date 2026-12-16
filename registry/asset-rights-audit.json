@@ -1,0 +1,1475 @@
+{
+  "as_of": "2026-12-16",
+  "purpose": "Read-only pre-audit inventory; no blanket license or ownership assertion.",
+  "license_status_definitions": {
+    "reserved-branding": "Branding excluded from code/content/data grants; provenance checked, legal ownership not certified.",
+    "preserved-v1-noassertion": "Source archive or identical copy verified; no new license.",
+    "apache-candidate": "Project-created code, origin confirmed; work-specific rights clearance remains pending.",
+    "pending-noassertion": "Not designated under a new grant; no rights verification conclusion."
+  },
+  "repositories": [
+    {
+      "name": ".github",
+      "baseline_commit": "a32cbbd7b070c2aacd99f38630c90d303e331f53",
+      "registry_status": "foundation",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "3ec869637e688af62c7a97a9f125e28effddd444",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "5af89f434c91e20869a389b9c6bccb3691a8785f",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "PULL_REQUEST_TEMPLATE.md",
+          "blob_sha": "cd616b81f716a2a30440cb4a61ece2535702c579",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "7ffa4c24aee52b733ee105dc843cfa779fc4dc10",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "SECURITY.md",
+          "blob_sha": "cc1b04df00145c3f67b7a0e5bc065838eda0038c",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "branding/GALLERY.md",
+          "blob_sha": "96d106c75b9c57f507a0de23e078032e2eaf5c91",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "branding/IMPLEMENTATION.md",
+          "blob_sha": "ff16e6bb16c00922e2c776f0cb0f6c74c2029b0d",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "branding/README.md",
+          "blob_sha": "4ef8fa6322c6518daff5cebe9bf64d5a5959de93",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "branding/design-tokens/design-tokens.css",
+          "blob_sha": "625cd237b8efa3faa7a26834979b1ebd86a7bd7b",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: 02-visual/design-tokens.css"
+        },
+        {
+          "path": "branding/design-tokens/design-tokens.json",
+          "blob_sha": "c16e52dc81f09c311f086203d195a543949cd0d5",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: 02-visual/design-tokens.json"
+        },
+        {
+          "path": "branding/guidelines/brand-copy.md",
+          "blob_sha": "41aa1a3f187276cf9845d825d81840634319567e",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "branding/guidelines/font-licenses.md",
+          "blob_sha": "d96334d9cc4112500b6ab62c0b269a5b17704e29",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "branding/logos/primary.svg",
+          "blob_sha": "0537104dd5153d442f085a2db3d4f827be149b84",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: 01-logo/horizontal-full-color.svg | 01-logo/primary.svg"
+        },
+        {
+          "path": "branding/organization/avatar.svg",
+          "blob_sha": "5b9b2e212049da0e1695772a4173365deb9d98ab",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: github/avatar.svg | social/universal-avatar.svg"
+        },
+        {
+          "path": "branding/organization/readme-banner-light.svg",
+          "blob_sha": "c0ed6ba3ca68475483d5ddd15d3594cf6c50d185",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: github/readme-banner-light.svg"
+        },
+        {
+          "path": "branding/organization/readme-banner.svg",
+          "blob_sha": "38ee7ea3690b1e32d1ef8d784c3a66bc2b5ce4eb",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: github/readme-banner-dark.svg | github/readme-banner.svg"
+        },
+        {
+          "path": "branding/repositories/.github/header.svg",
+          "blob_sha": "e4a4a0f9905cc479615938acd762bec9f23262a0",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/.github/header.svg"
+        },
+        {
+          "path": "branding/repositories/.github/icon.svg",
+          "blob_sha": "02997997b16c3f709cc6161e314658a9f187039e",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/.github/icon.svg"
+        },
+        {
+          "path": "branding/repositories/.github/social-preview.svg",
+          "blob_sha": "c21fa7d486b383bc609e15e22f495058e2119249",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/.github/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/aerospace/header.svg",
+          "blob_sha": "14e5e0feeb1f1fb365402dd0865f9138619823d5",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/aerospace/header.svg"
+        },
+        {
+          "path": "branding/repositories/aerospace/icon.svg",
+          "blob_sha": "4ead9747381f7cfc04768e0e82168d196964a793",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/aerospace/icon.svg"
+        },
+        {
+          "path": "branding/repositories/aerospace/social-preview.svg",
+          "blob_sha": "a0f9f8317d3c0ba35f2b3272794908636f95a50f",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/aerospace/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/agents/header.svg",
+          "blob_sha": "1b9dc7d5458f6b0c188a6a9451856d8ca8b5020b",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/agents/header.svg"
+        },
+        {
+          "path": "branding/repositories/agents/icon.svg",
+          "blob_sha": "759839423597aa3147b15c654a7587e89abef4b1",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/agents/icon.svg"
+        },
+        {
+          "path": "branding/repositories/agents/social-preview.svg",
+          "blob_sha": "38a148caf7050675294512e437ca3d7c79fa4720",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/agents/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/api/header.svg",
+          "blob_sha": "3f6b436dfccbd77f0fd514fce594f54ce2d5d5b4",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/api/header.svg"
+        },
+        {
+          "path": "branding/repositories/api/icon.svg",
+          "blob_sha": "c8e2250e8513ee5e5f32fa12a5b9547448d8a3ef",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/api/icon.svg"
+        },
+        {
+          "path": "branding/repositories/api/social-preview.svg",
+          "blob_sha": "456181c8bc46d68846f428bc92c6513b7a4161da",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/api/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/artificial-intelligence/header.svg",
+          "blob_sha": "6dab61eadf302386b343e7f543a7148deb0f6368",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/artificial-intelligence/header.svg"
+        },
+        {
+          "path": "branding/repositories/artificial-intelligence/icon.svg",
+          "blob_sha": "fa2bc0c8ec0e6017935536adf682e916592ded83",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/artificial-intelligence/icon.svg"
+        },
+        {
+          "path": "branding/repositories/artificial-intelligence/social-preview.svg",
+          "blob_sha": "82dbdd3d5831bd5c370345cdf83136f3901a459e",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/artificial-intelligence/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/astronomy/header.svg",
+          "blob_sha": "1b9eecd3eb7b500a8c497464f196f41f545eda90",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/astronomy/header.svg"
+        },
+        {
+          "path": "branding/repositories/astronomy/icon.svg",
+          "blob_sha": "55283b3f0fb960beacfc2f9fa4f696f8603088e2",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/astronomy/icon.svg"
+        },
+        {
+          "path": "branding/repositories/astronomy/social-preview.svg",
+          "blob_sha": "0733b8bc37ec8b15f9ce023b7016866e20240ab0",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/astronomy/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/benchmarks/header.svg",
+          "blob_sha": "873b8a232bb0ed48a04131c297faf817ecb1c8d6",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/benchmarks/header.svg"
+        },
+        {
+          "path": "branding/repositories/benchmarks/icon.svg",
+          "blob_sha": "1388ffe8b3df21b4c2b43bc137af1f6c203750d7",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/benchmarks/icon.svg"
+        },
+        {
+          "path": "branding/repositories/benchmarks/social-preview.svg",
+          "blob_sha": "33073948bbcaceb3266a137115e453b32d5096e1",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/benchmarks/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/biology/header.svg",
+          "blob_sha": "01a3e8cb9f90f0ee5706800fd04c169f14e6b681",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/biology/header.svg"
+        },
+        {
+          "path": "branding/repositories/biology/icon.svg",
+          "blob_sha": "db92a4cb192177a36d753d95137a71eebc7a7279",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/biology/icon.svg"
+        },
+        {
+          "path": "branding/repositories/biology/social-preview.svg",
+          "blob_sha": "93ee36c176667e0961a0a2046ca7c41890ef30b3",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/biology/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/chemistry/header.svg",
+          "blob_sha": "12b63d1bccaa571816c33612e4ccbaebb9299619",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/chemistry/header.svg"
+        },
+        {
+          "path": "branding/repositories/chemistry/icon.svg",
+          "blob_sha": "ef23abe285a2ddd774877a8283888746df2b020e",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/chemistry/icon.svg"
+        },
+        {
+          "path": "branding/repositories/chemistry/social-preview.svg",
+          "blob_sha": "230a5b2cbd4a4c05d94ed4262689acf2f9596282",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/chemistry/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/computer-science/header.svg",
+          "blob_sha": "755fa56315c28dcf882c9400dd59c6cd2e8923e9",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/computer-science/header.svg"
+        },
+        {
+          "path": "branding/repositories/computer-science/icon.svg",
+          "blob_sha": "40a198a992bfec4b844c298623fe9c2bb1c1d5d7",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/computer-science/icon.svg"
+        },
+        {
+          "path": "branding/repositories/computer-science/social-preview.svg",
+          "blob_sha": "4c90790070a1c289242093280a849c5148e07625",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/computer-science/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/core/header.svg",
+          "blob_sha": "b5b24315bab2cd7d367f3a8f5f6fa70e846f969f",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/core/header.svg"
+        },
+        {
+          "path": "branding/repositories/core/icon.svg",
+          "blob_sha": "ee4c57b2033d3dccec5191725cd947e80c0236a6",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/core/icon.svg"
+        },
+        {
+          "path": "branding/repositories/core/social-preview.svg",
+          "blob_sha": "abdf3ab35a910c2b6d172b219346ae4f5ad2314b",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/core/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/datasets/header.svg",
+          "blob_sha": "41ba5e24ac339ab1d505b8b4039300ce2562eebb",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/datasets/header.svg"
+        },
+        {
+          "path": "branding/repositories/datasets/icon.svg",
+          "blob_sha": "c92c2cf062476302fbb9abdad61bc3b5370a8607",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/datasets/icon.svg"
+        },
+        {
+          "path": "branding/repositories/datasets/social-preview.svg",
+          "blob_sha": "b26ed74884ff2542dc0f5c8e64562fb046981693",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/datasets/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/earth-science/header.svg",
+          "blob_sha": "82d2cc28c3f92a354f444724f8f203d87e2e536c",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/earth-science/header.svg"
+        },
+        {
+          "path": "branding/repositories/earth-science/icon.svg",
+          "blob_sha": "88a10f1d2ca1e60b0087583bcbfb7ae7f21fe3de",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/earth-science/icon.svg"
+        },
+        {
+          "path": "branding/repositories/earth-science/social-preview.svg",
+          "blob_sha": "e8b93077d13bf83a34274a1ee83ac34ec25b9503",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/earth-science/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/energy/header.svg",
+          "blob_sha": "c6d8bb3a6c4d27c49d1070a7694fd70415558962",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/energy/header.svg"
+        },
+        {
+          "path": "branding/repositories/energy/icon.svg",
+          "blob_sha": "ab3f7f918322461c49a1e533a31d99259129cfa0",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/energy/icon.svg"
+        },
+        {
+          "path": "branding/repositories/energy/social-preview.svg",
+          "blob_sha": "5699a6a43d19dcc366bff06d11b38426b3a7bf02",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/energy/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/engineering/header.svg",
+          "blob_sha": "7a9cca12c25045acb81e5f9d1bb2a555cb914db7",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/engineering/header.svg"
+        },
+        {
+          "path": "branding/repositories/engineering/icon.svg",
+          "blob_sha": "6c08e917e757c8588c30554dd27b289ac1a3c8a0",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/engineering/icon.svg"
+        },
+        {
+          "path": "branding/repositories/engineering/social-preview.svg",
+          "blob_sha": "e728504697e474c4aac89c2455c1de451075ce9d",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/engineering/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/knowledge-graph/header.svg",
+          "blob_sha": "896999420f46236c98fb4f1e9ce216db7f779a0e",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/knowledge-graph/header.svg"
+        },
+        {
+          "path": "branding/repositories/knowledge-graph/icon.svg",
+          "blob_sha": "276b980dea784e03028a8b57e24fbc6f81d5b9d2",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/knowledge-graph/icon.svg"
+        },
+        {
+          "path": "branding/repositories/knowledge-graph/social-preview.svg",
+          "blob_sha": "edac1590848d6e2fae5fbb21cdc584157261cd36",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/knowledge-graph/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/materials-science/header.svg",
+          "blob_sha": "2a3abc68f48ec313a032d3f57d90b56179b7f27f",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/materials-science/header.svg"
+        },
+        {
+          "path": "branding/repositories/materials-science/icon.svg",
+          "blob_sha": "3a972f4093c9a83cf19e03abfc8d990493c83bac",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/materials-science/icon.svg"
+        },
+        {
+          "path": "branding/repositories/materials-science/social-preview.svg",
+          "blob_sha": "dc8b1b102f456d34a56e5878a82eab70390b0c33",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/materials-science/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/mathematics/header.svg",
+          "blob_sha": "7fd8cd16ed6183361cdee5de2b613feae74e1a26",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/mathematics/header.svg"
+        },
+        {
+          "path": "branding/repositories/mathematics/icon.svg",
+          "blob_sha": "423d143cc29ffe0c3f73648b2d21ba564823943d",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/mathematics/icon.svg"
+        },
+        {
+          "path": "branding/repositories/mathematics/social-preview.svg",
+          "blob_sha": "b174d475cea544483b5847fd2ddfb57f06d57503",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/mathematics/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/mcp/header.svg",
+          "blob_sha": "fd7c87f4f81cddcf7d74eb9491ac73f5415e5617",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/mcp/header.svg"
+        },
+        {
+          "path": "branding/repositories/mcp/icon.svg",
+          "blob_sha": "25692eb5872016b8ecd52de096ea5cbb7785a7a9",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/mcp/icon.svg"
+        },
+        {
+          "path": "branding/repositories/mcp/social-preview.svg",
+          "blob_sha": "c06c02090a48472adfa00f877b69f576a78c5f89",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/mcp/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/neuroscience/header.svg",
+          "blob_sha": "4a9b3690c1442bfbe415557afcaebf5652182e65",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/neuroscience/header.svg"
+        },
+        {
+          "path": "branding/repositories/neuroscience/icon.svg",
+          "blob_sha": "9ec8c4a32d397ea77ded76d543548f8f83eff9a6",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/neuroscience/icon.svg"
+        },
+        {
+          "path": "branding/repositories/neuroscience/social-preview.svg",
+          "blob_sha": "19811c1385ac9dc5b0e0724571938b9cba12f842",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/neuroscience/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/physics/header.svg",
+          "blob_sha": "c3997e63b94793959109b86e41017b637f800624",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/physics/header.svg"
+        },
+        {
+          "path": "branding/repositories/physics/icon.svg",
+          "blob_sha": "06190acb7fb1a58971ac206ac403a8ad15320441",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/physics/icon.svg"
+        },
+        {
+          "path": "branding/repositories/physics/social-preview.svg",
+          "blob_sha": "c07a61a5b275ca6f2e6840209045fb8823dfb1bb",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/physics/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/quantum/header.svg",
+          "blob_sha": "29d6876f7531d7092de9c335590807a275a0e8d7",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/quantum/header.svg"
+        },
+        {
+          "path": "branding/repositories/quantum/icon.svg",
+          "blob_sha": "3a7d5ca4d61d26a07f75d02b0299fcdb2fb37fc4",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/quantum/icon.svg"
+        },
+        {
+          "path": "branding/repositories/quantum/social-preview.svg",
+          "blob_sha": "dc35b2a8c18bb0cdeb087c7a68a5652604fe56ae",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/quantum/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/registry.json",
+          "blob_sha": "55ceab4177b14b8932372a9e997ce7e995a697af",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/registry.json"
+        },
+        {
+          "path": "branding/repositories/research/header.svg",
+          "blob_sha": "15bb1e2e62e67b149735ec24a518931b00194a42",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/research/header.svg"
+        },
+        {
+          "path": "branding/repositories/research/icon.svg",
+          "blob_sha": "3fae8962b74ea43eda326941d71d31748b366031",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/research/icon.svg"
+        },
+        {
+          "path": "branding/repositories/research/social-preview.svg",
+          "blob_sha": "052b0ba6cb574d45fa84427ba7cbcff63d98d50d",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/research/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/robotics/header.svg",
+          "blob_sha": "75f8d9284c616b1ccc0029e55d6eed9f445f558f",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/robotics/header.svg"
+        },
+        {
+          "path": "branding/repositories/robotics/icon.svg",
+          "blob_sha": "7e3414d35ff9592fc409f6939cb0676bd74a3406",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/robotics/icon.svg"
+        },
+        {
+          "path": "branding/repositories/robotics/social-preview.svg",
+          "blob_sha": "9ecddd509f6d7f8d0f404fed20c213bb5a612112",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/robotics/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/science/header.svg",
+          "blob_sha": "c049969b4c02be8472c93e3425512ef7544a0172",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/science/header.svg"
+        },
+        {
+          "path": "branding/repositories/science/icon.svg",
+          "blob_sha": "80036348b31d6341b46949f1d531a879558d3514",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/science/icon.svg"
+        },
+        {
+          "path": "branding/repositories/science/social-preview.svg",
+          "blob_sha": "cf895fc889420f6e1f1bdcd816de7f4dd62b837f",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/science/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/simulation/header.svg",
+          "blob_sha": "6cc7cbc1452095ecf7f55e49f3ab62c17fa6f2f5",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/simulation/header.svg"
+        },
+        {
+          "path": "branding/repositories/simulation/icon.svg",
+          "blob_sha": "fd7b8b285ad5294ecc72359843ab313b89f8e29b",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/simulation/icon.svg"
+        },
+        {
+          "path": "branding/repositories/simulation/social-preview.svg",
+          "blob_sha": "f9d7ff0dff37cb3a02e35056cc136a5e6bb18f1d",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/simulation/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/statistics/header.svg",
+          "blob_sha": "e3a5b7470e12457c1276804cf2e688c8850d8672",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/statistics/header.svg"
+        },
+        {
+          "path": "branding/repositories/statistics/icon.svg",
+          "blob_sha": "4062879d3927d664698bba0a9ec3851196d379e8",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/statistics/icon.svg"
+        },
+        {
+          "path": "branding/repositories/statistics/social-preview.svg",
+          "blob_sha": "a362f2c63ad78248c90c3bf89e90cb49395d3d4c",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/statistics/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/validation/header.svg",
+          "blob_sha": "2bef95a9d033b9c438d175218eca614c1ec8e3b1",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/validation/header.svg"
+        },
+        {
+          "path": "branding/repositories/validation/icon.svg",
+          "blob_sha": "4c021e0302209feff15c5b824531bb22e4796435",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/validation/icon.svg"
+        },
+        {
+          "path": "branding/repositories/validation/social-preview.svg",
+          "blob_sha": "f6a019c10fec52c6aed26820f88483c8cd81b6db",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/validation/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/visualization/header.svg",
+          "blob_sha": "21ee3204ddf611d0005f00d066167cd706ed92c4",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/visualization/header.svg"
+        },
+        {
+          "path": "branding/repositories/visualization/icon.svg",
+          "blob_sha": "3c0a9a732c09cef54edbc9fb9454933435da9cc3",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/visualization/icon.svg"
+        },
+        {
+          "path": "branding/repositories/visualization/social-preview.svg",
+          "blob_sha": "c83f7427163c1de8b43559e90e4ed13fdca71090",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/visualization/social-preview.svg"
+        },
+        {
+          "path": "branding/repositories/web/header.svg",
+          "blob_sha": "88080981e0197a3480e90c720755d3cba878c9de",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/web/header.svg"
+        },
+        {
+          "path": "branding/repositories/web/icon.svg",
+          "blob_sha": "8995fdca5ebe53c999e2cfcb66a4e33aac63270a",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/web/icon.svg"
+        },
+        {
+          "path": "branding/repositories/web/social-preview.svg",
+          "blob_sha": "41d4268d35c95f95003f984e62e33e56e1027769",
+          "status": "reserved-branding",
+          "source": "Atlas V2 ZIP: repositories/web/social-preview.svg"
+        },
+        {
+          "path": "profile/README.md",
+          "blob_sha": "ec51ac4fba70c31b6cfe9286173854f9769697e6",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "science",
+      "baseline_commit": "f23e6962109f90c576509e1a9ad2497c864eba38",
+      "registry_status": "foundation",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "326a02e5b323e37473438e351ece0cbfad3dddb6",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "2b8059516135e87096b756e8add032b51ee773c1",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "LICENSING.md",
+          "blob_sha": "e063bb933570737d655b1767ecc34ac16c116383",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "MASTER_BLUEPRINT.md",
+          "blob_sha": "fcb7d2ef8f1b78e5f02eec50877ebad402f3cb2a",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "a7b6ffc13e4263fb7980ed678bb8d881abf66d10",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "ROADMAP.md",
+          "blob_sha": "df6d1ac8a96a06be4a7b292ce402db3c13bece8c",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "archive/v1.0/AGENTS.md",
+          "blob_sha": "7621a74f70494ba5287a78f248abdbdb9f1ffa40",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: AGENTS.md"
+        },
+        {
+          "path": "archive/v1.0/CONTRACT_CHECK.md",
+          "blob_sha": "155f6b23cdae29403f2ca1e37e5a4f18b3574af5",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: CONTRACT_CHECK.md"
+        },
+        {
+          "path": "archive/v1.0/FIRST_MISSION.md",
+          "blob_sha": "e23e1b5c7b3444f833eee4bd2d1812008f5388be",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: FIRST_MISSION.md"
+        },
+        {
+          "path": "archive/v1.0/MASTER_BLUEPRINT.md",
+          "blob_sha": "7957622dc14bfb988735f991e7d704d0ee6b7e36",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: MASTER_BLUEPRINT.md"
+        },
+        {
+          "path": "archive/v1.0/README.md",
+          "blob_sha": "5e97bff7677cc413a4290686019cc0b8c278801d",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: README.md"
+        },
+        {
+          "path": "archive/v1.0/contracts/concept.example.json",
+          "blob_sha": "7ba4476fec95fb48c452787d9a64cc14daccbb4b",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: contracts/concept.example.json"
+        },
+        {
+          "path": "archive/v1.0/contracts/concept.schema.json",
+          "blob_sha": "b1448d506c030f8587627d833ca64d20e5e191f2",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: contracts/concept.schema.json"
+        },
+        {
+          "path": "archive/v1.0/templates/DECISION.md",
+          "blob_sha": "695579990e1339bc86f6bbc443057d8251838bc8",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: templates/DECISION.md"
+        },
+        {
+          "path": "archive/v1.0/templates/EVIDENCE.md",
+          "blob_sha": "ddbe293179e0d91b136a4bcddf0e7d3cf539780b",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: templates/EVIDENCE.md"
+        },
+        {
+          "path": "decisions/0001-foundation.md",
+          "blob_sha": "925693d44543d091e04e49142826f87d3e05d872",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "decisions/0002-governance-v2.1.md",
+          "blob_sha": "d4548b5dd55ba9fe870de68fecd8a12a5e6d3df6",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "evidence/governance-v2.1.md",
+          "blob_sha": "69add9eb2cd31609ab929f76919b3fca0905da58",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "registry/repositories.json",
+          "blob_sha": "f082363ecbdb4e560c7df880248e285f3f7fc37b",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "standards/SCIENTIFIC_STANDARD.md",
+          "blob_sha": "f3ee84e40989624120c16eeb7cb38ff70ed832ca",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "templates/DECISION.md",
+          "blob_sha": "695579990e1339bc86f6bbc443057d8251838bc8",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: templates/DECISION.md"
+        },
+        {
+          "path": "templates/EVIDENCE.md",
+          "blob_sha": "ddbe293179e0d91b136a4bcddf0e7d3cf539780b",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: templates/EVIDENCE.md"
+        }
+      ]
+    },
+    {
+      "name": "core",
+      "baseline_commit": "868d8d71ba8c3660efc3ed91b7a580e3844234a1",
+      "registry_status": "foundation",
+      "files": [
+        {
+          "path": ".github/workflows/ci.yml",
+          "blob_sha": "acf1ba371c7c28deca506c0f48f72700076cdc45",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": ".gitignore",
+          "blob_sha": "f0ccc3282c704b2d1682072e629222f79c654916",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "37a3f838b7629794618b9c05dfda0283b29f31f6",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "5af89f434c91e20869a389b9c6bccb3691a8785f",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "LICENSING.md",
+          "blob_sha": "8f7e8536439a7c16d5a9e9cd854da8cdcbf7280e",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "e187e6cd49a15dd7511a0e7a7634a35727b3b262",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "ROADMAP.md",
+          "blob_sha": "2a26d1c2c835227a053deea7662dfc05430cb9dc",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "contracts/concept.example.json",
+          "blob_sha": "7ba4476fec95fb48c452787d9a64cc14daccbb4b",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: contracts/concept.example.json"
+        },
+        {
+          "path": "contracts/concept.schema.json",
+          "blob_sha": "b1448d506c030f8587627d833ca64d20e5e191f2",
+          "status": "preserved-v1-noassertion",
+          "source": "V1 ZIP: contracts/concept.schema.json"
+        },
+        {
+          "path": "evidence/mission-04-checks.md",
+          "blob_sha": "475929cbe07fd5a7619bb5bc1b236ef650c26041",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "evidence/mission-04-local.md",
+          "blob_sha": "f2d0ca73b6f7e7d314e430e7e52bd3d436e82f97",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "requirements.txt",
+          "blob_sha": "c4744b076d45a040e68b1c562a45def1057d7ace",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "tests/test_validator.py",
+          "blob_sha": "7a5a4d6951482d9bb6c186066c86b3b333d5a170",
+          "status": "apache-candidate",
+          "source": "Mission 04 PR #2 original commit be0ca69665134da8b9095e4f4195a6cbdfb08185"
+        },
+        {
+          "path": "validator.py",
+          "blob_sha": "66bc34446abd866e7330cdbba6e00f20816e24ea",
+          "status": "apache-candidate",
+          "source": "Mission 04 PR #2 original commit be0ca69665134da8b9095e4f4195a6cbdfb08185"
+        }
+      ]
+    },
+    {
+      "name": "mathematics",
+      "baseline_commit": "81fadc2e3a1cb7141eb3543128aa19f07b84efc7",
+      "registry_status": "foundation",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "dd2452912da0209bba5111bfd24ff6609775e707",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "5af89f434c91e20869a389b9c6bccb3691a8785f",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "1e087dfb93372946ca3e37cba09601f93a965161",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "ROADMAP.md",
+          "blob_sha": "2c07723cda6f6ae246d3ba08db7cf0316763df15",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "physics",
+      "baseline_commit": "6fb57622687f8224590e304497b969fe93a66d12",
+      "registry_status": "foundation",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "6fe707cb9851376e9518301e6c6f850e5440e89a",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "5af89f434c91e20869a389b9c6bccb3691a8785f",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "d31311c000ceba0f91df55add6a699a6b7230862",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "ROADMAP.md",
+          "blob_sha": "167c638b9b5a56fbfda744beac3c0f3c65349fc5",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "chemistry",
+      "baseline_commit": "36a264f088a2b395f57b4d8abc4ed116228b905d",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "9f78db849a43678557b0c37855c0a69f6dbb03b7",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "64aeccc51b29fd753babff3b9321aedd69e28174",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "ccfed25736fc58342012ee3761be643ab7a62d24",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "biology",
+      "baseline_commit": "8529520002ce2ddadc65223a8d0a4798ed9bd7e4",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "819137139c228ac2aeb3ca5eb3a90dfbcec93438",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "a4c666ad71119effd67839181de60663343b6f90",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "0b1682f9666bcfdac0880b52de0588505f2ee09f",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "statistics",
+      "baseline_commit": "1e6c753ba25ac25be87537a6288a1140683bc0d9",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "c7a3308dcfd3fbcb0c2036b5579f8094d394edb2",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "df29da2e40b5950b322c74d21acf0346a1512949",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "60005b9bb0aed6fcd3f262796304822ff4dd1897",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "computer-science",
+      "baseline_commit": "35e588e8cb7331fa0f5816b88424c4eb74e81dbc",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "d1505c43696b86651b6f5369066a1b481616cfe6",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "a37af77fff7b60f016120506d284dd3f20a92d12",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "bfe655ac83513b05428ead3b4dbc0f74ce1da1a1",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "astronomy",
+      "baseline_commit": "7fc1cc5e026d11a2a793254f52478056a7e1cb0d",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "dc4049268ea12164a68304d3be6b9e016bba2e86",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "110c3ddf0c3b2d1f13f12b55d140ff43b7d72c8a",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "e2549f4ef1d97efbfc185780dd1b67ec288727b5",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "earth-science",
+      "baseline_commit": "2599d120d0cd16b44db7439780a7b9c38a719a0a",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "c3408f678a7760dd48f9afe0f06e96231f691602",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "b3aabf2c94d7ddcc3273eacffa6df7a048b2193c",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "e947de3ab18ff396bff860aaf1e1fbc188ad07c8",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "artificial-intelligence",
+      "baseline_commit": "90ba7f894198854d411b31d97091c5619c5196cf",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "d3bbb3ab99ddc9501f185544ac4a3bf8a8939ba3",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "20be80f5108f4d425e7e478da03dc5f963de1157",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "bb839deef03394f11ae5863050c1bdaf07e6017a",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "robotics",
+      "baseline_commit": "21e4f3ab2c463fa154a88a5ac29b3651ec0afd15",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "70ee79d29e7c1920f81e26ce00ba90def2908ead",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "6094c232bfc5ced9f2abf359e28e91e0548923d3",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "32c26025e3a0097615aedf06d72e28c13c6fad2f",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "quantum",
+      "baseline_commit": "5eb64e94a14020cc05c92e32f4d2bf74dae1542f",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "96deaa97cf01125d760f3ca8df497fb4f9f3bb4f",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "4fb920b6dcd9c2891d7d4e2cccfddfd90b2de684",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "3d84a0458911d90b9d443b3963f51b45784fe7b4",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "engineering",
+      "baseline_commit": "bf9121832137aaeeebb862c2b786fdf38ea8306b",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "7145353c5cefae4985225911290f259042daff85",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "3dddba06847ae94cc7db7ea0392c616e94ee86b4",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "d7aad711bde19f787c41e7123ff4649adbb9c45f",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "energy",
+      "baseline_commit": "7b5502f712d4d20585b028efdddf9395cf588e2e",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "2127332eefadbb166b110bb7471156f3018c5dc9",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "d150125b38182afeafd0d9fd088d7aa02c97f2fb",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "34d82d6bae7e9e7a9887b8b83cf131971a928faf",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "materials-science",
+      "baseline_commit": "36be0d8c16ef6e74c4d49b6e17e3b0ee84a4f0b5",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "415a053dd41b44bbd53efc831dd0352a386e008f",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "22b9dcee2b5d6dbc2b72adfb3d9f41d794c89576",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "1b99a1da10b146cb8f3104a365aa741bace40bec",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "neuroscience",
+      "baseline_commit": "1eeca2fad2df78767dd543632f6ca9298aca08d3",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "217b00fb5993f5b40f68e34b38cc791b549bba59",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "83b26713025b658c30f894934e1536de4bb775af",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "75783f8cc27d098d6caba4b7e5f1d3cd337a32ea",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "aerospace",
+      "baseline_commit": "f8daf2ae407a1a0c384bcfdce842273c441b721f",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "94e1cbd393ae1c6ab3e05faef2a437e0aceb108a",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "1d6ccdb885c2c8374b2006af623a729d8df585ce",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "d5d2968a95407da372d3c148a4b7bf857dcfdd6d",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "simulation",
+      "baseline_commit": "fabf6caf2d1c63f4d1fdd05ee23cc7f1bcac059b",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "aa061a7bfaccff9eaee00be56def4550ee5a0afc",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "ab9f75bb1c3048e93ef945367a8245e4daf67a12",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "2cc6002213c0c7508808004ce0a876685c4b9f19",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "datasets",
+      "baseline_commit": "c0141441dd7059b9ebf2fc72b7898d042d4403ed",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "bd87a771246f8b83c6aab716a3791f671784dc23",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "7efbb624c3b9582495be428464ca2bcf2a229f33",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "b6d04672ecfaad6a6cae46af3fbba74e5e517a36",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "research",
+      "baseline_commit": "6a89ca1dae86ed1bb7859c7285ec0ecf7e54d984",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "13e023d1d349258497599973c0a80a3110ae1042",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "07af18eda09197d009c209a24ccdb3e421960da7",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "f801e488ac08d29cf3b502dddc0372d3835ea0d5",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "validation",
+      "baseline_commit": "4b04770f61eaa08a16e4bb007094c9d08869e228",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "6b2ff8b1cf9c8dbb69d16c2aa7cecc2f5f3726d2",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "daed3620dd2f2092bb8f2cc702ae9d07e9d733d6",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "f95ad9820ebdb85a3aaf7629d3a1556078fcd658",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "benchmarks",
+      "baseline_commit": "08902e684ee99dc5e55c392b258bdd67e55a7638",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "1f980f0ba367e0805f52991a8986f908ae74cfbb",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "205a6003a78d7bf1ede476019fc979cee7cf272a",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "8a1edbe830ef45cc063c3874f179b71b57a9ff3d",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "knowledge-graph",
+      "baseline_commit": "1b4636e327a68ea285ebc7937ce089026b29e652",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "3d0480868c18181f44262f100d59d79f2546b5f8",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "b46c2035f0d92b2455451c6ee3b16d34b8c40278",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "596d7630f90830300ae51fd09207361af9054f92",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "agents",
+      "baseline_commit": "d2f57ec5046fd690266e546c527d6cc027f9975c",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "4a6eb5fc4c8f2d6cd46b802d460ca9d90aa18811",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "7b6c5754af8af6fca5e206a2b9df76420e6f2028",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "8dde9bbcb5bcf6e63c8215c9cc5f6030fc163d33",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "mcp",
+      "baseline_commit": "1d26cdd5e20099169f54c9ef4a13c6c54a0b505b",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "dea8e50ded1e2e5cdd57d64cd29504b3a37d0001",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "dd6d5f8a75b3b95a78295ef4f31fd9b97dc2f867",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "3fea88f17c666df03cff3d610998f55592fcaad6",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "api",
+      "baseline_commit": "1f355671e24af9c427f586a9c4035f40c6b42c63",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "292f98844bbc4b75896504b31bff2357dc0feb41",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "014ac304f17dbec1c6e967d942e6eee30667f806",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "9bd1e58f076dd41896b3e17ee75804a7dde64bdd",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "web",
+      "baseline_commit": "36657c364a99755896899e276d5a78ff8d3af2d6",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "c5e15a01e9c5bfcd77db5b3bcb947fbf86702b55",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "7347c6c8bf12b5eda91a5658e3a6332783c66c07",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "78aeaf745351f895f66b26150e042a755e72f28f",
+          "status": "pending-noassertion"
+        }
+      ]
+    },
+    {
+      "name": "visualization",
+      "baseline_commit": "a851cd766a76860d157d08067514e5e21a93be79",
+      "registry_status": "reserved",
+      "files": [
+        {
+          "path": "AGENTS.md",
+          "blob_sha": "f11e5a63f99e4f396adf6d9d7d1a2e69d57e310c",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "8ab09472e5138d195a300ffae15e6093094e7aad",
+          "status": "pending-noassertion"
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "5f78edec41571d4708a999d219d1721c847ebd91",
+          "status": "pending-noassertion"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "pending-noassertion": 115,
+    "reserved-branding": 97,
+    "preserved-v1-noassertion": 13,
+    "apache-candidate": 2
+  }
+}
