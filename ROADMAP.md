@@ -6,7 +6,7 @@
 | --- | --- |
 | 00 | 30 public repositories with main as the default branch, matching the [registry](registry/repositories.json). |
 | 01 | [Profile](https://github.com/AZWORXSCIENCE) and [Atlas gallery](https://github.com/AZWORXSCIENCE/.github/blob/main/branding/GALLERY.md) integrated. Track repository metadata separately from README assets. |
-| 02 | [Decision 0001](decisions/0001-foundation.md) records founder approval and the 9-file V1 archive check. |
+| 02 | [Decision 0001](decisions/0001-foundation.md) records the pending V2 proposal and the completed 9-file V1 archive check. |
 | 03 | Five foundation repositories have README, AGENTS and CONTRIBUTING files. The reserved scope PRs below preserve existing headers. Follow their individual merge states. |
 | 04 | [Core](https://github.com/AZWORXSCIENCE/core/tree/46b19bfead19ddebf3462302915ae448273e2425) implements structural checks. [CI passed](https://github.com/AZWORXSCIENCE/core/actions/runs/49696120082). Independent review remains open. |
 

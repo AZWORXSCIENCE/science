@@ -1,6 +1,6 @@
-# Scientific standard — V2.0
+# Scientific standard — proposed V2.0
 
-Approved as governance on 2026-12-16 under [decision 0001](../decisions/0001-foundation.md).
+Pending founder approval under [decision 0001](../decisions/0001-foundation.md).
 
 Read the preserved V1 blueprint for detailed standards. Every activated domain has README, AGENTS, contribution guidance, approved licenses and citation metadata, concept packages, tests and reproducibility records. Reserved repositories document scope and activation criteria only.
 

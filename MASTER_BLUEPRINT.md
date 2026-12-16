@@ -2,19 +2,19 @@
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Status: governance approved on 2026-12-16 ([decision 0001](decisions/0001-foundation.md)). Scientific review and release decisions remain separate. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
+Status: proposed baseline, pending founder approval ([decision 0001](decisions/0001-foundation.md)). Scientific review and release decisions remain separate. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
 
 ## Revision policy
 V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archive/v1.0/MASTER_BLUEPRINT.md). V1 scientific, evidence, security, licensing and reproducibility requirements remain applicable except where explicitly superseded here. The previous bundle is preserved unchanged under archive/v1.0. V2 supersedes the V1 assumption that only five repositories exist and its initial repository expansion table. All 30 are provisioned; provisioning is not activation.
 
 ## Catalog
-| Repository | Group | Responsibility | Status |
+| Repository | Group | Responsibility | Proposed status |
 |---|---|---|---|
-| [.github](https://github.com/AZWORXSCIENCE/.github) | Foundation | Organization profile, shared policies and PR templates | foundation |
-| [science](https://github.com/AZWORXSCIENCE/science) | Foundation | Canonical governance, catalog, decisions and standards | foundation |
-| [core](https://github.com/AZWORXSCIENCE/core) | Foundation | Shared concept schemas, validators and reproducibility utilities | foundation |
-| [mathematics](https://github.com/AZWORXSCIENCE/mathematics) | Foundation | Mathematical theory, proofs and executable examples | foundation |
-| [physics](https://github.com/AZWORXSCIENCE/physics) | Foundation | Physical science theory and safe virtual models | foundation |
+| [.github](https://github.com/AZWORXSCIENCE/.github) | Foundation | Organization profile, shared policies and PR templates | foundation-proposed |
+| [science](https://github.com/AZWORXSCIENCE/science) | Foundation | Canonical governance, catalog, decisions and standards | foundation-proposed |
+| [core](https://github.com/AZWORXSCIENCE/core) | Foundation | Shared concept schemas, validators and reproducibility utilities | foundation-proposed |
+| [mathematics](https://github.com/AZWORXSCIENCE/mathematics) | Foundation | Mathematical theory, proofs and executable examples | foundation-proposed |
+| [physics](https://github.com/AZWORXSCIENCE/physics) | Foundation | Physical science theory and safe virtual models | foundation-proposed |
 | [chemistry](https://github.com/AZWORXSCIENCE/chemistry) | Fundamental Sciences | Conceptual chemistry, properties and safe virtual models | reserved |
 | [biology](https://github.com/AZWORXSCIENCE/biology) | Fundamental Sciences | Biological concepts and educational public datasets | reserved |
 | [statistics](https://github.com/AZWORXSCIENCE/statistics) | Fundamental Sciences | Probability, descriptive statistics and inference | reserved |

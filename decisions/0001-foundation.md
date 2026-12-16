@@ -1,10 +1,10 @@
 # Decision 0001 — 30-repository foundation
 
-Accepted by the founder on 2026-12-16. The approval covers the [V2 blueprint](../MASTER_BLUEPRINT.md), [scientific standard](../standards/SCIENTIFIC_STANDARD.md) and the five / twenty-five allocation in the [registry](../registry/repositories.json).
+Proposed, pending founder review. The proposal covers the [V2 blueprint](../MASTER_BLUEPRINT.md), [scientific standard](../standards/SCIENTIFIC_STANDARD.md) and the five / twenty-five allocation in the [registry](../registry/repositories.json).
 
 ## Scope
 
-Keep .github, science, core, mathematics and physics as foundation repositories. The other 25 stay reserved until a separate activation decision. Foundation status identifies organizational responsibility. It does not certify science, start Mission 05, publish packages or grant licenses. Review licensing and releases separately.
+The proposed allocation keeps .github, science, core, mathematics and physics as foundation repositories and the other 25 reserved until a separate activation decision. Existing scope documentation does not constitute approval of the proposed governance. Foundation status identifies organizational responsibility. It does not certify science, start Mission 05, publish packages or grant licenses. Review licensing and releases separately.
 
 ## Compatibility
 
