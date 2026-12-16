@@ -89,4 +89,4 @@ Existing descriptions were preserved. All repositories have `azworxscience` plus
 | [visualization](https://github.com/AZWORXSCIENCE/visualization) | `data-visualization` |
 
 ## Governance V2.1 — 2026-12-16
-Founder approval is recorded in Decision 0002. Five foundation and 25 reserved; Mission 05 remains on hold. The approved multi-license policy requires work-specific clearance; no unverified rights are granted. Repository synchronization is verified separately from scientific evidence and releases.
+Founder approval is recorded in Decision 0002. Five foundation and 25 reserved; Mission 05 remains on hold. The approved multi-license policy requires work-specific clearance; no unverified rights are granted. All 30 governance PRs merged and verified on main; see [implementation evidence](evidence/governance-v2.1.md). Repository synchronization is distinct from scientific evidence and releases.
