@@ -2,7 +2,7 @@
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Status: proposed baseline, not deployed or scientifically validated. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
+Status: proposed baseline, pending founder approval ([decision 0001](decisions/0001-foundation.md)). Scientific review and release decisions remain separate. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
 
 ## Revision policy
 V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archive/v1.0/MASTER_BLUEPRINT.md). V1 scientific, evidence, security, licensing and reproducibility requirements remain applicable except where explicitly superseded here. The previous bundle is preserved unchanged under archive/v1.0. V2 supersedes the V1 assumption that only five repositories exist and its initial repository expansion table. All 30 are provisioned; provisioning is not activation.
@@ -62,7 +62,7 @@ Science owns canonical standards, decisions and registry; core owns shared schem
 | 12 | Web | Accessible reviewed learning materials, explicit release approval |
 
 ## MVP concept inventory
-Mathematics: linear equations, linear functions, 2D vectors, trigonometry, derivatives, probability. Physics: SI units, uniform motion, acceleration, Newton's laws, energy conservation, pendulum oscillation. Use the V1 concept contract as a draft until versioned in core. Each topic includes theory, explicit assumptions, references, appropriate derivations/tests, reproducibility records and Indonesian learning notes. Numerical tests compare to independently established results; tolerances and failures are documented. No scientific validation status may be claimed solely because schema/CI passes.
+Mathematics: linear equations, linear functions, 2D vectors, trigonometry, derivatives, probability. Physics: SI units, uniform motion, acceleration, Newton's laws, energy conservation, pendulum oscillation. The [Core schema 1.0.0](https://github.com/AZWORXSCIENCE/core/blob/46b19bfead19ddebf3462302915ae448273e2425/contracts/concept.schema.json) is available for structural checks. Each topic includes theory, explicit assumptions, references, appropriate derivations/tests, reproducibility records and Indonesian learning notes. Numerical tests compare to independently established results; tolerances and failures are documented. No scientific validation status may be claimed solely because schema/CI passes.
 
 ## Owner decisions
 Proposed code license Apache-2.0; original educational content CC BY 4.0; original data CC0 only if rights permit; third-party terms respected; branding reserved. Do not apply licenses or make releases until reviewed. English technical records; Indonesian learning notes. Owner approval before merge, publication, deployment, permission changes or spending. No fabricated scientific citations or expert reviews.
