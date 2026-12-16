@@ -1,20 +1,20 @@
-# AZWORX SCIENCE — Master Blueprint V2.0
+# AZWORX SCIENCE — Master Blueprint V2.1
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Status: proposed baseline, pending founder approval ([decision 0001](decisions/0001-foundation.md)). Scientific review and release decisions remain separate. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
+Status: founder-approved Governance V2.1 ([decision 0002](decisions/0002-governance-v2.1.md)). Scientific review and release decisions remain separate. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
 
 ## Revision policy
 V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archive/v1.0/MASTER_BLUEPRINT.md). V1 scientific, evidence, security, licensing and reproducibility requirements remain applicable except where explicitly superseded here. The previous bundle is preserved unchanged under archive/v1.0. V2 supersedes the V1 assumption that only five repositories exist and its initial repository expansion table. All 30 are provisioned; provisioning is not activation.
 
 ## Catalog
-| Repository | Group | Responsibility | Proposed status |
+| Repository | Group | Responsibility | Status |
 |---|---|---|---|
-| [.github](https://github.com/AZWORXSCIENCE/.github) | Foundation | Organization profile, shared policies and PR templates | foundation-proposed |
-| [science](https://github.com/AZWORXSCIENCE/science) | Foundation | Canonical governance, catalog, decisions and standards | foundation-proposed |
-| [core](https://github.com/AZWORXSCIENCE/core) | Foundation | Shared concept schemas, validators and reproducibility utilities | foundation-proposed |
-| [mathematics](https://github.com/AZWORXSCIENCE/mathematics) | Foundation | Mathematical theory, proofs and executable examples | foundation-proposed |
-| [physics](https://github.com/AZWORXSCIENCE/physics) | Foundation | Physical science theory and safe virtual models | foundation-proposed |
+| [.github](https://github.com/AZWORXSCIENCE/.github) | Foundation | Organization profile, shared policies and PR templates | foundation |
+| [science](https://github.com/AZWORXSCIENCE/science) | Foundation | Canonical governance, catalog, decisions and standards | foundation |
+| [core](https://github.com/AZWORXSCIENCE/core) | Foundation | Shared concept schemas, validators and reproducibility utilities | foundation |
+| [mathematics](https://github.com/AZWORXSCIENCE/mathematics) | Foundation | Mathematical theory, proofs and executable examples | foundation |
+| [physics](https://github.com/AZWORXSCIENCE/physics) | Foundation | Physical science theory and safe virtual models | foundation |
 | [chemistry](https://github.com/AZWORXSCIENCE/chemistry) | Fundamental Sciences | Conceptual chemistry, properties and safe virtual models | reserved |
 | [biology](https://github.com/AZWORXSCIENCE/biology) | Fundamental Sciences | Biological concepts and educational public datasets | reserved |
 | [statistics](https://github.com/AZWORXSCIENCE/statistics) | Fundamental Sciences | Probability, descriptive statistics and inference | reserved |
@@ -49,7 +49,7 @@ Science owns canonical standards, decisions and registry; core owns shared schem
 |---|---|---|
 | 00 | Repository creation | All 30 found, public, default main; reported by GitHub search |
 | 01 | Identity and metadata | Reviewed organization profile and repository README; descriptions/topics applied and read back |
-| 02 | V2 governance | Founder-approved blueprint, decision log and standards |
+| 02 | V2.1 governance | Founder-approved blueprint, decision log and standards |
 | 03 | Standardization | Five foundation PRs first; then reserved repo scope/instructions; verify remote files and approvals |
 | 04 | Core | Versioned schema, executable validator, fixtures, CI and documented results |
 | 05 | Math and physics | Twelve concept packages with original bilingual explanations, source locators, evidence and tests |
@@ -64,7 +64,10 @@ Science owns canonical standards, decisions and registry; core owns shared schem
 ## MVP concept inventory
 Mathematics: linear equations, linear functions, 2D vectors, trigonometry, derivatives, probability. Physics: SI units, uniform motion, acceleration, Newton's laws, energy conservation, pendulum oscillation. The [Core schema 1.0.0](https://github.com/AZWORXSCIENCE/core/blob/46b19bfead19ddebf3462302915ae448273e2425/contracts/concept.schema.json) is available for structural checks. Each topic includes theory, explicit assumptions, references, appropriate derivations/tests, reproducibility records and Indonesian learning notes. Numerical tests compare to independently established results; tolerances and failures are documented. No scientific validation status may be claimed solely because schema/CI passes.
 
-## Owner decisions
-Proposed code license Apache-2.0; original educational content CC BY 4.0; original data CC0 only if rights permit; third-party terms respected; branding reserved. Do not apply licenses or make releases until reviewed. English technical records; Indonesian learning notes. Owner approval before merge, publication, deployment, permission changes or spending. No fabricated scientific citations or expert reviews.
+## Governance V2.1
+Founder Muhammad Fahrul Azwar retains final project decisions; maintainers and contributors propose changes through scoped pull requests. Record versioned decisions and scope/rights evidence. AI assistance is permitted with transparent provenance and human review appropriate to the evidence level; AI alone cannot certify scientific claims. Activation of reserved repositories and publication/release require separate recorded approval. The five foundation repositories are approved organizationally, not automatically ready for scientific publication. Mission 05 remains on hold until explicitly authorized.
 
-See [scientific standard](standards/SCIENTIFIC_STANDARD.md), [repository registry](registry/repositories.json), and [decision 0001](decisions/0001-foundation.md).
+## Owner decisions
+Approved multi-license policy: Apache-2.0 for rights-verified original code; CC BY 4.0 for rights-verified original educational material; CC0 only after dataset rights and privacy clearance and an explicit dedication decision. Third-party terms retained; branding excluded. Apply only to explicitly identified works with recorded rights evidence; see [LICENSING.md](LICENSING.md). No blanket or retroactive grant. English technical records; Indonesian learning notes. Owner approval before merge, publication, deployment, permission changes or spending. No fabricated scientific citations or expert reviews.
+
+See [scientific standard](standards/SCIENTIFIC_STANDARD.md), [repository registry](registry/repositories.json), and [decision 0002](decisions/0002-governance-v2.1.md) (supersedes the proposal in [decision 0001](decisions/0001-foundation.md)).

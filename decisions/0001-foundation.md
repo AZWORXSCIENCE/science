@@ -1,6 +1,6 @@
 # Decision 0001 — 30-repository foundation
 
-Proposed, pending founder review. The proposal covers the [V2 blueprint](../MASTER_BLUEPRINT.md), [scientific standard](../standards/SCIENTIFIC_STANDARD.md) and the five / twenty-five allocation in the [registry](../registry/repositories.json).
+Historical proposal, superseded as a governance baseline by founder-approved [Decision 0002](0002-governance-v2.1.md). The archive verification below remains valid. The proposal covers the [V2 blueprint](../MASTER_BLUEPRINT.md), [scientific standard](../standards/SCIENTIFIC_STANDARD.md) and the five / twenty-five allocation in the [registry](../registry/repositories.json).
 
 ## Scope
 
