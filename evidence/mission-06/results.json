@@ -1,0 +1,716 @@
+{
+  "mpmath": "1.3.0",
+  "precision_decimal_digits": 60,
+  "results": [
+    {
+      "concept_id": "math.algebra.linear-equations",
+      "name": "constructed_system",
+      "inputs": [
+        2,
+        3,
+        7,
+        4,
+        -1,
+        7
+      ],
+      "basis": "Construct x=2,y=1 first and compute RHS.",
+      "expected": {
+        "status": "unique",
+        "solution": [
+          2,
+          1
+        ]
+      },
+      "actual": {
+        "status": "unique",
+        "solution": [
+          2.0,
+          1.0
+        ],
+        "det": -14.0
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.algebra.linear-equations",
+      "name": "inconsistent_parallel",
+      "inputs": [
+        2,
+        3,
+        7,
+        4,
+        6,
+        15
+      ],
+      "basis": "Second LHS is twice first; RHS differs.",
+      "expected": {
+        "status": "inconsistent",
+        "solution": null
+      },
+      "actual": {
+        "status": "inconsistent",
+        "solution": null,
+        "det": 0.0
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.algebra.linear-equations",
+      "name": "nonfinite_coefficient",
+      "inputs": [
+        "Infinity",
+        1
+      ],
+      "basis": "Nonfinite input outside domain.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.functions.linear-functions",
+      "name": "constructed_affine",
+      "inputs": [
+        -2,
+        11,
+        3,
+        -9
+      ],
+      "basis": "Construct f(x)=-4x+3.",
+      "expected": [
+        -4,
+        3
+      ],
+      "actual": [
+        -4.0,
+        3.0
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.functions.linear-functions",
+      "name": "constant_function",
+      "inputs": [
+        2,
+        7,
+        -2,
+        7
+      ],
+      "basis": "Equal outputs at distinct points.",
+      "expected": [
+        0,
+        7
+      ],
+      "actual": [
+        0.0,
+        7.0
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.functions.linear-functions",
+      "name": "vertical_graph",
+      "inputs": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "basis": "Vertical line is not an affine function of x.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.geometry.vectors-2d",
+      "name": "projection_horizontal",
+      "inputs": [
+        [
+          7,
+          -3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "basis": "Projection onto horizontal axis removes y.",
+      "expected": [
+        7,
+        0
+      ],
+      "actual": [
+        7.0,
+        0.0
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.geometry.vectors-2d",
+      "name": "antiparallel_angle",
+      "inputs": [
+        [
+          2,
+          3
+        ],
+        [
+          -4,
+          -6
+        ]
+      ],
+      "basis": "Opposite collinear directions.",
+      "expected": 3.141592653589793,
+      "actual": 3.141592653589793,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.geometry.vectors-2d",
+      "name": "zero_direction",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "basis": "Angle with zero vector undefined.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.trigonometry.right-triangles",
+      "name": "scaled_pythagorean_triple",
+      "inputs": [
+        5,
+        12
+      ],
+      "basis": "5\u00b2+12\u00b2=13\u00b2.",
+      "expected": {
+        "hypotenuse": 13,
+        "sin": 0.38461538461538464,
+        "cos": 0.9230769230769231,
+        "tan": 0.4166666666666667
+      },
+      "actual": {
+        "hypotenuse": 13.0,
+        "theta_rad": 0.3947911196997615,
+        "sin": 0.38461538461538464,
+        "cos": 0.9230769230769231,
+        "tan": 0.4166666666666667
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.trigonometry.right-triangles",
+      "name": "equilateral",
+      "inputs": [
+        11,
+        11,
+        1.0471975511965976
+      ],
+      "basis": "Equilateral triangle.",
+      "expected": 11,
+      "actual": 10.999999999999998,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.trigonometry.right-triangles",
+      "name": "zero_angle",
+      "inputs": [
+        1,
+        2,
+        0
+      ],
+      "basis": "Degenerate triangle outside model.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.calculus.derivative-intro",
+      "name": "quadratic_derivative",
+      "inputs": {
+        "f": "x\u00b2+3x",
+        "x": 4,
+        "h": 1e-05
+      },
+      "basis": "Symbolic derivative 2x+3.",
+      "expected": 11,
+      "actual": 10.999999999933387,
+      "rel_tol": 1e-09,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.calculus.derivative-intro",
+      "name": "constant_derivative",
+      "inputs": {
+        "f": "7",
+        "x": 12
+      },
+      "basis": "Constant function derivative zero.",
+      "expected": 0,
+      "actual": 0.0,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.calculus.derivative-intro",
+      "name": "unrepresentable_step",
+      "inputs": [
+        1e+18,
+        1e-10
+      ],
+      "basis": "Samples round to the same floating-point value.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.probability.discrete-intro",
+      "name": "exhaustive_coin_enumeration",
+      "inputs": [
+        8,
+        3,
+        0.5
+      ],
+      "basis": "Enumerate all 256 equiprobable binary outcomes.",
+      "expected": 0.21875,
+      "actual": 0.21875,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.probability.discrete-intro",
+      "name": "certain_event",
+      "inputs": [
+        1
+      ],
+      "basis": "One outcome with probability one.",
+      "expected": true,
+      "actual": true,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "math.probability.discrete-intro",
+      "name": "out_of_range_probability",
+      "inputs": [
+        1.1,
+        -0.1
+      ],
+      "basis": "Individual probabilities must belong to [0,1].",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.measurement.si-units",
+      "name": "giga_to_milli",
+      "inputs": [
+        2,
+        "G",
+        "m"
+      ],
+      "basis": "Decimal definition: 10^9 / 10^-3.",
+      "expected": 2000000000000.0,
+      "actual": 2000000000000.0,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.measurement.si-units",
+      "name": "inverse_dimension",
+      "inputs": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        -1
+      ],
+      "basis": "Reciprocal length.",
+      "expected": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.measurement.si-units",
+      "name": "unknown_prefix",
+      "inputs": [
+        1,
+        "not-a-prefix",
+        ""
+      ],
+      "basis": "Unknown prefix is not in the supported SI prefix set.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.uniform-motion",
+      "name": "time_origin_shift",
+      "inputs": [
+        30,
+        -3,
+        10,
+        4
+      ],
+      "basis": "Six seconds at -3 m/s from 30 m.",
+      "expected": 12,
+      "actual": 12,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.uniform-motion",
+      "name": "meeting_constructed",
+      "inputs": [
+        20,
+        2,
+        50,
+        -3
+      ],
+      "basis": "Both constructed positions equal 32 at t=6.",
+      "expected": {
+        "status": "unique_meeting",
+        "t": 6,
+        "x": 32
+      },
+      "actual": {
+        "status": "unique_meeting",
+        "t": 6.0,
+        "x": 32.0
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.uniform-motion",
+      "name": "nonfinite_time",
+      "inputs": [
+        0,
+        1,
+        "Infinity"
+      ],
+      "basis": "Finite elapsed time required.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.constant-acceleration",
+      "name": "integrated_velocity",
+      "inputs": [
+        4,
+        2,
+        3,
+        2
+      ],
+      "basis": "Velocity 2 to 8; average 5 over 2 seconds gives displacement 10.",
+      "expected": [
+        14,
+        8
+      ],
+      "actual": [
+        14.0,
+        8
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.constant-acceleration",
+      "name": "zero_initial_velocity",
+      "inputs": [
+        0,
+        -4
+      ],
+      "basis": "Already at rest.",
+      "expected": 0,
+      "actual": 0.0,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.constant-acceleration",
+      "name": "opposite_not_satisfied",
+      "inputs": [
+        -2,
+        -3
+      ],
+      "basis": "Acceleration in same negative direction cannot stop under constant acceleration.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.newtons-second-law",
+      "name": "constructed_force",
+      "inputs": [
+        15,
+        -25,
+        5
+      ],
+      "basis": "Choose acceleration (3,-5), multiply by mass.",
+      "expected": [
+        3,
+        -5
+      ],
+      "actual": [
+        3.0,
+        -5.0
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.newtons-second-law",
+      "name": "atwood_force_balance",
+      "inputs": [
+        2,
+        6,
+        10
+      ],
+      "basis": "T-20=2*5,60-T=6*5 gives T=30.",
+      "expected": [
+        5,
+        30
+      ],
+      "actual": [
+        5.000000000000001,
+        30.0
+      ],
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.newtons-second-law",
+      "name": "negative_mass",
+      "inputs": [
+        1,
+        1,
+        -1
+      ],
+      "basis": "Positive inertial mass required.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.energy-conservation",
+      "name": "conservative_conversion",
+      "inputs": [
+        2,
+        4,
+        3,
+        1,
+        0,
+        10
+      ],
+      "basis": "Initial K=16 J; lost U=40 J; final K=56 J at m=2.",
+      "expected": 7.483314773547883,
+      "actual": 7.483314773547883,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.energy-conservation",
+      "name": "zero_speed_equal_levels",
+      "inputs": [
+        2,
+        0,
+        3,
+        3,
+        0,
+        10
+      ],
+      "basis": "No change in potential or work.",
+      "expected": 0,
+      "actual": 0.0,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.mechanics.energy-conservation",
+      "name": "negative_speed",
+      "inputs": [
+        2,
+        -2,
+        1,
+        0
+      ],
+      "basis": "Speed is nonnegative.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.oscillations.simple-pendulum",
+      "name": "nonlinear_quadrature",
+      "inputs": [
+        1.5,
+        1.2,
+        9.8
+      ],
+      "basis": "60-digit mpmath quadrature of the complete elliptic integral.",
+      "expected": 2.699590389273111,
+      "actual": 2.6995903892731103,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.oscillations.simple-pendulum",
+      "name": "zero_amplitude_limit",
+      "inputs": [
+        4,
+        0,
+        10
+      ],
+      "basis": "Harmonic limit.",
+      "expected": 3.9738353063184406,
+      "actual": 3.9738353063184406,
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    },
+    {
+      "concept_id": "physics.oscillations.simple-pendulum",
+      "name": "nonpositive_gravity",
+      "inputs": [
+        1,
+        0
+      ],
+      "basis": "Positive g needed for period.",
+      "expected": {
+        "exception": "ValueError"
+      },
+      "actual": {
+        "exception": "ValueError"
+      },
+      "rel_tol": 1e-12,
+      "abs_tol": 1e-14,
+      "status": "PASS"
+    }
+  ]
+}
