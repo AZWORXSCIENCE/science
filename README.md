@@ -6,8 +6,8 @@ Master Blueprint, roadmap, dan aturan organisasi
 
 **Open Knowledge. Verifiable Science. Intelligent Research.**
 
-Canonical governance, catalog, decisions and standards. Status: foundation-proposed under the V2 governance proposal. Content validation and releases require separate review.
+Canonical governance, catalog, decisions and standards. Status: foundation under founder-approved Governance V2.1. Content validation and releases require separate review.
 
-[Master Blueprint V2.0](MASTER_BLUEPRINT.md) · [Scientific standard](standards/SCIENTIFIC_STANDARD.md) · [Roadmap](ROADMAP.md) · [Registry](registry/repositories.json) · [AI instructions](AGENTS.md) · [Contributing](CONTRIBUTING.md)
+[Master Blueprint V2.1](MASTER_BLUEPRINT.md) · [Scientific standard](standards/SCIENTIFIC_STANDARD.md) · [Roadmap](ROADMAP.md) · [Registry](registry/repositories.json) · [AI instructions](AGENTS.md) · [Contributing](CONTRIBUTING.md)
 
-License proposals await founder approval.
+[Governance decision](decisions/0002-governance-v2.1.md) · [Multi-license policy](LICENSING.md). Licenses apply only to explicitly marked, rights-cleared works. Mission 05 remains on hold.
