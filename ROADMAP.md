@@ -5,12 +5,12 @@
 | Mission | Evidence and next decision |
 | --- | --- |
 | 00 | 30 public repositories with main as the default branch, matching the [registry](registry/repositories.json). |
-| 01 | [Profile](https://github.com/AZWORXSCIENCE) and [Atlas gallery](https://github.com/AZWORXSCIENCE/.github/blob/main/branding/GALLERY.md) integrated. Track repository metadata separately from README assets. |
+| 01 | [Profile](https://github.com/AZWORXSCIENCE) and [Atlas gallery](https://github.com/AZWORXSCIENCE/.github/blob/main/branding/GALLERY.md) integrated. All 30 repositories have their existing description and two verified topics (`azworxscience` and one scope-specific topic). Native social-preview uploads remain separate. |
 | 02 | [Decision 0001](decisions/0001-foundation.md) records the pending V2 proposal and the completed 9-file V1 archive check. |
-| 03 | Five foundation repositories have README, AGENTS and CONTRIBUTING files. The reserved scope PRs below preserve existing headers. Follow their individual merge states. |
-| 04 | [Core](https://github.com/AZWORXSCIENCE/core/tree/46b19bfead19ddebf3462302915ae448273e2425) implements structural checks. [CI passed](https://github.com/AZWORXSCIENCE/core/actions/runs/49696120082). Independent review remains open. |
+| 03 | All 30 documentation PRs merged; README, AGENTS and CONTRIBUTING read back on main. All Atlas headers preserved. Reserved scope remains inactive. |
+| 04 | [Core](https://github.com/AZWORXSCIENCE/core/tree/46b19bfead19ddebf3462302915ae448273e2425) implements structural checks. [Latest main CI passed](https://github.com/AZWORXSCIENCE/core/actions/runs/49704608130) at commit `5aa21c11d860b39ca18bf6a67a04fac1a99b5b8b`. Independent review remains open. |
 
-## Reserved scope reviews
+## Reserved scope reviews (all merged)
 
 - [chemistry #2](https://github.com/AZWORXSCIENCE/chemistry/pull/2)
 - [biology #2](https://github.com/AZWORXSCIENCE/biology/pull/2)
@@ -41,3 +41,49 @@
 ## Hold point
 
 No Mission 05 content is authorized by this checkpoint. Do not infer release readiness, verified scientific claims or approval to activate additional repositories from documentation or CI.
+
+## 2026-12-16 continuation checkpoint
+
+- Governance remains proposed, including Decision 0001 and the five / twenty-five allocation. Publishing documentation does not adopt the proposed rules.
+- All 30 reviewed scope/documentation PRs were merged. The organization had no open PRs at the completion check. Do not repeat the branding or scope merges.
+- Verified all 30 README headers and the presence of AGENTS.md and CONTRIBUTING.md on main. Nine V1 archive files matched the original ZIP, as recorded in Decision 0001.
+- Core: 19 local tests and 15 evidence-presence cases passed in the prior review. Latest main CI succeeded. Independent human review remains pending.
+- Keep licenses proposed until the respective works and reuse rights can be confirmed. No license grants, releases, permissions, or scientific validation levels were changed.
+- Mission 05 is on hold. The owner intends to bring curriculum material from Gemini later. Review provenance and quality before integrating it.
+
+### Topics verified in GitHub settings
+
+Existing descriptions were preserved. All repositories have `azworxscience` plus the following scope topic:
+
+| Repository | Topic |
+| --- | --- |
+| [.github](https://github.com/AZWORXSCIENCE/.github) | `github-profile` |
+| [science](https://github.com/AZWORXSCIENCE/science) | `open-science` |
+| [core](https://github.com/AZWORXSCIENCE/core) | `scientific-computing` |
+| [mathematics](https://github.com/AZWORXSCIENCE/mathematics) | `mathematics` |
+| [physics](https://github.com/AZWORXSCIENCE/physics) | `physics` |
+| [chemistry](https://github.com/AZWORXSCIENCE/chemistry) | `chemistry` |
+| [biology](https://github.com/AZWORXSCIENCE/biology) | `biology` |
+| [statistics](https://github.com/AZWORXSCIENCE/statistics) | `statistics` |
+| [computer-science](https://github.com/AZWORXSCIENCE/computer-science) | `computer-science` |
+| [astronomy](https://github.com/AZWORXSCIENCE/astronomy) | `astronomy` |
+| [earth-science](https://github.com/AZWORXSCIENCE/earth-science) | `earth-science` |
+| [artificial-intelligence](https://github.com/AZWORXSCIENCE/artificial-intelligence) | `artificial-intelligence` |
+| [robotics](https://github.com/AZWORXSCIENCE/robotics) | `robotics` |
+| [quantum](https://github.com/AZWORXSCIENCE/quantum) | `quantum-computing` |
+| [engineering](https://github.com/AZWORXSCIENCE/engineering) | `engineering` |
+| [energy](https://github.com/AZWORXSCIENCE/energy) | `energy` |
+| [materials-science](https://github.com/AZWORXSCIENCE/materials-science) | `materials-science` |
+| [neuroscience](https://github.com/AZWORXSCIENCE/neuroscience) | `neuroscience` |
+| [aerospace](https://github.com/AZWORXSCIENCE/aerospace) | `aerospace` |
+| [simulation](https://github.com/AZWORXSCIENCE/simulation) | `simulation` |
+| [datasets](https://github.com/AZWORXSCIENCE/datasets) | `datasets` |
+| [research](https://github.com/AZWORXSCIENCE/research) | `reproducible-research` |
+| [validation](https://github.com/AZWORXSCIENCE/validation) | `scientific-validation` |
+| [benchmarks](https://github.com/AZWORXSCIENCE/benchmarks) | `benchmarking` |
+| [knowledge-graph](https://github.com/AZWORXSCIENCE/knowledge-graph) | `knowledge-graph` |
+| [agents](https://github.com/AZWORXSCIENCE/agents) | `ai-agents` |
+| [mcp](https://github.com/AZWORXSCIENCE/mcp) | `model-context-protocol` |
+| [api](https://github.com/AZWORXSCIENCE/api) | `api` |
+| [web](https://github.com/AZWORXSCIENCE/web) | `science-education` |
+| [visualization](https://github.com/AZWORXSCIENCE/visualization) | `data-visualization` |
