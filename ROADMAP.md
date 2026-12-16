@@ -1,12 +1,12 @@
 # Roadmap
 
-[Master Blueprint V2.0](MASTER_BLUEPRINT.md) defines the sequence and exit criteria. This checkpoint covers Missions 00–04.
+[Master Blueprint V2.1](MASTER_BLUEPRINT.md) defines the sequence and exit criteria. This checkpoint covers Missions 00–04.
 
 | Mission | Evidence and next decision |
 | --- | --- |
 | 00 | 30 public repositories with main as the default branch, matching the [registry](registry/repositories.json). |
 | 01 | [Profile](https://github.com/AZWORXSCIENCE) and [Atlas gallery](https://github.com/AZWORXSCIENCE/.github/blob/main/branding/GALLERY.md) integrated. All 30 repositories have their existing description and two verified topics (`azworxscience` and one scope-specific topic). Native social-preview uploads remain separate. |
-| 02 | [Decision 0001](decisions/0001-foundation.md) records the pending V2 proposal and the completed 9-file V1 archive check. |
+| 02 | [Decision 0001](decisions/0001-foundation.md) records the approved V2.1 governance and the completed 9-file V1 archive check. |
 | 03 | All 30 documentation PRs merged; README, AGENTS and CONTRIBUTING read back on main. All Atlas headers preserved. Reserved scope remains inactive. |
 | 04 | [Core](https://github.com/AZWORXSCIENCE/core/tree/46b19bfead19ddebf3462302915ae448273e2425) implements structural checks. [Latest main CI passed](https://github.com/AZWORXSCIENCE/core/actions/runs/49704608130) at commit `5aa21c11d860b39ca18bf6a67a04fac1a99b5b8b`. Independent review remains open. |
 
@@ -44,11 +44,11 @@ No Mission 05 content is authorized by this checkpoint. Do not infer release rea
 
 ## 2026-12-16 continuation checkpoint
 
-- Governance remains proposed, including Decision 0001 and the five / twenty-five allocation. Publishing documentation does not adopt the proposed rules.
+- Governance V2.1 and the five / twenty-five allocation were approved by the founder on 2026-12-16.
 - All 30 reviewed scope/documentation PRs were merged. The organization had no open PRs at the completion check. Do not repeat the branding or scope merges.
 - Verified all 30 README headers and the presence of AGENTS.md and CONTRIBUTING.md on main. Nine V1 archive files matched the original ZIP, as recorded in Decision 0001.
 - Core: 19 local tests and 15 evidence-presence cases passed in the prior review. Latest main CI succeeded. Independent human review remains pending.
-- Keep licenses proposed until the respective works and reuse rights can be confirmed. No license grants, releases, permissions, or scientific validation levels were changed.
+- Multi-license policy approved; individual grants require confirmed rights. No license grants, releases, permissions, or scientific validation levels were changed.
 - Mission 05 is on hold. The owner intends to bring curriculum material from Gemini later. Review provenance and quality before integrating it.
 
 ### Topics verified in GitHub settings
@@ -87,3 +87,9 @@ Existing descriptions were preserved. All repositories have `azworxscience` plus
 | [api](https://github.com/AZWORXSCIENCE/api) | `api` |
 | [web](https://github.com/AZWORXSCIENCE/web) | `science-education` |
 | [visualization](https://github.com/AZWORXSCIENCE/visualization) | `data-visualization` |
+
+## Governance V2.1 — approved 2026-12-16
+Founder Muhammad Fahrul Azwar retains strategic authority. Public contributions use reviewed pull requests; AI assistance must be disclosed and never substitutes for independent or qualified human review. Changes to governance are versioned. Foundation allocation is approved; reserved repositories require separate activation. Mission 05 remains on hold.
+
+## Multi-license policy
+Apache-2.0 for verified-rights original code; CC BY 4.0 for verified-rights original educational content; CC0-1.0 only for explicitly approved datasets with confirmed rights. Branding is reserved to the extent legally protected. Third-party terms and notices remain intact. Record provenance, rights holder, scope and applicable license per file or package before granting rights; unknown rights remain unlicensed by this policy. Public visibility alone is not a license. No blanket grant or retroactive relicensing. See https://www.apache.org/licenses/LICENSE-2.0, https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/publicdomain/zero/1.0/.

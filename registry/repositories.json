@@ -3,31 +3,31 @@
     "name": ".github",
     "group": "Foundation",
     "description": "Organization profile, shared policies and PR templates",
-    "status": "foundation-proposed"
+    "status": "foundation"
   },
   {
     "name": "science",
     "group": "Foundation",
     "description": "Canonical governance, catalog, decisions and standards",
-    "status": "foundation-proposed"
+    "status": "foundation"
   },
   {
     "name": "core",
     "group": "Foundation",
     "description": "Shared concept schemas, validators and reproducibility utilities",
-    "status": "foundation-proposed"
+    "status": "foundation"
   },
   {
     "name": "mathematics",
     "group": "Foundation",
     "description": "Mathematical theory, proofs and executable examples",
-    "status": "foundation-proposed"
+    "status": "foundation"
   },
   {
     "name": "physics",
     "group": "Foundation",
     "description": "Physical science theory and safe virtual models",
-    "status": "foundation-proposed"
+    "status": "foundation"
   },
   {
     "name": "chemistry",

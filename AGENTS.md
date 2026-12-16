@@ -1,6 +1,6 @@
 # AGENTS.md — AZWORX Science
 
-Status: proposed instructions; V2 governance remains pending founder approval. See the [V2 proposal](https://github.com/AZWORXSCIENCE/science/blob/main/decisions/0001-foundation.md). Scope: repository and descendants unless more specific approved instructions apply.
+Status: approved V2.1 governance instructions. See the [V2.1 decision](https://github.com/AZWORXSCIENCE/science/blob/main/decisions/0001-foundation.md). Scope: repository and descendants unless more specific approved instructions apply.
 
 ## Mission
 Build a sourced, reproducible scientific education library. Read `MASTER_BLUEPRINT.md` and repository-specific instructions before changing files. Inspect Git history and current work; continue from verified checkpoints. Use the smallest effective solution.
@@ -31,4 +31,10 @@ Build a sourced, reproducible scientific education library. Read `MASTER_BLUEPRI
 Include repository, branch, exact commit, files changed, tests passed/failed/skipped, actual CI run links if available, evidence status, licensing notes, open blockers and next step. Never claim inaccessible work is complete.
 
 ## Repository-specific scope
-Canonical governance, catalog, decisions and standards. Next gate: review the proposed V2 baseline and preserve the V1 archive.
+Canonical governance, catalog, decisions and standards. Next gate: follow the approved V2.1 baseline and preserve the V1 archive.
+
+## Governance V2.1 — approved 2026-12-16
+Founder Muhammad Fahrul Azwar retains strategic authority. Public contributions use reviewed pull requests; AI assistance must be disclosed and never substitutes for independent or qualified human review. Changes to governance are versioned. Foundation allocation is approved; reserved repositories require separate activation. Mission 05 remains on hold.
+
+## Multi-license policy
+Apache-2.0 for verified-rights original code; CC BY 4.0 for verified-rights original educational content; CC0-1.0 only for explicitly approved datasets with confirmed rights. Branding is reserved to the extent legally protected. Third-party terms and notices remain intact. Record provenance, rights holder, scope and applicable license per file or package before granting rights; unknown rights remain unlicensed by this policy. Public visibility alone is not a license. No blanket grant or retroactive relicensing. See https://www.apache.org/licenses/LICENSE-2.0, https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/publicdomain/zero/1.0/.
