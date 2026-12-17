@@ -1,0 +1,460 @@
+{
+  "status": "research-handoff-planned",
+  "schema_version": "1.2.0",
+  "baseline": "Mission 07 pinned closeout",
+  "core_candidate": "afaa6422fdb2fd338a66fa247a1ca41281f134a2",
+  "nodes": [
+    {
+      "repository": "artificial-intelligence",
+      "id": "artificial-intelligence.fundamentals.machine-learning",
+      "slug": "machine-learning",
+      "prerequisites": [
+        "statistics.modeling.correlation-regression",
+        "computer-science.algorithms.algorithm-design"
+      ]
+    },
+    {
+      "repository": "artificial-intelligence",
+      "id": "artificial-intelligence.fundamentals.supervised-learning",
+      "slug": "supervised-learning",
+      "prerequisites": [
+        "artificial-intelligence.fundamentals.machine-learning",
+        "statistics.modeling.correlation-regression"
+      ]
+    },
+    {
+      "repository": "artificial-intelligence",
+      "id": "artificial-intelligence.fundamentals.unsupervised-learning",
+      "slug": "unsupervised-learning",
+      "prerequisites": [
+        "artificial-intelligence.fundamentals.machine-learning",
+        "math.geometry.vectors-2d",
+        "statistics.descriptive.summary"
+      ]
+    },
+    {
+      "repository": "artificial-intelligence",
+      "id": "artificial-intelligence.fundamentals.loss-functions",
+      "slug": "loss-functions",
+      "prerequisites": [
+        "artificial-intelligence.fundamentals.supervised-learning",
+        "math.calculus.derivative-intro"
+      ]
+    },
+    {
+      "repository": "artificial-intelligence",
+      "id": "artificial-intelligence.fundamentals.neural-networks",
+      "slug": "neural-networks",
+      "prerequisites": [
+        "artificial-intelligence.fundamentals.loss-functions",
+        "math.geometry.vectors-2d",
+        "math.calculus.derivative-intro"
+      ]
+    },
+    {
+      "repository": "artificial-intelligence",
+      "id": "artificial-intelligence.fundamentals.model-evaluation",
+      "slug": "model-evaluation",
+      "prerequisites": [
+        "artificial-intelligence.fundamentals.supervised-learning",
+        "artificial-intelligence.fundamentals.loss-functions",
+        "statistics.probability.distributions"
+      ]
+    },
+    {
+      "repository": "robotics",
+      "id": "robotics.fundamentals.coordinate-systems",
+      "slug": "coordinate-systems",
+      "prerequisites": [
+        "math.geometry.vectors-2d",
+        "math.trigonometry.right-triangles"
+      ]
+    },
+    {
+      "repository": "robotics",
+      "id": "robotics.fundamentals.kinematics",
+      "slug": "kinematics",
+      "prerequisites": [
+        "robotics.fundamentals.coordinate-systems",
+        "physics.mechanics.uniform-motion"
+      ]
+    },
+    {
+      "repository": "robotics",
+      "id": "robotics.fundamentals.virtual-sensors",
+      "slug": "virtual-sensors",
+      "prerequisites": [
+        "robotics.fundamentals.coordinate-systems",
+        "physics.measurement.si-units"
+      ]
+    },
+    {
+      "repository": "robotics",
+      "id": "robotics.fundamentals.actuators",
+      "slug": "actuators",
+      "prerequisites": [
+        "physics.mechanics.newtons-second-law",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "repository": "robotics",
+      "id": "robotics.fundamentals.feedback-control",
+      "slug": "feedback-control",
+      "prerequisites": [
+        "robotics.fundamentals.virtual-sensors",
+        "robotics.fundamentals.actuators",
+        "math.functions.linear-functions"
+      ]
+    },
+    {
+      "repository": "robotics",
+      "id": "robotics.fundamentals.virtual-robot-simulation",
+      "slug": "virtual-robot-simulation",
+      "prerequisites": [
+        "robotics.fundamentals.kinematics",
+        "robotics.fundamentals.feedback-control",
+        "computer-science.algorithms.algorithm-design"
+      ]
+    },
+    {
+      "repository": "quantum",
+      "id": "quantum.fundamentals.quantum-states",
+      "slug": "quantum-states",
+      "prerequisites": [
+        "chemistry.fundamentals.atomic-structure",
+        "math.probability.discrete-intro"
+      ]
+    },
+    {
+      "repository": "quantum",
+      "id": "quantum.fundamentals.superposition",
+      "slug": "superposition",
+      "prerequisites": [
+        "quantum.fundamentals.quantum-states",
+        "math.geometry.vectors-2d"
+      ]
+    },
+    {
+      "repository": "quantum",
+      "id": "quantum.fundamentals.measurement",
+      "slug": "measurement",
+      "prerequisites": [
+        "quantum.fundamentals.superposition",
+        "math.probability.discrete-intro"
+      ]
+    },
+    {
+      "repository": "quantum",
+      "id": "quantum.fundamentals.qubits",
+      "slug": "qubits",
+      "prerequisites": [
+        "quantum.fundamentals.measurement"
+      ]
+    },
+    {
+      "repository": "quantum",
+      "id": "quantum.fundamentals.quantum-gates",
+      "slug": "quantum-gates",
+      "prerequisites": [
+        "quantum.fundamentals.qubits"
+      ]
+    },
+    {
+      "repository": "quantum",
+      "id": "quantum.fundamentals.entanglement",
+      "slug": "entanglement",
+      "prerequisites": [
+        "quantum.fundamentals.qubits",
+        "quantum.fundamentals.measurement"
+      ]
+    },
+    {
+      "repository": "engineering",
+      "id": "engineering.fundamentals.statics",
+      "slug": "statics",
+      "prerequisites": [
+        "physics.mechanics.newtons-second-law",
+        "math.geometry.vectors-2d"
+      ]
+    },
+    {
+      "repository": "engineering",
+      "id": "engineering.fundamentals.dynamics",
+      "slug": "dynamics",
+      "prerequisites": [
+        "physics.mechanics.newtons-second-law",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "repository": "engineering",
+      "id": "engineering.fundamentals.stress-strain",
+      "slug": "stress-strain",
+      "prerequisites": [
+        "engineering.fundamentals.statics",
+        "physics.measurement.si-units"
+      ]
+    },
+    {
+      "repository": "engineering",
+      "id": "engineering.fundamentals.thermodynamics",
+      "slug": "thermodynamics",
+      "prerequisites": [
+        "physics.mechanics.energy-conservation",
+        "physics.measurement.si-units"
+      ]
+    },
+    {
+      "repository": "engineering",
+      "id": "engineering.fundamentals.system-modeling",
+      "slug": "system-modeling",
+      "prerequisites": [
+        "engineering.fundamentals.dynamics",
+        "math.functions.linear-functions"
+      ]
+    },
+    {
+      "repository": "engineering",
+      "id": "engineering.fundamentals.optimization",
+      "slug": "optimization",
+      "prerequisites": [
+        "engineering.fundamentals.system-modeling",
+        "math.calculus.derivative-intro"
+      ]
+    },
+    {
+      "repository": "energy",
+      "id": "energy.fundamentals.energy-conversion",
+      "slug": "energy-conversion",
+      "prerequisites": [
+        "physics.mechanics.energy-conservation",
+        "physics.measurement.si-units"
+      ]
+    },
+    {
+      "repository": "energy",
+      "id": "energy.fundamentals.efficiency",
+      "slug": "efficiency",
+      "prerequisites": [
+        "energy.fundamentals.energy-conversion",
+        "math.algebra.linear-equations"
+      ]
+    },
+    {
+      "repository": "energy",
+      "id": "energy.fundamentals.solar-energy",
+      "slug": "solar-energy",
+      "prerequisites": [
+        "energy.fundamentals.efficiency",
+        "earth-science.atmosphere.weather-climate"
+      ]
+    },
+    {
+      "repository": "energy",
+      "id": "energy.fundamentals.wind-energy",
+      "slug": "wind-energy",
+      "prerequisites": [
+        "energy.fundamentals.efficiency",
+        "earth-science.atmosphere.weather-climate"
+      ]
+    },
+    {
+      "repository": "energy",
+      "id": "energy.fundamentals.energy-storage",
+      "slug": "energy-storage",
+      "prerequisites": [
+        "energy.fundamentals.energy-conversion",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "repository": "energy",
+      "id": "energy.fundamentals.sustainability",
+      "slug": "sustainability",
+      "prerequisites": [
+        "energy.fundamentals.solar-energy",
+        "energy.fundamentals.wind-energy",
+        "energy.fundamentals.energy-storage"
+      ]
+    },
+    {
+      "repository": "materials-science",
+      "id": "materials-science.fundamentals.crystal-structures",
+      "slug": "crystal-structures",
+      "prerequisites": [
+        "chemistry.fundamentals.atomic-structure",
+        "chemistry.fundamentals.chemical-bonding"
+      ]
+    },
+    {
+      "repository": "materials-science",
+      "id": "materials-science.fundamentals.material-classification",
+      "slug": "material-classification",
+      "prerequisites": [
+        "materials-science.fundamentals.crystal-structures",
+        "chemistry.fundamentals.chemical-bonding"
+      ]
+    },
+    {
+      "repository": "materials-science",
+      "id": "materials-science.fundamentals.elasticity",
+      "slug": "elasticity",
+      "prerequisites": [
+        "materials-science.fundamentals.material-classification",
+        "physics.mechanics.newtons-second-law"
+      ]
+    },
+    {
+      "repository": "materials-science",
+      "id": "materials-science.fundamentals.thermal-properties",
+      "slug": "thermal-properties",
+      "prerequisites": [
+        "materials-science.fundamentals.material-classification",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "repository": "materials-science",
+      "id": "materials-science.fundamentals.electrical-properties",
+      "slug": "electrical-properties",
+      "prerequisites": [
+        "materials-science.fundamentals.material-classification",
+        "chemistry.fundamentals.atomic-structure"
+      ]
+    },
+    {
+      "repository": "materials-science",
+      "id": "materials-science.fundamentals.material-selection",
+      "slug": "material-selection",
+      "prerequisites": [
+        "materials-science.fundamentals.elasticity",
+        "materials-science.fundamentals.thermal-properties",
+        "materials-science.fundamentals.electrical-properties"
+      ]
+    },
+    {
+      "repository": "neuroscience",
+      "id": "neuroscience.fundamentals.neuron-structure",
+      "slug": "neuron-structure",
+      "prerequisites": [
+        "biology.cell.cell-structure"
+      ]
+    },
+    {
+      "repository": "neuroscience",
+      "id": "neuroscience.fundamentals.membrane-potential",
+      "slug": "membrane-potential",
+      "prerequisites": [
+        "neuroscience.fundamentals.neuron-structure",
+        "biology.cell.membrane-transport"
+      ]
+    },
+    {
+      "repository": "neuroscience",
+      "id": "neuroscience.fundamentals.synapses",
+      "slug": "synapses",
+      "prerequisites": [
+        "neuroscience.fundamentals.neuron-structure",
+        "neuroscience.fundamentals.membrane-potential"
+      ]
+    },
+    {
+      "repository": "neuroscience",
+      "id": "neuroscience.fundamentals.neural-signaling",
+      "slug": "neural-signaling",
+      "prerequisites": [
+        "neuroscience.fundamentals.membrane-potential",
+        "neuroscience.fundamentals.synapses"
+      ]
+    },
+    {
+      "repository": "neuroscience",
+      "id": "neuroscience.fundamentals.neural-networks",
+      "slug": "neural-networks",
+      "prerequisites": [
+        "neuroscience.fundamentals.neural-signaling"
+      ]
+    },
+    {
+      "repository": "neuroscience",
+      "id": "neuroscience.fundamentals.neuroplasticity",
+      "slug": "neuroplasticity",
+      "prerequisites": [
+        "neuroscience.fundamentals.neural-networks",
+        "neuroscience.fundamentals.synapses"
+      ]
+    },
+    {
+      "repository": "aerospace",
+      "id": "aerospace.fundamentals.atmosphere",
+      "slug": "atmosphere",
+      "prerequisites": [
+        "earth-science.atmosphere.weather-climate",
+        "physics.measurement.si-units"
+      ]
+    },
+    {
+      "repository": "aerospace",
+      "id": "aerospace.fundamentals.aerodynamics",
+      "slug": "aerodynamics",
+      "prerequisites": [
+        "aerospace.fundamentals.atmosphere",
+        "physics.mechanics.newtons-second-law"
+      ]
+    },
+    {
+      "repository": "aerospace",
+      "id": "aerospace.fundamentals.flight-forces",
+      "slug": "flight-forces",
+      "prerequisites": [
+        "aerospace.fundamentals.aerodynamics",
+        "math.geometry.vectors-2d"
+      ]
+    },
+    {
+      "repository": "aerospace",
+      "id": "aerospace.fundamentals.flight-stability",
+      "slug": "flight-stability",
+      "prerequisites": [
+        "aerospace.fundamentals.flight-forces"
+      ]
+    },
+    {
+      "repository": "aerospace",
+      "id": "aerospace.fundamentals.orbital-mechanics",
+      "slug": "orbital-mechanics",
+      "prerequisites": [
+        "astronomy.mechanics.gravitation-orbits",
+        "physics.mechanics.energy-conservation"
+      ]
+    },
+    {
+      "repository": "aerospace",
+      "id": "aerospace.fundamentals.satellite-motion",
+      "slug": "satellite-motion",
+      "prerequisites": [
+        "aerospace.fundamentals.orbital-mechanics"
+      ]
+    }
+  ],
+  "scope_limitations": {
+    "artificial-intelligence": "Benign toy datasets only. No surveillance, exploitation, gambling, autonomous real-world actions or personal data. Include elementary matrix/vector operations and optimization assumptions as local background; do not create IDs.",
+    "robotics": "Grid/2D classroom virtual robots only; no real robot construction, control of physical equipment, drones, or weapon/target-tracking applications. Explain coordinate transforms and discrete-time control locally.",
+    "quantum": "Idealized one/two-qubit educational state math only; explain complex arithmetic, matrices and tensor products locally; no hardware or cryptographic exploitation.",
+    "engineering": "Classroom idealized static/dynamic and thermal examples; no structural safety certification, hazardous construction, pressure systems, real-world operational design or procurement. Introduce missing statics/thermal math locally.",
+    "energy": "Conceptual renewable energy and abstract energy accounting only; no live electrical work, batteries construction, hazardous fuels, reactors or installation procedures. Introduce power and thermal background locally.",
+    "materials-science": "Ordinary benign material examples; no hazardous material processing, synthesis, high-pressure/high-temperature experiments, weapon optimization or safety-critical design. Introduce geometry and solid-state concepts locally.",
+    "neuroscience": "Nonclinical conceptual biology and toy models only; no clinical diagnosis, stimulation, drugs, human/animal experiments, interventions or personal data. Explain electrochemical gradients conceptually.",
+    "aerospace": "Civil aerospace conceptual physics only; qualitative flight forces/stability and idealized natural astronomical orbit motion. No aircraft/rocket/drone construction, propulsion, trajectories for targeting, guidance, navigation/control implementation, operational calculations, or real flight instructions. Use dimensionless classroom examples or natural celestial motion."
+  },
+  "graph_check": {
+    "total_nodes": 96,
+    "total_edges": 188,
+    "new_edges": 97,
+    "missing": 0,
+    "cycles": 0
+  },
+  "core_merged_revision": "538f9dc36969837593076d0c4921b22f181a10e8",
+  "core_postmerge_ci": 50005256298
+}

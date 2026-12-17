@@ -21,14 +21,14 @@ V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archi
 | [computer-science](https://github.com/AZWORXSCIENCE/computer-science) | Fundamental Sciences | Algorithms, data structures and computational theory | draft-active |
 | [astronomy](https://github.com/AZWORXSCIENCE/astronomy) | Fundamental Sciences | Observational astronomy and astrophysical concepts | draft-active |
 | [earth-science](https://github.com/AZWORXSCIENCE/earth-science) | Fundamental Sciences | Geology, climate and Earth systems | draft-active |
-| [artificial-intelligence](https://github.com/AZWORXSCIENCE/artificial-intelligence) | Applied & Advanced Sciences | Machine learning, educational models and evaluation | reserved |
-| [robotics](https://github.com/AZWORXSCIENCE/robotics) | Applied & Advanced Sciences | Virtual robotics, kinematics and control concepts | reserved |
-| [quantum](https://github.com/AZWORXSCIENCE/quantum) | Applied & Advanced Sciences | Quantum theory and educational computing | reserved |
-| [engineering](https://github.com/AZWORXSCIENCE/engineering) | Applied & Advanced Sciences | General engineering principles and modeling | reserved |
-| [energy](https://github.com/AZWORXSCIENCE/energy) | Applied & Advanced Sciences | Energy systems, efficiency and sustainability | reserved |
-| [materials-science](https://github.com/AZWORXSCIENCE/materials-science) | Applied & Advanced Sciences | Material properties and conceptual models | reserved |
-| [neuroscience](https://github.com/AZWORXSCIENCE/neuroscience) | Applied & Advanced Sciences | Neuroscience education and safe computational models | reserved |
-| [aerospace](https://github.com/AZWORXSCIENCE/aerospace) | Applied & Advanced Sciences | Civil aerospace education and astronomy-related models | reserved |
+| [artificial-intelligence](https://github.com/AZWORXSCIENCE/artificial-intelligence) | Applied & Advanced Sciences | Machine learning, educational models and evaluation | draft-active |
+| [robotics](https://github.com/AZWORXSCIENCE/robotics) | Applied & Advanced Sciences | Virtual robotics, kinematics and control concepts | draft-active |
+| [quantum](https://github.com/AZWORXSCIENCE/quantum) | Applied & Advanced Sciences | Quantum theory and educational computing | draft-active |
+| [engineering](https://github.com/AZWORXSCIENCE/engineering) | Applied & Advanced Sciences | General engineering principles and modeling | draft-active |
+| [energy](https://github.com/AZWORXSCIENCE/energy) | Applied & Advanced Sciences | Energy systems, efficiency and sustainability | draft-active |
+| [materials-science](https://github.com/AZWORXSCIENCE/materials-science) | Applied & Advanced Sciences | Material properties and conceptual models | draft-active |
+| [neuroscience](https://github.com/AZWORXSCIENCE/neuroscience) | Applied & Advanced Sciences | Neuroscience education and safe computational models | draft-active |
+| [aerospace](https://github.com/AZWORXSCIENCE/aerospace) | Applied & Advanced Sciences | Civil aerospace education and astronomy-related models | draft-active |
 | [simulation](https://github.com/AZWORXSCIENCE/simulation) | Research & Infrastructure | Shared bounded simulation interfaces | reserved |
 | [datasets](https://github.com/AZWORXSCIENCE/datasets) | Research & Infrastructure | Licensed dataset manifests and provenance | reserved |
 | [research](https://github.com/AZWORXSCIENCE/research) | Research & Infrastructure | Reproducible research records | reserved |
@@ -76,3 +76,7 @@ See [scientific standard](standards/SCIENTIFIC_STANDARD.md), [repository registr
 ## Mission 07 engineering closeout — 2026-12-17
 
 Six draft-active domains integrated (36 new concepts; 48 total across eight disciplines). All six post-merge CI runs passed; 474/474 pre-merge cases passed. The combined pinned dependency manifests contain 48 unique IDs and 91 prerequisite edges, all resolvable and acyclic. See [closeout evidence](evidence/mission-07-closeout.json) and [Decision 0005](decisions/0005-mission-07-closeout.md). This is engineering evidence only; L0 / NOASSERTION, deferred human and rights review, and 19 reserved repositories remain unchanged. Mission 08 requires separate authorization.
+
+## Mission 08 — Advanced Sciences research preparation (2026-12-17)
+
+Founder requested completion of the preparation, merges and draft activation in the conversation following the explicit remaining-work checklist. Eight advanced disciplines are draft-active on central merge; no material yet integrated. Core schema 1.2.0 merged at 538f9dc36969837593076d0c4921b22f181a10e8; PR and post-merge CI passed. [Inventory](proposals/mission-08-inventory.json) fixes 48 proposed IDs and 97 new prerequisite edges, verified against 48 existing dependency-manifest IDs (96 total, no missing targets or cycles). [Gemini prompt index](proposals/mission-08-gemini/README.md) provides eight separate research prompts; 424 expected files. Scientific sufficiency of prerequisites and content is not independently reviewed. Human review and rights clearance deferred; L0 / NOASSERTION; 11 other repositories remain reserved. No research by ChatGPT, release, deployment or material merge authorized.

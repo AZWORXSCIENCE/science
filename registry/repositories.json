@@ -115,49 +115,97 @@
     "name": "artificial-intelligence",
     "group": "Applied & Advanced Sciences",
     "description": "Machine learning, educational models and evaluation",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "a52d76b31bbdf21888fdd4ee81e4548c116a080e"
+    }
   },
   {
     "name": "robotics",
     "group": "Applied & Advanced Sciences",
     "description": "Virtual robotics, kinematics and control concepts",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "6fcd9e2f3cd3412de7ddf0c40f4916eee70d9a0e"
+    }
   },
   {
     "name": "quantum",
     "group": "Applied & Advanced Sciences",
     "description": "Quantum theory and educational computing",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "588397fd5206cdc996475a8ddbd1ca0ee2833919"
+    }
   },
   {
     "name": "engineering",
     "group": "Applied & Advanced Sciences",
     "description": "General engineering principles and modeling",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "d96898c6361b99524ec9797fcb0a2cba2cf948e4"
+    }
   },
   {
     "name": "energy",
     "group": "Applied & Advanced Sciences",
     "description": "Energy systems, efficiency and sustainability",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "cd3e83dab2767d6ac559cb2a77d97756d2604a0d"
+    }
   },
   {
     "name": "materials-science",
     "group": "Applied & Advanced Sciences",
     "description": "Material properties and conceptual models",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "f3018f32edc07f22e53b61570b1076c2f5b149e1"
+    }
   },
   {
     "name": "neuroscience",
     "group": "Applied & Advanced Sciences",
     "description": "Neuroscience education and safe computational models",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "2f29271d9d955c049ac07b6e6e0fec3502c63d64"
+    }
   },
   {
     "name": "aerospace",
     "group": "Applied & Advanced Sciences",
     "description": "Civil aerospace education and astronomy-related models",
-    "status": "reserved"
+    "status": "draft-active",
+    "research_preparation": {
+      "mission": "08",
+      "planned_concepts": 6,
+      "material_integrated": 0,
+      "preparation_revision": "f2f9ea3efc01e4d78597767730ccb20d273a0d1f"
+    }
   },
   {
     "name": "simulation",
