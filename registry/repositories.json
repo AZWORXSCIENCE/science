@@ -267,31 +267,76 @@
     "name": "simulation",
     "group": "Research & Infrastructure",
     "description": "Shared bounded simulation interfaces",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "09",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_revision": "1e3544ca7a4b89b2b8e0cd009edadd05a9004658",
+      "preparation_pr": 4,
+      "activation": "not-authorized"
+    }
   },
   {
     "name": "datasets",
     "group": "Research & Infrastructure",
     "description": "Licensed dataset manifests and provenance",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "09",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_revision": "83ae641c8feae9719aa4c8e9c56aa25b4a572873",
+      "preparation_pr": 4,
+      "activation": "not-authorized"
+    }
   },
   {
     "name": "research",
     "group": "Research & Infrastructure",
     "description": "Reproducible research records",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "09",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_revision": "a64c26466395886175cd0858555e7141c862ced8",
+      "preparation_pr": 4,
+      "activation": "not-authorized"
+    }
   },
   {
     "name": "validation",
     "group": "Research & Infrastructure",
     "description": "Cross-domain validation protocols",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "09",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_revision": "350a2de019121866d848c63eee51898d59b455cd",
+      "preparation_pr": 4,
+      "activation": "not-authorized"
+    }
   },
   {
     "name": "benchmarks",
     "group": "Research & Infrastructure",
     "description": "Versioned benchmark cases and tolerances",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "09",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_revision": "836045b10de50c4f507cb1f443faa483ab896a36",
+      "preparation_pr": 4,
+      "activation": "not-authorized"
+    }
   },
   {
     "name": "knowledge-graph",
