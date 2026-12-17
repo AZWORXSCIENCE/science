@@ -5,7 +5,7 @@
 Status: founder-approved Governance V2.1 ([decision 0002](decisions/0002-governance-v2.1.md)). Scientific review and release decisions remain separate. Founder: Muhammad Fahrul Azwar. Organization: https://github.com/AZWORXSCIENCE.
 
 ## Revision policy
-V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archive/v1.0/MASTER_BLUEPRINT.md). V1 scientific, evidence, security, licensing and reproducibility requirements remain applicable except where explicitly superseded here. The previous bundle is preserved unchanged under archive/v1.0. V2 supersedes the V1 assumption that only five repositories exist and its initial repository expansion table. All 30 are provisioned; provisioning is not activation. Decision 0003 approves Chemistry for draft-only activation after the Core and central PRs merge; the other 24 reserved domains remain reserved.
+V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archive/v1.0/MASTER_BLUEPRINT.md). V1 scientific, evidence, security, licensing and reproducibility requirements remain applicable except where explicitly superseded here. The previous bundle is preserved unchanged under archive/v1.0. V2 supersedes the V1 assumption that only five repositories exist and its initial repository expansion table. All 30 are provisioned; provisioning is not activation. Decisions 0003 and 0004 approve the six Fundamental Sciences repositories for draft-only activation after the required Core and central merges. The other 19 reserved repositories remain reserved.
 
 ## Catalog
 | Repository | Group | Responsibility | Status |
@@ -16,11 +16,11 @@ V2 is a controlled architecture amendment to the complete [V1.0 blueprint](archi
 | [mathematics](https://github.com/AZWORXSCIENCE/mathematics) | Foundation | Mathematical theory, proofs and executable examples | foundation |
 | [physics](https://github.com/AZWORXSCIENCE/physics) | Foundation | Physical science theory and safe virtual models | foundation |
 | [chemistry](https://github.com/AZWORXSCIENCE/chemistry) | Fundamental Sciences | Conceptual chemistry, properties and safe virtual models | draft-active |
-| [biology](https://github.com/AZWORXSCIENCE/biology) | Fundamental Sciences | Biological concepts and educational public datasets | reserved |
-| [statistics](https://github.com/AZWORXSCIENCE/statistics) | Fundamental Sciences | Probability, descriptive statistics and inference | reserved |
-| [computer-science](https://github.com/AZWORXSCIENCE/computer-science) | Fundamental Sciences | Algorithms, data structures and computational theory | reserved |
-| [astronomy](https://github.com/AZWORXSCIENCE/astronomy) | Fundamental Sciences | Observational astronomy and astrophysical concepts | reserved |
-| [earth-science](https://github.com/AZWORXSCIENCE/earth-science) | Fundamental Sciences | Geology, climate and Earth systems | reserved |
+| [biology](https://github.com/AZWORXSCIENCE/biology) | Fundamental Sciences | Biological concepts and educational public datasets | draft-active |
+| [statistics](https://github.com/AZWORXSCIENCE/statistics) | Fundamental Sciences | Probability, descriptive statistics and inference | draft-active |
+| [computer-science](https://github.com/AZWORXSCIENCE/computer-science) | Fundamental Sciences | Algorithms, data structures and computational theory | draft-active |
+| [astronomy](https://github.com/AZWORXSCIENCE/astronomy) | Fundamental Sciences | Observational astronomy and astrophysical concepts | draft-active |
+| [earth-science](https://github.com/AZWORXSCIENCE/earth-science) | Fundamental Sciences | Geology, climate and Earth systems | draft-active |
 | [artificial-intelligence](https://github.com/AZWORXSCIENCE/artificial-intelligence) | Applied & Advanced Sciences | Machine learning, educational models and evaluation | reserved |
 | [robotics](https://github.com/AZWORXSCIENCE/robotics) | Applied & Advanced Sciences | Virtual robotics, kinematics and control concepts | reserved |
 | [quantum](https://github.com/AZWORXSCIENCE/quantum) | Applied & Advanced Sciences | Quantum theory and educational computing | reserved |

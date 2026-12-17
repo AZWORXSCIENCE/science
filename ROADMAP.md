@@ -117,3 +117,8 @@ Owner expanded research preparation to Chemistry, Biology, Statistics, Computer 
 ## Mission 07 — Earth Science readiness extension
 
 Founder authorized Earth Science preparation only; dedicated Gemini prompt deferred. See the [Earth Science plan](proposals/mission-07-earth-science.md) and [six-concept inventory](proposals/mission-07-earth-science-inventory.json). Earlier five-domain inventory and prompts remain unchanged; total Mission 07 preparation scope is six disciplines / 36 concepts / 66 prerequisite edges. Core PR #9 candidate 1c6efa83f4371135c10834d5437e956d53298b07 now supports Earth Science (51/51 contract tests, 12/12 legacy records, 6/6 synthetic Earth metadata records passed locally). Reserved status remains unchanged. No research, activation, scientific certification, new license grant or release.
+
+
+## Mission 07 — Founder-approved six-domain draft activation (2026-12-17)
+
+[Decision 0004](decisions/0004-fundamental-sciences-draft-activation.md) approves Biology, Statistics, Computer Science, Astronomy and Earth Science alongside already-approved Chemistry, conditional on the reviewed Core and central merges. Owner provided all six Gemini handoffs (318 archive files; structural, computational and completeness checks remain separate). Core merged revision e4df870760fdefb39745a0663983d85fba404466; pin it for the six new domains. Preparation merges explicitly approved; material PRs require a separate founder decision. Nineteen other reserved repositories unchanged. No scientific/rights review, certification, license grant or release.

@@ -39,31 +39,31 @@
     "name": "biology",
     "group": "Fundamental Sciences",
     "description": "Biological concepts and educational public datasets",
-    "status": "reserved"
+    "status": "draft-active"
   },
   {
     "name": "statistics",
     "group": "Fundamental Sciences",
     "description": "Probability, descriptive statistics and inference",
-    "status": "reserved"
+    "status": "draft-active"
   },
   {
     "name": "computer-science",
     "group": "Fundamental Sciences",
     "description": "Algorithms, data structures and computational theory",
-    "status": "reserved"
+    "status": "draft-active"
   },
   {
     "name": "astronomy",
     "group": "Fundamental Sciences",
     "description": "Observational astronomy and astrophysical concepts",
-    "status": "reserved"
+    "status": "draft-active"
   },
   {
     "name": "earth-science",
     "group": "Fundamental Sciences",
     "description": "Geology, climate and Earth systems",
-    "status": "reserved"
+    "status": "draft-active"
   },
   {
     "name": "artificial-intelligence",
