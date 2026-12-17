@@ -1,0 +1,1100 @@
+{
+  "date": "2026-12-17",
+  "mission": "08",
+  "scope": "Owner-supplied Gemini research: engineering integration and reproducibility, not independent scientific claim review",
+  "owner_approval": "Owner explicitly selected 'Ya, merge semua PR yang lulus CI' in the Mission 08 integration conversation.",
+  "schema_version": "1.2.0",
+  "core_revision": "538f9dc36969837593076d0c4921b22f181a10e8",
+  "provenance": "Gemini research supplied by founder, original 424 package files retained byte-for-byte by per-domain CI hash checks. ChatGPT integration, structural/tooling tests and evidence only.",
+  "validation_level": "L0",
+  "license": "NOASSERTION",
+  "human_scientific_review": "pending",
+  "rights_clearance": "pending",
+  "external_publication_contents_review": "pending; registry and BibTeX key parity checked only",
+  "domain_results": [
+    {
+      "repository": "artificial-intelligence",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/artificial-intelligence/pull/5",
+      "candidate_revision": "9be7944eb7f3440dc2e1c313317a1a6e616f1e0b",
+      "revision": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "pre_merge_ci": {
+        "id": 50067982728,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/artificial-intelligence/actions/runs/50067982728"
+      },
+      "post_merge_ci": {
+        "id": 50068177432,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/artificial-intelligence/actions/runs/50068177432"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 73,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 51,
+      "archive_sha256": "034aefc74d470b024b1253c7476563293bebba93f3809c8a2834cee4a452536c"
+    },
+    {
+      "repository": "robotics",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/robotics/pull/5",
+      "candidate_revision": "8f8154d2fdac66034d510f1cac178e73f1aa4b47",
+      "revision": "0a743fa32c700e8148338225b2bcb9d3cd883450",
+      "pre_merge_ci": {
+        "id": 50068022409,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/robotics/actions/runs/50068022409"
+      },
+      "post_merge_ci": {
+        "id": 50068228808,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/robotics/actions/runs/50068228808"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 78,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 17,
+      "archive_sha256": "6ee68f5ddff861889be20ef895d18b63bb8e3785258c67bbfb260d171bddce54"
+    },
+    {
+      "repository": "quantum",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/quantum/pull/5",
+      "candidate_revision": "080d1eefaf45c9c54ba9853e528e279736a0ff6e",
+      "revision": "78cb003a07cd86942a5d51c21a0616e503cbde4e",
+      "pre_merge_ci": {
+        "id": 50068026626,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/quantum/actions/runs/50068026626"
+      },
+      "post_merge_ci": {
+        "id": 50068197084,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/quantum/actions/runs/50068197084"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 78,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 29,
+      "archive_sha256": "b91610dd425a9af1820ea01f2818e1e2721e4bfa4d8c3744538feefb40736a14"
+    },
+    {
+      "repository": "engineering",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/engineering/pull/5",
+      "candidate_revision": "bee6ba941f5fb65e082a7ee0ff1bf358c22d9784",
+      "revision": "61f838a349dd2790f669644f6f86080a7750f0d3",
+      "pre_merge_ci": {
+        "id": 50068048725,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/engineering/actions/runs/50068048725"
+      },
+      "post_merge_ci": {
+        "id": 50068186968,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/engineering/actions/runs/50068186968"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 72,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 24,
+      "archive_sha256": "b0b1c24114fb2e1ea6cbcf79198946ce4b80c07d17f55e65d037b35140a50b39"
+    },
+    {
+      "repository": "energy",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/energy/pull/5",
+      "candidate_revision": "69f6381d37df73e75c404601670cffb71f41e18d",
+      "revision": "3ede707d434ad20d07630f216fbe8759fc2d67ea",
+      "pre_merge_ci": {
+        "id": 50068048518,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/energy/actions/runs/50068048518"
+      },
+      "post_merge_ci": {
+        "id": 50068238217,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/energy/actions/runs/50068238217"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 72,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 39,
+      "archive_sha256": "05ba679969a53da9a7c24667de891796035d371421e0405599957592ab76864a"
+    },
+    {
+      "repository": "materials-science",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/materials-science/pull/5",
+      "candidate_revision": "2dbb37ceac0364579ca9b1db121f731c2c10ba7d",
+      "revision": "e95b55fdc66d2a3550cbf5dea9708a16f4f39f82",
+      "pre_merge_ci": {
+        "id": 50067998553,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/materials-science/actions/runs/50067998553"
+      },
+      "post_merge_ci": {
+        "id": 50068217330,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/materials-science/actions/runs/50068217330"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 72,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 29,
+      "archive_sha256": "6c806c215e9f87c65f4d0d8dc23a3f9cb34b56227cd96632aecd7293a96f5d85"
+    },
+    {
+      "repository": "neuroscience",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/neuroscience/pull/5",
+      "candidate_revision": "e53ee1f5b4f43252d0578f591306b9f0da8d5dae",
+      "revision": "105da8cba5044668e37fbd29810fc41e741f5dea",
+      "pre_merge_ci": {
+        "id": 50068047120,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/neuroscience/actions/runs/50068047120"
+      },
+      "post_merge_ci": {
+        "id": 50068206847,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/neuroscience/actions/runs/50068206847"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 69,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 54,
+      "archive_sha256": "63e537c56488f29e22fe88060c418365de5032cee99d3fe098cd1912568078a2"
+    },
+    {
+      "repository": "aerospace",
+      "pr": 5,
+      "pr_url": "https://github.com/AZWORXSCIENCE/aerospace/pull/5",
+      "candidate_revision": "d165e33e3e8d88fc78b881f52d535175cedeb724",
+      "revision": "1542bc4e88367606040e4dc58e2f0adeffa6b4fc",
+      "pre_merge_ci": {
+        "id": 50068019437,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/aerospace/actions/runs/50068019437"
+      },
+      "post_merge_ci": {
+        "id": 50068167468,
+        "status": "success",
+        "url": "https://github.com/AZWORXSCIENCE/aerospace/actions/runs/50068167468"
+      },
+      "concept_count": 6,
+      "original_files": 53,
+      "cases_passed": 72,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 35,
+      "archive_sha256": "492925179ca7cfa6a118ef74af558706f4f65fe22c24924af5e62ea487e69089"
+    }
+  ],
+  "totals": {
+    "domains": 8,
+    "concepts": 48,
+    "original_files": 424,
+    "test_cases_passed": 586,
+    "failed": 0,
+    "skipped": 0,
+    "source_registry_entries": 278,
+    "pre_merge_ci_passed": 8,
+    "post_merge_ci_passed": 8,
+    "combined_concepts": 96,
+    "combined_edges": 188,
+    "external_prerequisites_verified": 20,
+    "reserved_repositories": 11
+  },
+  "dependency_graph": {
+    "nodes": [
+      {
+        "id": "math.algebra.linear-equations",
+        "repository": "mathematics",
+        "prerequisites": []
+      },
+      {
+        "id": "math.functions.linear-functions",
+        "repository": "mathematics",
+        "prerequisites": [
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "math.geometry.vectors-2d",
+        "repository": "mathematics",
+        "prerequisites": [
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "math.trigonometry.right-triangles",
+        "repository": "mathematics",
+        "prerequisites": [
+          "math.algebra.linear-equations",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "math.calculus.derivative-intro",
+        "repository": "mathematics",
+        "prerequisites": [
+          "math.algebra.linear-equations",
+          "math.functions.linear-functions",
+          "math.trigonometry.right-triangles"
+        ]
+      },
+      {
+        "id": "math.probability.discrete-intro",
+        "repository": "mathematics",
+        "prerequisites": [
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "physics.measurement.si-units",
+        "repository": "physics",
+        "prerequisites": [
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "physics.mechanics.uniform-motion",
+        "repository": "physics",
+        "prerequisites": [
+          "physics.measurement.si-units",
+          "math.functions.linear-functions",
+          "math.geometry.vectors-2d"
+        ]
+      },
+      {
+        "id": "physics.mechanics.constant-acceleration",
+        "repository": "physics",
+        "prerequisites": [
+          "physics.mechanics.uniform-motion",
+          "math.calculus.derivative-intro",
+          "math.trigonometry.right-triangles"
+        ]
+      },
+      {
+        "id": "physics.mechanics.newtons-second-law",
+        "repository": "physics",
+        "prerequisites": [
+          "physics.mechanics.constant-acceleration",
+          "math.geometry.vectors-2d",
+          "math.trigonometry.right-triangles"
+        ]
+      },
+      {
+        "id": "physics.mechanics.energy-conservation",
+        "repository": "physics",
+        "prerequisites": [
+          "physics.mechanics.newtons-second-law",
+          "math.geometry.vectors-2d",
+          "math.calculus.derivative-intro"
+        ]
+      },
+      {
+        "id": "physics.oscillations.simple-pendulum",
+        "repository": "physics",
+        "prerequisites": [
+          "physics.mechanics.newtons-second-law",
+          "physics.mechanics.energy-conservation",
+          "math.trigonometry.right-triangles",
+          "math.calculus.derivative-intro"
+        ]
+      },
+      {
+        "id": "chemistry.fundamentals.atomic-structure",
+        "repository": "chemistry",
+        "prerequisites": [
+          "physics.measurement.si-units"
+        ]
+      },
+      {
+        "id": "chemistry.fundamentals.periodic-trends",
+        "repository": "chemistry",
+        "prerequisites": [
+          "chemistry.fundamentals.atomic-structure"
+        ]
+      },
+      {
+        "id": "chemistry.fundamentals.chemical-bonding",
+        "repository": "chemistry",
+        "prerequisites": [
+          "chemistry.fundamentals.atomic-structure",
+          "chemistry.fundamentals.periodic-trends"
+        ]
+      },
+      {
+        "id": "chemistry.fundamentals.formulas-equations",
+        "repository": "chemistry",
+        "prerequisites": [
+          "chemistry.fundamentals.atomic-structure",
+          "chemistry.fundamentals.chemical-bonding"
+        ]
+      },
+      {
+        "id": "chemistry.quantitative.stoichiometry",
+        "repository": "chemistry",
+        "prerequisites": [
+          "chemistry.fundamentals.formulas-equations",
+          "physics.measurement.si-units",
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "chemistry.quantitative.solution-concentration",
+        "repository": "chemistry",
+        "prerequisites": [
+          "chemistry.quantitative.stoichiometry",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "biology.cell.cell-structure",
+        "repository": "biology",
+        "prerequisites": [
+          "chemistry.fundamentals.chemical-bonding"
+        ]
+      },
+      {
+        "id": "biology.cell.membrane-transport",
+        "repository": "biology",
+        "prerequisites": [
+          "biology.cell.cell-structure",
+          "chemistry.quantitative.solution-concentration"
+        ]
+      },
+      {
+        "id": "biology.metabolism.biomolecules-energy",
+        "repository": "biology",
+        "prerequisites": [
+          "biology.cell.cell-structure",
+          "chemistry.fundamentals.chemical-bonding",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "biology.genetics.dna-gene-expression",
+        "repository": "biology",
+        "prerequisites": [
+          "biology.cell.cell-structure",
+          "biology.metabolism.biomolecules-energy"
+        ]
+      },
+      {
+        "id": "biology.genetics.inheritance",
+        "repository": "biology",
+        "prerequisites": [
+          "biology.genetics.dna-gene-expression",
+          "math.probability.discrete-intro"
+        ]
+      },
+      {
+        "id": "biology.evolution.natural-selection",
+        "repository": "biology",
+        "prerequisites": [
+          "biology.genetics.inheritance"
+        ]
+      },
+      {
+        "id": "statistics.descriptive.summary",
+        "repository": "statistics",
+        "prerequisites": [
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "statistics.probability.distributions",
+        "repository": "statistics",
+        "prerequisites": [
+          "math.probability.discrete-intro",
+          "statistics.descriptive.summary"
+        ]
+      },
+      {
+        "id": "statistics.inference.sampling",
+        "repository": "statistics",
+        "prerequisites": [
+          "statistics.probability.distributions"
+        ]
+      },
+      {
+        "id": "statistics.inference.estimation",
+        "repository": "statistics",
+        "prerequisites": [
+          "statistics.inference.sampling"
+        ]
+      },
+      {
+        "id": "statistics.inference.hypothesis-tests",
+        "repository": "statistics",
+        "prerequisites": [
+          "statistics.inference.estimation"
+        ]
+      },
+      {
+        "id": "statistics.modeling.correlation-regression",
+        "repository": "statistics",
+        "prerequisites": [
+          "statistics.descriptive.summary",
+          "statistics.inference.estimation",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "computer-science.fundamentals.representation",
+        "repository": "computer-science",
+        "prerequisites": [
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "computer-science.algorithms.algorithm-design",
+        "repository": "computer-science",
+        "prerequisites": [
+          "computer-science.fundamentals.representation"
+        ]
+      },
+      {
+        "id": "computer-science.algorithms.complexity",
+        "repository": "computer-science",
+        "prerequisites": [
+          "computer-science.algorithms.algorithm-design",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "computer-science.data-structures.linear",
+        "repository": "computer-science",
+        "prerequisites": [
+          "computer-science.algorithms.algorithm-design",
+          "computer-science.algorithms.complexity"
+        ]
+      },
+      {
+        "id": "computer-science.data-structures.trees-graphs",
+        "repository": "computer-science",
+        "prerequisites": [
+          "computer-science.data-structures.linear"
+        ]
+      },
+      {
+        "id": "computer-science.algorithms.search-sort",
+        "repository": "computer-science",
+        "prerequisites": [
+          "computer-science.data-structures.linear",
+          "computer-science.algorithms.complexity"
+        ]
+      },
+      {
+        "id": "astronomy.fundamentals.scales-distances",
+        "repository": "astronomy",
+        "prerequisites": [
+          "physics.measurement.si-units",
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "astronomy.mechanics.gravitation-orbits",
+        "repository": "astronomy",
+        "prerequisites": [
+          "astronomy.fundamentals.scales-distances",
+          "physics.mechanics.newtons-second-law",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "astronomy.planetary.solar-system",
+        "repository": "astronomy",
+        "prerequisites": [
+          "astronomy.mechanics.gravitation-orbits"
+        ]
+      },
+      {
+        "id": "astronomy.stellar.stars-evolution",
+        "repository": "astronomy",
+        "prerequisites": [
+          "astronomy.fundamentals.scales-distances",
+          "astronomy.planetary.solar-system"
+        ]
+      },
+      {
+        "id": "astronomy.extragalactic.galaxies",
+        "repository": "astronomy",
+        "prerequisites": [
+          "astronomy.stellar.stars-evolution"
+        ]
+      },
+      {
+        "id": "astronomy.cosmology.expansion",
+        "repository": "astronomy",
+        "prerequisites": [
+          "astronomy.extragalactic.galaxies",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "earth-science.geology.earth-structure",
+        "repository": "earth-science",
+        "prerequisites": [
+          "physics.measurement.si-units",
+          "astronomy.planetary.solar-system"
+        ]
+      },
+      {
+        "id": "earth-science.geology.minerals-rocks",
+        "repository": "earth-science",
+        "prerequisites": [
+          "earth-science.geology.earth-structure",
+          "chemistry.fundamentals.chemical-bonding"
+        ]
+      },
+      {
+        "id": "earth-science.geology.plate-tectonics",
+        "repository": "earth-science",
+        "prerequisites": [
+          "earth-science.geology.earth-structure",
+          "earth-science.geology.minerals-rocks",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "earth-science.geology.geologic-processes",
+        "repository": "earth-science",
+        "prerequisites": [
+          "earth-science.geology.minerals-rocks",
+          "earth-science.geology.plate-tectonics"
+        ]
+      },
+      {
+        "id": "earth-science.atmosphere.weather-climate",
+        "repository": "earth-science",
+        "prerequisites": [
+          "earth-science.geology.earth-structure",
+          "physics.mechanics.energy-conservation",
+          "statistics.descriptive.summary"
+        ]
+      },
+      {
+        "id": "earth-science.hydrology.earth-systems",
+        "repository": "earth-science",
+        "prerequisites": [
+          "earth-science.geology.geologic-processes",
+          "earth-science.atmosphere.weather-climate",
+          "chemistry.quantitative.solution-concentration"
+        ]
+      },
+      {
+        "id": "artificial-intelligence.fundamentals.loss-functions",
+        "repository": "artificial-intelligence",
+        "prerequisites": [
+          "artificial-intelligence.fundamentals.supervised-learning",
+          "math.calculus.derivative-intro"
+        ]
+      },
+      {
+        "id": "artificial-intelligence.fundamentals.machine-learning",
+        "repository": "artificial-intelligence",
+        "prerequisites": [
+          "statistics.modeling.correlation-regression",
+          "computer-science.algorithms.algorithm-design"
+        ]
+      },
+      {
+        "id": "artificial-intelligence.fundamentals.model-evaluation",
+        "repository": "artificial-intelligence",
+        "prerequisites": [
+          "artificial-intelligence.fundamentals.supervised-learning",
+          "artificial-intelligence.fundamentals.loss-functions",
+          "statistics.probability.distributions"
+        ]
+      },
+      {
+        "id": "artificial-intelligence.fundamentals.neural-networks",
+        "repository": "artificial-intelligence",
+        "prerequisites": [
+          "artificial-intelligence.fundamentals.loss-functions",
+          "math.geometry.vectors-2d",
+          "math.calculus.derivative-intro"
+        ]
+      },
+      {
+        "id": "artificial-intelligence.fundamentals.supervised-learning",
+        "repository": "artificial-intelligence",
+        "prerequisites": [
+          "artificial-intelligence.fundamentals.machine-learning",
+          "statistics.modeling.correlation-regression"
+        ]
+      },
+      {
+        "id": "artificial-intelligence.fundamentals.unsupervised-learning",
+        "repository": "artificial-intelligence",
+        "prerequisites": [
+          "artificial-intelligence.fundamentals.machine-learning",
+          "math.geometry.vectors-2d",
+          "statistics.descriptive.summary"
+        ]
+      },
+      {
+        "id": "robotics.fundamentals.actuators",
+        "repository": "robotics",
+        "prerequisites": [
+          "physics.mechanics.newtons-second-law",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "robotics.fundamentals.coordinate-systems",
+        "repository": "robotics",
+        "prerequisites": [
+          "math.geometry.vectors-2d",
+          "math.trigonometry.right-triangles"
+        ]
+      },
+      {
+        "id": "robotics.fundamentals.feedback-control",
+        "repository": "robotics",
+        "prerequisites": [
+          "robotics.fundamentals.virtual-sensors",
+          "robotics.fundamentals.actuators",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "robotics.fundamentals.kinematics",
+        "repository": "robotics",
+        "prerequisites": [
+          "robotics.fundamentals.coordinate-systems",
+          "physics.mechanics.uniform-motion"
+        ]
+      },
+      {
+        "id": "robotics.fundamentals.virtual-robot-simulation",
+        "repository": "robotics",
+        "prerequisites": [
+          "robotics.fundamentals.kinematics",
+          "robotics.fundamentals.feedback-control",
+          "computer-science.algorithms.algorithm-design"
+        ]
+      },
+      {
+        "id": "robotics.fundamentals.virtual-sensors",
+        "repository": "robotics",
+        "prerequisites": [
+          "robotics.fundamentals.coordinate-systems",
+          "physics.measurement.si-units"
+        ]
+      },
+      {
+        "id": "quantum.fundamentals.entanglement",
+        "repository": "quantum",
+        "prerequisites": [
+          "quantum.fundamentals.qubits",
+          "quantum.fundamentals.measurement"
+        ]
+      },
+      {
+        "id": "quantum.fundamentals.measurement",
+        "repository": "quantum",
+        "prerequisites": [
+          "quantum.fundamentals.superposition",
+          "math.probability.discrete-intro"
+        ]
+      },
+      {
+        "id": "quantum.fundamentals.quantum-gates",
+        "repository": "quantum",
+        "prerequisites": [
+          "quantum.fundamentals.qubits"
+        ]
+      },
+      {
+        "id": "quantum.fundamentals.quantum-states",
+        "repository": "quantum",
+        "prerequisites": [
+          "chemistry.fundamentals.atomic-structure",
+          "math.probability.discrete-intro"
+        ]
+      },
+      {
+        "id": "quantum.fundamentals.qubits",
+        "repository": "quantum",
+        "prerequisites": [
+          "quantum.fundamentals.measurement"
+        ]
+      },
+      {
+        "id": "quantum.fundamentals.superposition",
+        "repository": "quantum",
+        "prerequisites": [
+          "quantum.fundamentals.quantum-states",
+          "math.geometry.vectors-2d"
+        ]
+      },
+      {
+        "id": "engineering.fundamentals.dynamics",
+        "repository": "engineering",
+        "prerequisites": [
+          "physics.mechanics.newtons-second-law",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "engineering.fundamentals.optimization",
+        "repository": "engineering",
+        "prerequisites": [
+          "engineering.fundamentals.system-modeling",
+          "math.calculus.derivative-intro"
+        ]
+      },
+      {
+        "id": "engineering.fundamentals.statics",
+        "repository": "engineering",
+        "prerequisites": [
+          "physics.mechanics.newtons-second-law",
+          "math.geometry.vectors-2d"
+        ]
+      },
+      {
+        "id": "engineering.fundamentals.stress-strain",
+        "repository": "engineering",
+        "prerequisites": [
+          "engineering.fundamentals.statics",
+          "physics.measurement.si-units"
+        ]
+      },
+      {
+        "id": "engineering.fundamentals.system-modeling",
+        "repository": "engineering",
+        "prerequisites": [
+          "engineering.fundamentals.dynamics",
+          "math.functions.linear-functions"
+        ]
+      },
+      {
+        "id": "engineering.fundamentals.thermodynamics",
+        "repository": "engineering",
+        "prerequisites": [
+          "physics.mechanics.energy-conservation",
+          "physics.measurement.si-units"
+        ]
+      },
+      {
+        "id": "energy.fundamentals.efficiency",
+        "repository": "energy",
+        "prerequisites": [
+          "energy.fundamentals.energy-conversion",
+          "math.algebra.linear-equations"
+        ]
+      },
+      {
+        "id": "energy.fundamentals.energy-conversion",
+        "repository": "energy",
+        "prerequisites": [
+          "physics.mechanics.energy-conservation",
+          "physics.measurement.si-units"
+        ]
+      },
+      {
+        "id": "energy.fundamentals.energy-storage",
+        "repository": "energy",
+        "prerequisites": [
+          "energy.fundamentals.energy-conversion",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "energy.fundamentals.solar-energy",
+        "repository": "energy",
+        "prerequisites": [
+          "energy.fundamentals.efficiency",
+          "earth-science.atmosphere.weather-climate"
+        ]
+      },
+      {
+        "id": "energy.fundamentals.sustainability",
+        "repository": "energy",
+        "prerequisites": [
+          "energy.fundamentals.solar-energy",
+          "energy.fundamentals.wind-energy",
+          "energy.fundamentals.energy-storage"
+        ]
+      },
+      {
+        "id": "energy.fundamentals.wind-energy",
+        "repository": "energy",
+        "prerequisites": [
+          "energy.fundamentals.efficiency",
+          "earth-science.atmosphere.weather-climate"
+        ]
+      },
+      {
+        "id": "materials-science.fundamentals.crystal-structures",
+        "repository": "materials-science",
+        "prerequisites": [
+          "chemistry.fundamentals.atomic-structure",
+          "chemistry.fundamentals.chemical-bonding"
+        ]
+      },
+      {
+        "id": "materials-science.fundamentals.elasticity",
+        "repository": "materials-science",
+        "prerequisites": [
+          "materials-science.fundamentals.material-classification",
+          "physics.mechanics.newtons-second-law"
+        ]
+      },
+      {
+        "id": "materials-science.fundamentals.electrical-properties",
+        "repository": "materials-science",
+        "prerequisites": [
+          "materials-science.fundamentals.material-classification",
+          "chemistry.fundamentals.atomic-structure"
+        ]
+      },
+      {
+        "id": "materials-science.fundamentals.material-classification",
+        "repository": "materials-science",
+        "prerequisites": [
+          "materials-science.fundamentals.crystal-structures",
+          "chemistry.fundamentals.chemical-bonding"
+        ]
+      },
+      {
+        "id": "materials-science.fundamentals.material-selection",
+        "repository": "materials-science",
+        "prerequisites": [
+          "materials-science.fundamentals.elasticity",
+          "materials-science.fundamentals.thermal-properties",
+          "materials-science.fundamentals.electrical-properties"
+        ]
+      },
+      {
+        "id": "materials-science.fundamentals.thermal-properties",
+        "repository": "materials-science",
+        "prerequisites": [
+          "materials-science.fundamentals.material-classification",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "neuroscience.fundamentals.membrane-potential",
+        "repository": "neuroscience",
+        "prerequisites": [
+          "neuroscience.fundamentals.neuron-structure",
+          "biology.cell.membrane-transport"
+        ]
+      },
+      {
+        "id": "neuroscience.fundamentals.neural-networks",
+        "repository": "neuroscience",
+        "prerequisites": [
+          "neuroscience.fundamentals.neural-signaling"
+        ]
+      },
+      {
+        "id": "neuroscience.fundamentals.neural-signaling",
+        "repository": "neuroscience",
+        "prerequisites": [
+          "neuroscience.fundamentals.membrane-potential",
+          "neuroscience.fundamentals.synapses"
+        ]
+      },
+      {
+        "id": "neuroscience.fundamentals.neuron-structure",
+        "repository": "neuroscience",
+        "prerequisites": [
+          "biology.cell.cell-structure"
+        ]
+      },
+      {
+        "id": "neuroscience.fundamentals.neuroplasticity",
+        "repository": "neuroscience",
+        "prerequisites": [
+          "neuroscience.fundamentals.neural-networks",
+          "neuroscience.fundamentals.synapses"
+        ]
+      },
+      {
+        "id": "neuroscience.fundamentals.synapses",
+        "repository": "neuroscience",
+        "prerequisites": [
+          "neuroscience.fundamentals.neuron-structure",
+          "neuroscience.fundamentals.membrane-potential"
+        ]
+      },
+      {
+        "id": "aerospace.fundamentals.aerodynamics",
+        "repository": "aerospace",
+        "prerequisites": [
+          "aerospace.fundamentals.atmosphere",
+          "physics.mechanics.newtons-second-law"
+        ]
+      },
+      {
+        "id": "aerospace.fundamentals.atmosphere",
+        "repository": "aerospace",
+        "prerequisites": [
+          "earth-science.atmosphere.weather-climate",
+          "physics.measurement.si-units"
+        ]
+      },
+      {
+        "id": "aerospace.fundamentals.flight-forces",
+        "repository": "aerospace",
+        "prerequisites": [
+          "aerospace.fundamentals.aerodynamics",
+          "math.geometry.vectors-2d"
+        ]
+      },
+      {
+        "id": "aerospace.fundamentals.flight-stability",
+        "repository": "aerospace",
+        "prerequisites": [
+          "aerospace.fundamentals.flight-forces"
+        ]
+      },
+      {
+        "id": "aerospace.fundamentals.orbital-mechanics",
+        "repository": "aerospace",
+        "prerequisites": [
+          "astronomy.mechanics.gravitation-orbits",
+          "physics.mechanics.energy-conservation"
+        ]
+      },
+      {
+        "id": "aerospace.fundamentals.satellite-motion",
+        "repository": "aerospace",
+        "prerequisites": [
+          "aerospace.fundamentals.orbital-mechanics"
+        ]
+      }
+    ],
+    "node_count": 96,
+    "edge_count": 188,
+    "previous_count": 48,
+    "new_count": 48,
+    "new_edges": 97,
+    "missing_targets": 0,
+    "cycles": 0
+  },
+  "previous_prerequisites": [
+    {
+      "id": "statistics.modeling.correlation-regression",
+      "verified": true,
+      "revision": "78d02c1fcfda9b41e57b4316f8ad4b784c66beee"
+    },
+    {
+      "id": "computer-science.algorithms.algorithm-design",
+      "verified": true,
+      "revision": "4ccab318e8f1aa281124582bb27f1234d8101981"
+    },
+    {
+      "id": "math.geometry.vectors-2d",
+      "verified": true,
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be"
+    },
+    {
+      "id": "statistics.descriptive.summary",
+      "verified": true,
+      "revision": "78d02c1fcfda9b41e57b4316f8ad4b784c66beee"
+    },
+    {
+      "id": "math.calculus.derivative-intro",
+      "verified": true,
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be"
+    },
+    {
+      "id": "statistics.probability.distributions",
+      "verified": true,
+      "revision": "78d02c1fcfda9b41e57b4316f8ad4b784c66beee"
+    },
+    {
+      "id": "math.trigonometry.right-triangles",
+      "verified": true,
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be"
+    },
+    {
+      "id": "physics.mechanics.uniform-motion",
+      "verified": true,
+      "revision": "bd667b13729a9453057008b7325aedb71e62f21d"
+    },
+    {
+      "id": "physics.measurement.si-units",
+      "verified": true,
+      "revision": "bd667b13729a9453057008b7325aedb71e62f21d"
+    },
+    {
+      "id": "physics.mechanics.newtons-second-law",
+      "verified": true,
+      "revision": "bd667b13729a9453057008b7325aedb71e62f21d"
+    },
+    {
+      "id": "physics.mechanics.energy-conservation",
+      "verified": true,
+      "revision": "bd667b13729a9453057008b7325aedb71e62f21d"
+    },
+    {
+      "id": "math.functions.linear-functions",
+      "verified": true,
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be"
+    },
+    {
+      "id": "chemistry.fundamentals.atomic-structure",
+      "verified": true,
+      "revision": "f04e72003e840a1c5ade7339a79e49d3ab72ea14"
+    },
+    {
+      "id": "math.probability.discrete-intro",
+      "verified": true,
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be"
+    },
+    {
+      "id": "math.algebra.linear-equations",
+      "verified": true,
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be"
+    },
+    {
+      "id": "earth-science.atmosphere.weather-climate",
+      "verified": true,
+      "revision": "b5402277a5d3b3c78944edef58f9884f9eeb8dfa"
+    },
+    {
+      "id": "chemistry.fundamentals.chemical-bonding",
+      "verified": true,
+      "revision": "f04e72003e840a1c5ade7339a79e49d3ab72ea14"
+    },
+    {
+      "id": "biology.cell.cell-structure",
+      "verified": true,
+      "revision": "324f6864e1874d84152cbc47aa71ef1b93bb06fe"
+    },
+    {
+      "id": "biology.cell.membrane-transport",
+      "verified": true,
+      "revision": "324f6864e1874d84152cbc47aa71ef1b93bb06fe"
+    },
+    {
+      "id": "astronomy.mechanics.gravitation-orbits",
+      "verified": true,
+      "revision": "0dcd0f8690d05176687e06bec50c15ec28a5fcd0"
+    }
+  ],
+  "constraints": "No new license grants, scientific certification, release, deployment, activation of additional repositories or next mission authorization."
+}
