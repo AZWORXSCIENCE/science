@@ -1,0 +1,832 @@
+{
+  "mission": "09",
+  "scope": "local engineering audit and domain probes only, no full acceptance execution",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "lanes": {
+    "benchmarks": {
+      "archive_sha256": "3a1849ed32ed9e220c730f48a7fc987d0568911cbdc644c0efa4b4a0f6b3cf6c",
+      "files": {
+        "ACCEPTANCE_CASES.json": "bfdea963f798ff5898fc4cee93781609ef6d45c5e65eb881f19bbf75020f2ac1",
+        "CONTRACT_PROPOSAL.json": "2856eeba0e80000ba11c6fc43fe5ba0273fef0afab78b9555a93047abfb8bcf8",
+        "IMPLEMENTATION_HANDOFF.md": "fe1f0b46e741147192103652595b4b2f511b50c117a5444e54fe66586bd2af18",
+        "MANIFEST.json": "bee95e7e7f8f20935e9ae20dd50ccb2a7300b0432b6fa1439b4afa5e1e761cad",
+        "REFERENCES.bib": "be17b2713102c72ac7bf153bfd883f2e2471d15aae7703627d2b6327617f4520",
+        "RESEARCH_REPORT.md": "18636a16b8f16cfec11495db8a40d2738da427c44a23b98a6f18474542651e17",
+        "REUSE_MATRIX.json": "d6a2b3570cf20315a30d344d8ec947bbe0eb4af8b3e37901ae4898d751cfe7ba",
+        "RISK_REGISTER.md": "c2f8efcc8c51cb1c4af49ac1a448d005dff1953bbd816d8ddf2529fe407e1282",
+        "SOURCE_REGISTRY.json": "54d090f2217321cec30f2e49b28146cffae3886317ca2f0b7a052b805f8219f1"
+      },
+      "cases_NOT_RUN": 16,
+      "source_registry_entries": 48,
+      "bibtex_key_parity": true,
+      "missing_case_source_keys": {},
+      "schema_checks": [
+        {
+          "contract": "benchmarks.case-spec.v0.1",
+          "status": "NO_SCHEMA"
+        },
+        {
+          "contract": "benchmarks.result-record.v0.1",
+          "status": "NO_SCHEMA"
+        }
+      ],
+      "domain_probes": [
+        {
+          "id": "BM-AC-015 sorted comparison counts",
+          "actual": [
+            5120,
+            5120,
+            5120,
+            5120,
+            5120
+          ],
+          "expected": [
+            5120,
+            5120,
+            5120,
+            5120,
+            5120
+          ],
+          "pass": true
+        },
+        {
+          "id": "BM-AC-015 hashset counts",
+          "actual": [
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ]
+          ],
+          "expected": [
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ],
+            [
+              false,
+              2000,
+              2000
+            ]
+          ],
+          "pass": true
+        },
+        {
+          "id": "BM-AC-015 quadratic counts",
+          "actual": [
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ]
+          ],
+          "expected": [
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ],
+            [
+              false,
+              1999000
+            ]
+          ],
+          "pass": true
+        },
+        {
+          "id": "Euler step halving error monotonicity",
+          "actual": [
+            0.0352223681975502,
+            0.017268196215363907,
+            0.008546496859612396,
+            0.0042512507581377035
+          ],
+          "expected": {
+            "strictly_decreasing": true
+          },
+          "pass": true
+        }
+      ]
+    },
+    "datasets": {
+      "archive_sha256": "0e264db95ed7684934e2af05f71e3fdb8381959b3cf22b470f45b75ffff8263a",
+      "files": {
+        "ACCEPTANCE_CASES.json": "0741bdd513e90fd150f3dace178a1ee421128bfa2794a5db66aa7c44fb48f035",
+        "CONTRACT_PROPOSAL.json": "a4c62240db2f7964d1ee70d8053872aea68ff7b754f1f38ca310d6387a964ade",
+        "IMPLEMENTATION_HANDOFF.md": "018a46f8fcd5f9006dab3a60890cd32fe66f6d7d5b1fa911da0632de995ad198",
+        "MANIFEST.json": "72796f6f1595c0c6356b7cf44d1d970671b3ea064662d900b462c1ff855ee9ed",
+        "REFERENCES.bib": "1a4a7b2c6653b75771861d276e8b2447d4bbcacf2d60f81cb587225d3e83ffb4",
+        "RESEARCH_REPORT.md": "911fd1711a8610ee0fd702c5baa8bdc421d78ccca61f82fd8906bb01c1c8d477",
+        "REUSE_MATRIX.json": "d63cf20e58cf825f5d8fa7f4bb48cd23d388c0f275d002f9efcf92adc9d6260d",
+        "RISK_REGISTER.md": "ca4a189313f62bed84518c91e14e05f06e514b566aa8f572e9051ca42c8c3b61",
+        "SOURCE_REGISTRY.json": "a623d2bb3cf83c87d01f94a16e90dbdd66ddfec32d9ea4b192a72f3f277025d9"
+      },
+      "cases_NOT_RUN": 18,
+      "source_registry_entries": 34,
+      "bibtex_key_parity": true,
+      "missing_case_source_keys": {},
+      "schema_checks": [
+        {
+          "contract": "datasets.manifest.v0.1",
+          "status": "EXAMPLE_ACCEPTED",
+          "errors": []
+        }
+      ],
+      "domain_probes": [
+        {
+          "id": "DS_AC01 JSONL bytes only",
+          "actual": {
+            "sha256": "b2e26bdb0983cb282cddf6a03de307149fb3c5ef487f60290d26ac1949ad482f",
+            "bytes": 228
+          },
+          "expected": {
+            "sha256": "b2e26bdb0983cb282cddf6a03de307149fb3c5ef487f60290d26ac1949ad482f",
+            "bytes": 228
+          },
+          "pass": true
+        },
+        {
+          "id": "DS_AC09 JSONL bytes only",
+          "actual": {
+            "sha256": "ddab95e41290699ed9b368cb6bfa95be799914143e367969db2dc76a2da80e1c",
+            "bytes": 210
+          },
+          "expected": {
+            "sha256": "ddab95e41290699ed9b368cb6bfa95be799914143e367969db2dc76a2da80e1c",
+            "bytes": 210
+          },
+          "pass": true
+        },
+        {
+          "id": "virtual sensor zero variance",
+          "actual": [
+            5.5,
+            5.5,
+            5.5,
+            5.5
+          ],
+          "expected": [
+            5.5,
+            5.5,
+            5.5,
+            5.5
+          ],
+          "pass": true
+        }
+      ]
+    },
+    "research": {
+      "archive_sha256": "bb402445066fab95fc13cfea1073c215721229793825a8080d0ed4c944337ad9",
+      "files": {
+        "ACCEPTANCE_CASES.json": "f5baa331fd0caeeb822e48009bb096bee1a9944f575f23245de3c48a634d802f",
+        "CONTRACT_PROPOSAL.json": "83901e2ed276274ad9e2fa9cf9c1a6d7a4fd7253fc00495cf09f81bb25457fe5",
+        "IMPLEMENTATION_HANDOFF.md": "476645ae4b1c83161c44bd8ec7fcfcfeeaa8e1af7ceb91214188e8fc125c4a9e",
+        "MANIFEST.json": "7f2acc45badbcb8856896504e5f1e44f1ef55ad9bc600e8d277813f78045cd34",
+        "REFERENCES.bib": "db0b1f33fe90428db475aaea36f1d12397b6d6391cdfdb1a7e9e620fb680b78e",
+        "RESEARCH_REPORT.md": "cf24607ca24ac1c9f5ff020fe7ee631dc7efb4ad7b88313b06ab164840ad22a6",
+        "REUSE_MATRIX.json": "3938c3d815dd8f47399df93632c411acbc580b3689e00853502c4e570cf1d6dc",
+        "RISK_REGISTER.md": "7e5b78e89db526d798608e9259021adb80f7089d4d262a0e2bbf66d4f5d90182",
+        "SOURCE_REGISTRY.json": "3d7f8fa675e1e068c2350b9c1dd7f188a950dcf772c3ab2fb190b93340a2bbab"
+      },
+      "cases_NOT_RUN": 16,
+      "source_registry_entries": 46,
+      "bibtex_key_parity": true,
+      "missing_case_source_keys": {},
+      "schema_checks": [
+        {
+          "contract": "research.experiment-spec.v0.1",
+          "status": "EXAMPLE_ACCEPTED",
+          "errors": []
+        },
+        {
+          "contract": "research.experiment-record.v0.1",
+          "status": "EXAMPLE_ACCEPTED",
+          "errors": []
+        }
+      ],
+      "domain_probes": [
+        {
+          "id": "independent regression residual",
+          "actual": 1,
+          "expected": 1,
+          "pass": true
+        },
+        {
+          "id": "analytical residual",
+          "actual": {
+            "max_abs_error": 1,
+            "mae": 1,
+            "rmse": 1
+          },
+          "expected": {
+            "max_abs_error": 1,
+            "mae": 1,
+            "rmse": 1
+          },
+          "pass": true
+        }
+      ]
+    },
+    "simulation": {
+      "archive_sha256": "907f292d80438478b54bf930e28fe878ecbd2afe1f72a3874ba997edbe110b43",
+      "files": {
+        "ACCEPTANCE_CASES.json": "ab4ff44a25268a0dcfd8534c74b33cf0bef32dbd2894fc258370cefc78ad0d0a",
+        "CONTRACT_PROPOSAL.json": "c1bb514d9c7a0eb5de48e7d02e68866f10ad71ae497e80a9eda1a1bc977802c0",
+        "IMPLEMENTATION_HANDOFF.md": "d939fac600ba497e558fce35d3d58c0756c3776a86fe75f588d8a0b969942a1e",
+        "MANIFEST.json": "cf90cb727800e026663777b47942a70cddca48cdb98f5705d4dc69c7f1d07515",
+        "REFERENCES.bib": "f43380be7658589c3aaa1ba02234a176b37a751794491ebc2c11dc40d5acb1be",
+        "RESEARCH_REPORT.md": "e0333cff88ae3b84f7ea6e330122d648f70cb5d0a4096400e93dc1ec2fa3b4a7",
+        "REUSE_MATRIX.json": "1e2ec1cb849b36245825446013e9e751899b8b08bf83f1810d89d7a07b001e79",
+        "RISK_REGISTER.md": "bd9054838987ed359e87e48a585de9a404b762a12f88f81fb42622833205f18e",
+        "SOURCE_REGISTRY.json": "8e49bdbbfd707bdf9f70e68c5881f7c0391add8edd232523b8aa857007693ae6"
+      },
+      "cases_NOT_RUN": 16,
+      "source_registry_entries": 32,
+      "bibtex_key_parity": true,
+      "missing_case_source_keys": {},
+      "schema_checks": [
+        {
+          "contract": "simulation.run-spec.v0.1",
+          "status": "EXAMPLE_NOT_TESTED",
+          "errors": []
+        },
+        {
+          "contract": "simulation.run-result.v0.1",
+          "status": "EXAMPLE_NOT_TESTED",
+          "errors": []
+        }
+      ],
+      "domain_probes": [
+        {
+          "id": "AC-SIM-001 domain trace only",
+          "actual": {
+            "states": [
+              0,
+              0.5,
+              0.75,
+              0.875,
+              0.9375
+            ],
+            "outputs": [
+              0,
+              0.5,
+              0.75,
+              0.875
+            ]
+          },
+          "expected": {
+            "states": [
+              0,
+              0.5,
+              0.75,
+              0.875,
+              0.9375
+            ],
+            "outputs": [
+              0,
+              0.5,
+              0.75,
+              0.875
+            ]
+          },
+          "pass": true
+        },
+        {
+          "id": "AC-SIM-002 domain summary only",
+          "actual": {
+            "final_state": [
+              2,
+              1,
+              "E"
+            ],
+            "collision_count": 1,
+            "steps_executed": 6,
+            "reached_goal": true
+          },
+          "expected": {
+            "final_state": [
+              2,
+              1,
+              "E"
+            ],
+            "collision_count": 1,
+            "steps_executed": 6,
+            "reached_goal": true
+          },
+          "pass": true
+        },
+        {
+          "id": "AC-SIM-005 trace only",
+          "actual": [
+            500,
+            1000,
+            900,
+            0
+          ],
+          "expected": [
+            500,
+            1000,
+            900,
+            0
+          ],
+          "pass": true
+        },
+        {
+          "id": "AC-SIM-013 energy/residual only",
+          "actual": {
+            "final_energy_j": 400,
+            "final_soc": 0.4,
+            "total_losses_j": 90,
+            "conservation_residual_j": 0
+          },
+          "expected": {
+            "final_energy_j": 400,
+            "final_soc": 0.4,
+            "total_losses_j": 90,
+            "conservation_residual_j": 0
+          },
+          "pass": true
+        },
+        {
+          "id": "AC-SIM-014 bound only",
+          "actual": {
+            "max_rel_dE": 0.000002247357385076754,
+            "final_rel_dE": 1.5597523272958828e-12
+          },
+          "expected": {
+            "bound": 0.00001
+          },
+          "pass": true
+        }
+      ]
+    },
+    "validation": {
+      "archive_sha256": "2bb3d486f74f125f1a2f6c2494f0046df39af9f3a61b517cfed6d088f8ba49e6",
+      "files": {
+        "ACCEPTANCE_CASES.json": "3f5a1da488d5487126222629bc5d5f3707a6d4558d2673d9be9113935642af28",
+        "CONTRACT_PROPOSAL.json": "9f805c2244be729360c7c31324830153843bffffff13b738a9c0c3a37ea356df",
+        "IMPLEMENTATION_HANDOFF.md": "7e489eaa35c2a2a8c1c56ad659abcf8044f3f24c7573f71bbadd45226422ad4e",
+        "MANIFEST.json": "243d8d513809c776647c3b094815c6b263173b5f75dd2941a39a6345f0622b45",
+        "REFERENCES.bib": "8643872a623384cd03ef74ea3010291581152b8f47b83e8884678f438793d8e7",
+        "RESEARCH_REPORT.md": "ef3903ea65d40e91980118f43ef9b907f52e94477cddd3f79d2d4d28d9bbcf0f",
+        "REUSE_MATRIX.json": "8f334a9ffc6fa45afe0e102a61259289e29455415c099b081c3af811c535226c",
+        "RISK_REGISTER.md": "1448f7519bcfc434a381558ed75827320240c69d5bfa80ec1689b6b2c74d5754",
+        "SOURCE_REGISTRY.json": "7f7b101430acb4379a1be52b42ccb078d67aba0adaa59010156b118e073c3e08"
+      },
+      "cases_NOT_RUN": 18,
+      "source_registry_entries": 40,
+      "bibtex_key_parity": true,
+      "missing_case_source_keys": {},
+      "schema_checks": [
+        {
+          "contract": "validation.case-spec.v0.1",
+          "status": "EXAMPLE_REJECTED",
+          "errors": [
+            "Additional properties are not allowed ('category', 'domain_repository', 'expectation', 'expected_shape', 'expected_type', 'expected_units', 'governance', 'input_units', 'inputs', 'known_limitations', 'oracle', 'resource_limits', 'scientific_assumptions', 'source_citations', 'source_path', 'target', 'unit_check_mode' were unexpected)"
+          ]
+        },
+        {
+          "contract": "validation.result-record.v0.1",
+          "status": "EXAMPLE_REJECTED",
+          "errors": [
+            "Additional properties are not allowed ('actual_inputs', 'actual_result', 'applied_comparison_policy', 'case_spec_ref', 'executed_at_utc', 'execution_environment', 'execution_evidence', 'execution_id', 'expected_exception', 'expected_result', 'failure_reason', 'implementation_ref', 'metrics', 'observed_exception', 'provenance', 'resource_limit_outcome', 'scientific_limitations' were unexpected)"
+          ]
+        }
+      ],
+      "domain_probes": [
+        {
+          "id": "VAL-AC-001",
+          "actual": -14,
+          "expected": -14,
+          "pass": true
+        },
+        {
+          "id": "VAL-AC-014 analytical value",
+          "actual": 3.1606027941427883,
+          "expected": 3.1606027941427883,
+          "pass": true
+        },
+        {
+          "id": "VAL-AC-006 domain output",
+          "actual": {
+            "states": [
+              0,
+              0.5,
+              0.75,
+              0.875
+            ],
+            "outputs": [
+              0,
+              0.5,
+              0.75
+            ]
+          },
+          "expected": {
+            "states": [
+              0,
+              0.5,
+              0.75,
+              0.875
+            ],
+            "outputs": [
+              0,
+              0.5,
+              0.75
+            ]
+          },
+          "pass": true
+        }
+      ]
+    }
+  },
+  "full_acceptance_status": "NOT_RUN",
+  "validation_level": "L0",
+  "license": "NOASSERTION",
+  "human_review": "pending",
+  "rights_review": "pending",
+  "anchor_files": [
+    {
+      "repo": "artificial-intelligence",
+      "ref": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "path": "concepts/machine-learning/examples.py",
+      "blob_sha": "f60372bb8d98e772307c2e2425f29faa90231c3f",
+      "symbols": [
+        "deterministic_train_test_split"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "artificial-intelligence",
+      "ref": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "path": "concepts/model-evaluation/examples.py",
+      "blob_sha": "e9e05ef7f56adb9b61cc36018a87bc9249d85ddd",
+      "symbols": [
+        "classification_metrics",
+        "regression_metrics"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "artificial-intelligence",
+      "ref": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "path": "tests/run_cases.py",
+      "blob_sha": "1c438b5efc335ce0a7195964da209e40d05012aa",
+      "symbols": [
+        "equal",
+        "main",
+        "read_json / load_examples / equal"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "biology",
+      "ref": "324f6864e1874d84152cbc47aa71ef1b93bb06fe",
+      "path": "tests/run_cases.py",
+      "blob_sha": "5c4b67201e47f73d131155344f0ba75ea83c5a10",
+      "symbols": [
+        "equal"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "computer-science",
+      "ref": "4ccab318e8f1aa281124582bb27f1234d8101981",
+      "path": "concepts/complexity/examples.py",
+      "blob_sha": "6cbd1e40a141532656c0149835882fc176d4cfda",
+      "symbols": [
+        "has_duplicate_hashset_On_space",
+        "has_duplicate_quadratic_O1_space"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "computer-science",
+      "ref": "4ccab318e8f1aa281124582bb27f1234d8101981",
+      "path": "concepts/search-sort/examples.py",
+      "blob_sha": "ed80f8377947dc00c829e230b77b5c53dd101469",
+      "symbols": [
+        "comparison_sort_lower_bound",
+        "merge_sort"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "energy",
+      "ref": "3ede707d434ad20d07630f216fbe8759fc2d67ea",
+      "path": "concepts/energy-storage/examples.py",
+      "blob_sha": "c91d1f77de794d3406d748bd9a5da7ec169c72e4",
+      "symbols": [
+        "simulate_abstract_storage"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "engineering",
+      "ref": "61f838a349dd2790f669644f6f86080a7750f0d3",
+      "path": "concepts/system-modeling/examples.py",
+      "blob_sha": "d2819f247cfdcca5eb2f712835b520d77e30437c",
+      "symbols": [
+        "continuous_first_order_euler",
+        "continuous_first_order_exact",
+        "model_residual_metrics",
+        "simulate_discrete_first_order"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "engineering",
+      "ref": "61f838a349dd2790f669644f6f86080a7750f0d3",
+      "path": "evidence/mission-08-integration.json",
+      "blob_sha": "ba5cec21fd376ef09a8a4c64547d742f6dcc0307",
+      "symbols": [
+        "handoff_sha256"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "mathematics",
+      "ref": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be",
+      "path": "concepts/vectors-2d/examples.py",
+      "blob_sha": "8799a167e31f929ae9efd1bb556cf22448ec640a",
+      "symbols": [
+        "vec_dot"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "physics",
+      "ref": "bd667b13729a9453057008b7325aedb71e62f21d",
+      "path": "concepts/simple-pendulum/examples.py",
+      "blob_sha": "d05515e40faeaa0d3c951870c92263fb851813df",
+      "symbols": [
+        "simulate_verlet_energy_drift"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "quantum",
+      "ref": "78cb003a07cd86942a5d51c21a0616e503cbde4e",
+      "path": "concepts/measurement/examples.py",
+      "blob_sha": "db836e2cb6b87ca13cdc619a75db5afcecd98375",
+      "symbols": [
+        "projective_probabilities",
+        "simulate_measurement_shots"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "robotics",
+      "ref": "0a743fa32c700e8148338225b2bcb9d3cd883450",
+      "path": "concepts/virtual-robot-simulation/examples.py",
+      "blob_sha": "dc3f03b11527843341301043a76a525da1d5ec1b",
+      "symbols": [
+        "observe_grid_state",
+        "run_grid_simulation"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "robotics",
+      "ref": "0a743fa32c700e8148338225b2bcb9d3cd883450",
+      "path": "concepts/virtual-sensors/examples.py",
+      "blob_sha": "441020d3198a95b3083cbd8a41004ac4d8a39021",
+      "symbols": [
+        "observe_seeded_gaussian_series"
+      ],
+      "git_blob_hash_verified": true
+    },
+    {
+      "repo": "statistics",
+      "ref": "78d02c1fcfda9b41e57b4316f8ad4b784c66beee",
+      "path": "concepts/sampling/examples.py",
+      "blob_sha": "adaec6ba6767add29ad67f33c1699e5e7b6dc706",
+      "symbols": [
+        "build_ecological_population"
+      ],
+      "git_blob_hash_verified": true
+    }
+  ],
+  "concept_refs": [
+    {
+      "repo": "artificial-intelligence",
+      "revision": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "path": "concepts/machine-learning/concept.json",
+      "concept_id": "artificial-intelligence.fundamentals.machine-learning",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "artificial-intelligence",
+      "revision": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "path": "concepts/model-evaluation/concept.json",
+      "concept_id": "artificial-intelligence.fundamentals.model-evaluation",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "computer-science",
+      "revision": "4ccab318e8f1aa281124582bb27f1234d8101981",
+      "path": "concepts/complexity/concept.json",
+      "concept_id": "computer-science.algorithms.complexity",
+      "schema_version": "1.1.0"
+    },
+    {
+      "repo": "computer-science",
+      "revision": "4ccab318e8f1aa281124582bb27f1234d8101981",
+      "path": "concepts/search-sort/concept.json",
+      "concept_id": "computer-science.algorithms.search-sort",
+      "schema_version": "1.1.0"
+    },
+    {
+      "repo": "energy",
+      "revision": "3ede707d434ad20d07630f216fbe8759fc2d67ea",
+      "path": "concepts/energy-storage/concept.json",
+      "concept_id": "energy.fundamentals.energy-storage",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "engineering",
+      "revision": "61f838a349dd2790f669644f6f86080a7750f0d3",
+      "path": "concepts/system-modeling/concept.json",
+      "concept_id": "engineering.fundamentals.system-modeling",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "mathematics",
+      "revision": "0307a587a34ceb0c84aeb8eee2a0c5c8a19605be",
+      "path": "concepts/vectors-2d/concept.json",
+      "concept_id": "math.geometry.vectors-2d",
+      "schema_version": "1.0.0"
+    },
+    {
+      "repo": "physics",
+      "revision": "bd667b13729a9453057008b7325aedb71e62f21d",
+      "path": "concepts/simple-pendulum/concept.json",
+      "concept_id": "physics.oscillations.simple-pendulum",
+      "schema_version": "1.0.0"
+    },
+    {
+      "repo": "quantum",
+      "revision": "78cb003a07cd86942a5d51c21a0616e503cbde4e",
+      "path": "concepts/measurement/concept.json",
+      "concept_id": "quantum.fundamentals.measurement",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "robotics",
+      "revision": "0a743fa32c700e8148338225b2bcb9d3cd883450",
+      "path": "concepts/virtual-robot-simulation/concept.json",
+      "concept_id": "robotics.fundamentals.virtual-robot-simulation",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "robotics",
+      "revision": "0a743fa32c700e8148338225b2bcb9d3cd883450",
+      "path": "concepts/virtual-sensors/concept.json",
+      "concept_id": "robotics.fundamentals.virtual-sensors",
+      "schema_version": "1.2.0"
+    },
+    {
+      "repo": "statistics",
+      "revision": "78d02c1fcfda9b41e57b4316f8ad4b784c66beee",
+      "path": "concepts/sampling/concept.json",
+      "concept_id": "statistics.inference.sampling",
+      "schema_version": "1.1.0"
+    }
+  ],
+  "core": {
+    "revision": "538f9dc36969837593076d0c4921b22f181a10e8",
+    "inspected": "contracts/concept.schema.v1.2.0.json",
+    "untouched": true
+  },
+  "founder_decision": "2026-12-18: Ya, implementasi + merge + aktivasi jika semua gate lulus",
+  "reconciliation": {
+    "status": "research-only draft",
+    "validation": "Restored missing properties; examples pass, semantics pending",
+    "benchmarks": "Draft schemas including validation producer PASS/FAIL/SKIP/ERROR/NOT_RUN mapping and no timing CI enforcement; two case examples pass; result-record execution semantics pending",
+    "simulation": "All three nested example payloads pass schema check",
+    "hashes": "Raw artifact SHA256, explicitly named canonical recipe for benchmark self-hash excluding hash field; cross-lane fields need full tests",
+    "units": "Prefer explicit SI symbols, 1, named abstract units; no automatic conversion until reviewed"
+  },
+  "lane_prs": [
+    {
+      "repo": "simulation",
+      "commit": "1952a85dc3278a74f0dab95ba34c4a43f6bac22f",
+      "pr": 5,
+      "url": "https://github.com/AZWORXSCIENCE/simulation/pull/5",
+      "files": [
+        "proposals/mission-09-audit/README.md",
+        "proposals/mission-09-audit/audit.json"
+      ],
+      "readback": true
+    },
+    {
+      "repo": "datasets",
+      "commit": "81f88d7aba00c5ca42c65c03fb0303a1406b2329",
+      "pr": 5,
+      "url": "https://github.com/AZWORXSCIENCE/datasets/pull/5",
+      "files": [
+        "proposals/mission-09-audit/README.md",
+        "proposals/mission-09-audit/audit.json"
+      ],
+      "readback": true
+    },
+    {
+      "repo": "research",
+      "commit": "00c43dfdd0c49d6221321c4c57594176686beb91",
+      "pr": 5,
+      "url": "https://github.com/AZWORXSCIENCE/research/pull/5",
+      "files": [
+        "proposals/mission-09-audit/README.md",
+        "proposals/mission-09-audit/audit.json"
+      ],
+      "readback": true
+    },
+    {
+      "repo": "validation",
+      "commit": "f29a951a5658fb8f7ce351f79dc7d5a2fc4dfddd",
+      "pr": 5,
+      "url": "https://github.com/AZWORXSCIENCE/validation/pull/5",
+      "files": [
+        "proposals/mission-09-audit/README.md",
+        "proposals/mission-09-audit/audit.json",
+        "proposals/mission-09-audit/validation.case-spec.v0.1.schema.json",
+        "proposals/mission-09-audit/validation.result-record.v0.1.schema.json"
+      ],
+      "readback": true
+    },
+    {
+      "repo": "benchmarks",
+      "commit": "4cc14cf74c1e301ee29cebd3c81314201e243480",
+      "pr": 5,
+      "url": "https://github.com/AZWORXSCIENCE/benchmarks/pull/5",
+      "files": [
+        "proposals/mission-09-audit/README.md",
+        "proposals/mission-09-audit/audit.json",
+        "proposals/mission-09-audit/benchmarks.case-spec.v0.1.schema.json",
+        "proposals/mission-09-audit/benchmarks.result-record.v0.1.schema.json"
+      ],
+      "readback": true
+    }
+  ]
+}
