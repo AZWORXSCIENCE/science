@@ -1,6 +1,6 @@
 # Mission 07 — Chemistry activation proposal
 
-Status: proposed, founder decision pending. Target repository: [chemistry](https://github.com/AZWORXSCIENCE/chemistry), baseline 36a264f088a2b395f57b4d8abc4ed116228b905d, currently reserved. Do not change activation state or add implementation before explicit founder approval and the Core compatibility gate.
+Status: founder approved the staged draft-only scope in Decision 0003; effective after the required merges. Target repository: [chemistry](https://github.com/AZWORXSCIENCE/chemistry), baseline 36a264f088a2b395f57b4d8abc4ed116228b905d, currently reserved. The baseline remains reserved until the required Core and central merges. No Chemistry integration before the owner provides Gemini material.
 
 ## Scope
 
@@ -15,7 +15,7 @@ Proposed first Fundamental Sciences domain: six introductory, bilingual, classro
 | chemistry.quantitative.stoichiometry | Stoichiometry and mole ratios | Stoikiometri dan perbandingan mol | chemistry.fundamentals.formulas-equations; physics.measurement.si-units; math.algebra.linear-equations |
 | chemistry.quantitative.solution-concentration | Solution concentration | Konsentrasi larutan | chemistry.quantitative.stoichiometry; math.functions.linear-functions |
 
-All six IDs and titles are proposed; no canonical Chemistry records yet. Topics are introductory, original instructional explanations. Numerical exercises use purely symbolic reaction equations and benign abstract inputs, with explicit units, domain checks and limits.
+All six IDs and titles are approved as a planned inventory under the staged decision; no canonical Chemistry records yet. Topics are introductory, original instructional explanations. Numerical exercises use purely symbolic reaction equations and benign abstract inputs, with explicit units, domain checks and limits.
 
 ## Acceptance criteria after activation
 
@@ -28,4 +28,4 @@ All six IDs and titles are proposed; no canonical Chemistry records yet. Topics 
 
 ## Founder checkpoint
 
-The owner has authorized preparation and has requested that human review and rights checks be deferred. Approval of an actual Chemistry activation is not inferred here. The founder may explicitly approve Chemistry as an engineering-only draft domain, despite pending human review, while retaining no-release/no-license-grant constraints. No reviewer or licenses are claimed. See [post-merge engineering checkpoint](../evidence/mission-05-06-post-merge.md).
+The owner has authorized preparation and has requested that human review and rights checks be deferred. Subsequently the founder explicitly authorized the remaining Chemistry preparation while reserving Deep Research for Gemini. The founder-approved draft-domain scope is recorded in [Decision 0003](../decisions/0003-chemistry-draft-activation.md); required merges and the research handoff remain gates. No reviewer or licenses are claimed. See [post-merge engineering checkpoint](../evidence/mission-05-06-post-merge.md).
