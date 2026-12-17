@@ -1,9 +1,15 @@
-# Mission 08 — Advanced Sciences activation proposal
+# Decision 0006 — Mission 08 scoped draft activation
 
-Founder requested preparation of eight repositories; research is assigned to Gemini. Preparation is not authorization to merge or activate.
+Date: 2026-12-17. Founder requested finish of the remaining preparation checklist, which explicitly included merge and activation, then reiterated "kerjain samape selesai". Interpreted as approval solely for Mission 08 preparation merges and draft activation, not scientific review, publication or research content merge.
 
-Eight domain preparation PRs: artificial-intelligence, robotics, quantum, engineering, energy, materials-science, neuroscience, aerospace (each #4). Core candidate 1.2.0: AZWORXSCIENCE/core#10, head 7304d1ba0b67c33d93f8236a61903616b59f2880.
+Effective on merge of this decision. Core #10 merged 538f9dc36969837593076d0c4921b22f181a10e8, PR CI 50004243588 and main CI 50005256298 succeeded. Domain preparation PRs #4 merged:
+- artificial-intelligence: a52d76b31bbdf21888fdd4ee81e4548c116a080e
+- robotics: 6fcd9e2f3cd3412de7ddf0c40f4916eee70d9a0e
+- quantum: 588397fd5206cdc996475a8ddbd1ca0ee2833919
+- engineering: d96898c6361b99524ec9797fcb0a2cba2cf948e4
+- energy: cd3e83dab2767d6ac559cb2a77d97756d2604a0d
+- materials-science: f3018f32edc07f22e53b61570b1076c2f5b149e1
+- neuroscience: 2f29271d9d955c049ac07b6e6e0fec3502c63d64
+- aerospace: f2f9ea3efc01e4d78597767730ccb20d273a0d1f
 
-Proposed 48 concepts, six per domain, 424 handoff files. Domain plans are candidate inventories, not approved scientific content. Require exact per-concept prerequisite review, missing mathematical foundations documented, safe educational scope, source provenance, independent expected results and L0 / NOASSERTION. No hazardous experiments or operational hardware/aerospace instructions. Human reviewer assignment and rights review pending.
-
-Gate: verify Core CI and legacy regression; obtain founder approval for draft activation and preparation merges; record activation in registry and blueprint before integrating research. Remaining eleven reserved repositories unaffected. No release or deployment.
+Canonical inventory and prompts supersede preliminary domain plan anchors; scope is safe conceptual education only. 48 new candidate concepts, 97 new edges, 96 combined IDs, no missing dependencies or cycles (manifest-level check only). Gemini performs research; ChatGPT performs later engineering integration. L0 / NOASSERTION; scientific/human and rights reviews deferred. Eleven other reserved repositories not activated. No new license grant, material merge, release or deployment.
