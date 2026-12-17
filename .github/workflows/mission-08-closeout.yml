@@ -1,0 +1,17 @@
+name: Mission 08 central closeout checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate central registry and pinned closeout graph
+        run: python3 -I -B evidence/validate_mission_08.py

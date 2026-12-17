@@ -119,8 +119,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "a52d76b31bbdf21888fdd4ee81e4548c116a080e"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "3d175dd286f0e83ee4102cf260f235e426e4dad4",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068177432
     }
   },
   {
@@ -131,8 +138,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "6fcd9e2f3cd3412de7ddf0c40f4916eee70d9a0e"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "0a743fa32c700e8148338225b2bcb9d3cd883450",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068228808
     }
   },
   {
@@ -143,8 +157,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "588397fd5206cdc996475a8ddbd1ca0ee2833919"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "78cb003a07cd86942a5d51c21a0616e503cbde4e",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068197084
     }
   },
   {
@@ -155,8 +176,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "d96898c6361b99524ec9797fcb0a2cba2cf948e4"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "61f838a349dd2790f669644f6f86080a7750f0d3",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068186968
     }
   },
   {
@@ -167,8 +195,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "cd3e83dab2767d6ac559cb2a77d97756d2604a0d"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "3ede707d434ad20d07630f216fbe8759fc2d67ea",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068238217
     }
   },
   {
@@ -179,8 +214,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "f3018f32edc07f22e53b61570b1076c2f5b149e1"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "e95b55fdc66d2a3550cbf5dea9708a16f4f39f82",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068217330
     }
   },
   {
@@ -191,8 +233,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "2f29271d9d955c049ac07b6e6e0fec3502c63d64"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "105da8cba5044668e37fbd29810fc41e741f5dea",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068206847
     }
   },
   {
@@ -203,8 +252,15 @@
     "research_preparation": {
       "mission": "08",
       "planned_concepts": 6,
-      "material_integrated": 0,
+      "material_integrated": 6,
       "preparation_revision": "f2f9ea3efc01e4d78597767730ccb20d273a0d1f"
+    },
+    "engineering_checkpoint": {
+      "mission": "08",
+      "concept_count": 6,
+      "revision": "1542bc4e88367606040e4dc58e2f0adeffa6b4fc",
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50068167468
     }
   },
   {

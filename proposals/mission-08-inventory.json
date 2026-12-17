@@ -1,5 +1,5 @@
 {
-  "status": "research-handoff-planned",
+  "status": "engineering-integrated-draft",
   "schema_version": "1.2.0",
   "baseline": "Mission 07 pinned closeout",
   "core_candidate": "afaa6422fdb2fd338a66fa247a1ca41281f134a2",
@@ -456,5 +456,6 @@
     "cycles": 0
   },
   "core_merged_revision": "538f9dc36969837593076d0c4921b22f181a10e8",
-  "core_postmerge_ci": 50005256298
+  "core_postmerge_ci": 50005256298,
+  "closeout_evidence": "../evidence/mission-08-closeout.json"
 }
