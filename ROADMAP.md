@@ -122,3 +122,8 @@ Founder authorized Earth Science preparation only; dedicated Gemini prompt defer
 ## Mission 07 — Founder-approved six-domain draft activation (2026-12-17)
 
 [Decision 0004](decisions/0004-fundamental-sciences-draft-activation.md) approves Biology, Statistics, Computer Science, Astronomy and Earth Science alongside already-approved Chemistry, conditional on the reviewed Core and central merges. Owner provided all six Gemini handoffs (318 archive files; structural, computational and completeness checks remain separate). Core merged revision e4df870760fdefb39745a0663983d85fba404466; pin it for the six new domains. Preparation merges explicitly approved; material PRs require a separate founder decision. Nineteen other reserved repositories unchanged. No scientific/rights review, certification, license grant or release.
+
+
+## Mission 07 engineering closeout — 2026-12-17
+
+Six draft-active domains integrated (36 new concepts; 48 total across eight disciplines). All six post-merge CI runs passed; 474/474 pre-merge cases passed. The combined pinned dependency manifests contain 48 unique IDs and 91 prerequisite edges, all resolvable and acyclic. See [closeout evidence](evidence/mission-07-closeout.json) and [Decision 0005](decisions/0005-mission-07-closeout.md). This is engineering evidence only; L0 / NOASSERTION, deferred human and rights review, and 19 reserved repositories remain unchanged. Mission 08 requires separate authorization.

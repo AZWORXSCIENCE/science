@@ -71,3 +71,8 @@ Founder Muhammad Fahrul Azwar retains final project decisions; maintainers and c
 Approved multi-license policy: Apache-2.0 for rights-verified original code; CC BY 4.0 for rights-verified original educational material; CC0 only after dataset rights and privacy clearance and an explicit dedication decision. Third-party terms retained; branding excluded. Apply only to explicitly identified works with recorded rights evidence; see [LICENSING.md](LICENSING.md). No blanket or retroactive grant. English technical records; Indonesian learning notes. Owner approval before merge, publication, deployment, permission changes or spending. No fabricated scientific citations or expert reviews.
 
 See [scientific standard](standards/SCIENTIFIC_STANDARD.md), [repository registry](registry/repositories.json), and [decision 0002](decisions/0002-governance-v2.1.md) (supersedes the proposal in [decision 0001](decisions/0001-foundation.md)).
+
+
+## Mission 07 engineering closeout — 2026-12-17
+
+Six draft-active domains integrated (36 new concepts; 48 total across eight disciplines). All six post-merge CI runs passed; 474/474 pre-merge cases passed. The combined pinned dependency manifests contain 48 unique IDs and 91 prerequisite edges, all resolvable and acyclic. See [closeout evidence](evidence/mission-07-closeout.json) and [Decision 0005](decisions/0005-mission-07-closeout.md). This is engineering evidence only; L0 / NOASSERTION, deferred human and rights review, and 19 reserved repositories remain unchanged. Mission 08 requires separate authorization.
