@@ -1,0 +1,64 @@
+{
+  "simulation": {
+    "revision": "6e07dfeb6cee7eb8a377e023b7521b8055cebbcf",
+    "files": {
+      "mission09.py": "b1e9a48a19d23fa821b6fb510e48dec382ed9fde7a6494947cb7738931bbe504",
+      "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
+      "test_support.py": "247f148eab138228fbf8fc47b1d2320c5cfe11a2c7de5c426d4144a7bf8fd572",
+      "cases.json": "e2be8d9127e915f58ba8463e02445b12bd1cc2fe21a3ca617f1011799f2ffe1c",
+      "pins.json": "bf8680a43487e8c50d803ab060ab11af2ea76dae466ed636f5f956e3c256413e",
+      "contracts/simulation.run-spec.v0.1.schema.json": "669fd7f59f04c9e4755fdaade15a78fb462707fc6bcb9c2f19a597cb5ee67947",
+      "contracts/simulation.run-result.v0.1.schema.json": "5df878d0dfeffa7f05001b055b10cead5065284e293bed6067b9b5c05156252e",
+      "resource_worker.py": "2653e2306a660b422ffea5577a7a88131568aeae69bac1fc73e0f750170f427b"
+    }
+  },
+  "benchmarks": {
+    "revision": "03493c399db43cc79f03ad7fcea1988812c1d51a",
+    "files": {
+      "mission09.py": "1dc2983461c4538668c095ce4f128012040fa8be4efaf87f05f10ae5612ccf4d",
+      "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
+      "test_support.py": "247f148eab138228fbf8fc47b1d2320c5cfe11a2c7de5c426d4144a7bf8fd572",
+      "cases.json": "9937c38f55fa11dfc50cdc4595dbe3401baa7c900f97ba5b78c7d79e973f3802",
+      "pins.json": "349a1825018a1d67447f2a2ff3d055df0ceafd32c3e0f7a359f3bbe6963cc4cf",
+      "contracts/benchmarks.case-spec.v0.1.schema.json": "ee418c91706049dbfe9f166e84719aa142977729e5be40b7ac6f0ec38bcf1124",
+      "contracts/benchmarks.result-record.v0.1.schema.json": "b0cd0c5abea3f0f27b80e07a5d49888eb37c546fa6e742f15c3f27199d9a2528",
+      "resource_worker.py": "2653e2306a660b422ffea5577a7a88131568aeae69bac1fc73e0f750170f427b"
+    }
+  },
+  "datasets": {
+    "revision": "78edfd10f62ae4e29bd9a897ff451e6fc9d3b2b0",
+    "files": {
+      "mission09.py": "ef53e5b43249f34aab91b81e8eb09ee9c341a3493c92072123030779444070bb",
+      "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
+      "test_support.py": "247f148eab138228fbf8fc47b1d2320c5cfe11a2c7de5c426d4144a7bf8fd572",
+      "cases.json": "197bbae04f80ed1018517555c7b4bc99f989f5ef9f482f8c35fd5f865648e513",
+      "pins.json": "9a886a0e56ffed9ccce53071b2bbe2f49a946a8d53f9425a2f779caefa08143c",
+      "contracts/datasets.manifest.v0.1.schema.json": "3e4e534adf67eb42192eb4f5f8a301012a6492c75a698148cfab20e5731ea721"
+    }
+  },
+  "research": {
+    "revision": "0ab4f3481f84149989b8e13acf737f77bae4df60",
+    "files": {
+      "mission09.py": "64b1f81584ceacf7b2ec328f892d2616e9501ecfa85e8f586c27e638e7416316",
+      "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
+      "test_support.py": "247f148eab138228fbf8fc47b1d2320c5cfe11a2c7de5c426d4144a7bf8fd572",
+      "cases.json": "08cb495bb3c5a4f65962e434dca1ab148cadc25606ae6d7ae4748928201a6677",
+      "pins.json": "c97a01fee93741a4bfe82d4c894dd4386a23e7d4cdc09e425c930d3de0b98cd3",
+      "contracts/research.experiment-record.v0.1.schema.json": "657c8841131d576dd4ad7a12801a40f748495f9ddef0d6ac72b0847ac46c0077",
+      "contracts/research.experiment-spec.v0.1.schema.json": "2d372ef5fae63550d52764040fd6ab4beef3d87cbbd0486b6b4bb7141ef9fff5"
+    }
+  },
+  "validation": {
+    "revision": "ff40f456da20195dd5c740dd9944d1bd9c285f42",
+    "files": {
+      "mission09.py": "9ac323c8bd4294e84d6c534db640f2f7ee8d8d6b46881f178b9ce86ad5c6d3d6",
+      "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
+      "test_support.py": "247f148eab138228fbf8fc47b1d2320c5cfe11a2c7de5c426d4144a7bf8fd572",
+      "cases.json": "58c7c1babc8559b84486792783fbbecea702955efd9834508d6961ed357a09d9",
+      "pins.json": "c2e0bcc161408c52758e9e9ecd1cec2c5c2fa947a476c7e79a8e8d9c7c5995b7",
+      "contracts/validation.case-spec.v0.1.schema.json": "758a2c7edb10e3af8d9c7e1665bd6a3055b8797373300f07a2527e393b965ff5",
+      "contracts/validation.result-record.v0.1.schema.json": "718bfd9ee7825211b4bcf81df87d42b4c34a1b9271c272715dac608a56c5f450",
+      "schema_examples.json": "72a48c713cdc43ced53a1f8cfabc5807cb5647d111bd2782d6c5ac09fd6e8f44"
+    }
+  }
+}
