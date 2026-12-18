@@ -342,28 +342,48 @@
     "name": "knowledge-graph",
     "group": "Research & Infrastructure",
     "description": "Concept identifiers, prerequisites and discovery",
-    "status": "reserved",
+    "status": "draft-active",
     "research_preparation": {
       "mission": "10",
-      "phase": "research-only",
+      "phase": "engineering-closeout",
       "planned_research_files": 9,
       "material_integrated": 0,
       "preparation_pr": 4,
-      "activation": "not-authorized"
+      "activation": "draft-active",
+      "research_handoff_files_audited": 9,
+      "activation_decision": "0011-mission-10-draft-activation.md"
+    },
+    "engineering_checkpoint": {
+      "mission": "10",
+      "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+      "acceptance_cases_passed": 16,
+      "additional_tests_passed": 1,
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50229532338
     }
   },
   {
     "name": "agents",
     "group": "Research & Infrastructure",
     "description": "Scoped AI-assisted research workflows",
-    "status": "reserved",
+    "status": "draft-active",
     "research_preparation": {
       "mission": "10",
-      "phase": "research-only",
+      "phase": "engineering-closeout",
       "planned_research_files": 9,
       "material_integrated": 0,
       "preparation_pr": 4,
-      "activation": "not-authorized"
+      "activation": "draft-active",
+      "research_handoff_files_audited": 9,
+      "activation_decision": "0011-mission-10-draft-activation.md"
+    },
+    "engineering_checkpoint": {
+      "mission": "10",
+      "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+      "acceptance_cases_passed": 16,
+      "additional_tests_passed": 2,
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50229526710
     }
   },
   {
