@@ -1,0 +1,184 @@
+{
+  "mission": 12,
+  "phase": "conditional-preparation-proposal",
+  "activation": "not-authorized",
+  "baseline": {
+    "mission": 10,
+    "disciplines": 16,
+    "concept_ids": 96,
+    "edges": 188,
+    "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+    "mission11_gate": "PENDING_CLOSEOUT"
+  },
+  "lanes": {
+    "web": "reserved",
+    "visualization": "reserved"
+  },
+  "handoff_files": [
+    "RESEARCH_REPORT.md",
+    "REUSE_MATRIX.json",
+    "CONTRACT_PROPOSAL.json",
+    "ACCEPTANCE_CASES.json",
+    "RISK_REGISTER.md",
+    "SOURCE_REGISTRY.json",
+    "REFERENCES.bib",
+    "IMPLEMENTATION_HANDOFF.md",
+    "MANIFEST.json"
+  ],
+  "prompts": "deferred until requested",
+  "acceptance": {
+    "status": "NOT_RUN",
+    "cases": [
+      {
+        "id": "WEB-01",
+        "objective": "Accessible page inventory and navigation",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-02",
+        "objective": "Pinned discipline and concept metadata",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-03",
+        "objective": "Read-only API contract integration",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-04",
+        "objective": "Search with deterministic results",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-05",
+        "objective": "Prerequisite and learning path view",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-06",
+        "objective": "Exact provenance and L0/NOASSERTION",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-07",
+        "objective": "Empty, missing, truncated and error states",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-08",
+        "objective": "English/Indonesian locale parity",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-09",
+        "objective": "Responsive layouts and theme",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-10",
+        "objective": "Keyboard, focus and screen reader checks",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-11",
+        "objective": "Reduced motion and performance bounds",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "WEB-12",
+        "objective": "Local-only preview, no tracking or mutation",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-01",
+        "objective": "Versioned visualization contract",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-02",
+        "objective": "Pinned graph IDs and edge direction",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-03",
+        "objective": "Deterministic layout and ordering",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-04",
+        "objective": "Graph truncation/empty states",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-05",
+        "objective": "Synthetic mathematical plot reference values",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-06",
+        "objective": "Units, labels and legend",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-07",
+        "objective": "Textual/table equivalents",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-08",
+        "objective": "Keyboard and non-color cues",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-09",
+        "objective": "Contrast and reduced motion",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-10",
+        "objective": "Responsive viewport bounds",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-11",
+        "objective": "Invalid/oversize input rejected",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "VIZ-12",
+        "objective": "No remote data or code execution",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "X12-01",
+        "objective": "Web uses exact visualization contract",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "X12-02",
+        "objective": "Metadata, source identity and producer status preserved",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "X12-03",
+        "objective": "Accessibility and keyboard integration",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "X12-04",
+        "objective": "Bounded rendering and error behavior",
+        "status": "NOT_RUN"
+      },
+      {
+        "id": "X12-05",
+        "objective": "Local preview with no public deployment",
+        "status": "NOT_RUN"
+      }
+    ]
+  },
+  "rights_review": "DEFERRED",
+  "scientific_review": "PENDING",
+  "security_review": "PENDING",
+  "license": "NOASSERTION",
+  "validation_level": "L0"
+}

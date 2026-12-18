@@ -420,12 +420,30 @@
     "name": "web",
     "group": "Research & Infrastructure",
     "description": "Accessible public learning platform",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "12",
+      "phase": "conditional-preparation-proposal",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "activation": "not-authorized",
+      "prerequisite": "Mission 11 approved closeout",
+      "gemini_prompt": "deferred"
+    }
   },
   {
     "name": "visualization",
     "group": "Research & Infrastructure",
     "description": "Reusable scientific graphics and accessibility",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "12",
+      "phase": "conditional-preparation-proposal",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "activation": "not-authorized",
+      "prerequisite": "Mission 11 approved closeout",
+      "gemini_prompt": "deferred"
+    }
   }
 ]

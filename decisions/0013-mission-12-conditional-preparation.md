@@ -1,0 +1,3 @@
+# Decision 0013 — Conditional Mission 12 preparation
+
+Date: 2026-12-18. Founder Muhammad Fahrul Azwar requested Mission 11 engineering and Mission 12 preparation, then explicitly authorized merging Mission 12 documentation alone while the Mission 11 official SDK/security review remains incomplete. Web and Visualization stay reserved; conditional two-lane research scope is approved for preparation only. No implementation, dependency addition, activation, deployment, publication or new license. Mission 11 implementation merges and draft activation remain contingent on all approved gates passing. Research prompts to be delivered separately when requested. Independent scientific review pending, rights deferred, L0 / NOASSERTION.
