@@ -1,0 +1,35 @@
+name: Mission 10 cross-lane integration
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  interoperability:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/knowledge-graph
+          ref: 22f3962e16039a17c5322560944c7ac31519da9d
+          path: .m10-lanes/knowledge-graph
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/agents
+          ref: 41d9b8170703e8fb27bbcccfcacbe9473e2d0344
+          path: .m10-lanes/agents
+          persist-credentials: false
+      - name: Verify immutable revisions
+        run: |
+          test "$(git -C .m10-lanes/knowledge-graph rev-parse HEAD)" = "22f3962e16039a17c5322560944c7ac31519da9d"
+          test "$(git -C .m10-lanes/agents rev-parse HEAD)" = "41d9b8170703e8fb27bbcccfcacbe9473e2d0344"
+      - name: Install pinned structural validator dependencies
+        run: python3 -m pip install --disable-pip-version-check -r .m10-lanes/knowledge-graph/candidate/mission10/requirements.txt
+      - name: Test cross-lane contracts and immutable fixture
+        run: python3 -B evidence/mission10-integration/integration.py .m10-lanes/knowledge-graph/candidate/mission10 .m10-lanes/agents/candidate/mission10

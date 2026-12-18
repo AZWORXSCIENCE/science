@@ -145,3 +145,7 @@ Founder approved merge of preparation documentation while all five target reposi
 ## Mission 10 — Agents & Knowledge Graph preparation (2026-12-18)
 
 Founder approved preparation documentation merges only. [Decision 0010](decisions/0010-mission-10-preparation.md) · [Research plan](proposals/mission-10-plan.md) · [Pinned inventory](proposals/mission-10-preparation.json). Two research-only lanes, 18 expected handoff files and 32 proposed acceptance cases (NOT_RUN). Structural baseline: 96 concepts, 188 prerequisite edges, no unresolved endpoints or cycles. All 11 reserved repositories remain reserved; no implementation, activation, new license, release or deployment. Independent scientific and rights review deferred.
+
+## Mission 10 engineering closeout — 2026-12-18
+
+[Decision 0011](decisions/0011-mission-10-draft-activation.md) · [Engineering evidence](evidence/mission-10-closeout.json). Two research packages audited (18 files, 16 file hash matches, 140 source/BibTeX keys, 30 verified Git pins); 32 mandatory acceptance cases and 3 additional checks passed locally. Knowledge Graph reconstructed 96 nodes / 188 edges; Agents used deterministic synthetic tools only. Both lane PR and main CI succeeded; central integration checks immutable contract parity, producer statuses and integrity rejection. Conditional draft activation of Knowledge Graph and Agents only on central CI-green merge (9 reserved). L0 / NOASSERTION; independent review and rights clearance deferred. No release or Mission 11 authorization.

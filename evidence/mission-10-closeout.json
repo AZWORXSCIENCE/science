@@ -1,0 +1,85 @@
+{
+  "mission": "10",
+  "date": "2026-12-18",
+  "status": "engineering-closeout",
+  "owner_decision": "0011-mission-10-draft-activation.md",
+  "lanes": [
+    {
+      "repository": "knowledge-graph",
+      "pr": 5,
+      "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+      "pr_ci": {
+        "id": 50229410379,
+        "status": "success"
+      },
+      "post_merge_ci": {
+        "id": 50229532338,
+        "status": "success"
+      },
+      "acceptance_cases_passed": 16,
+      "additional_tests_passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 70,
+      "original_research_files": 9
+    },
+    {
+      "repository": "agents",
+      "pr": 5,
+      "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+      "pr_ci": {
+        "id": 50229412890,
+        "status": "success"
+      },
+      "post_merge_ci": {
+        "id": 50229526710,
+        "status": "success"
+      },
+      "acceptance_cases_passed": 16,
+      "additional_tests_passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "source_registry_entries": 70,
+      "original_research_files": 9
+    }
+  ],
+  "research_audit": {
+    "archives": 2,
+    "files": 18,
+    "verified_file_digests": 16,
+    "source_registry_entries_with_bibtex_parity": 140,
+    "pinned_manifests_verified": 16,
+    "reuse_anchors_verified": 14,
+    "external_source_claims_independently_verified": false
+  },
+  "dependency_graph": {
+    "pinned_manifests": 16,
+    "nodes": 96,
+    "edges": 188,
+    "unresolved_endpoints": 0,
+    "cycles": 0,
+    "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe"
+  },
+  "local_integration": {
+    "schema_byte_matches": 3,
+    "synthetic_fixture_byte_match": true,
+    "producer_statuses": [
+      "OK_EMPTY",
+      "OK",
+      "UNKNOWN_CONCEPT"
+    ],
+    "wrong_snapshot_rejected": true
+  },
+  "total_acceptance_cases": 32,
+  "total_additional_tests": 3,
+  "validation_level": "L0",
+  "license": "NOASSERTION",
+  "scientific_review": "PENDING",
+  "rights_review": "DEFERRED",
+  "limitations": [
+    "No human scientific review, rights clearance, real agent provider, MCP/API, physical system or unrestricted tool dispatch.",
+    "Knowledge Graph structural metadata only; fixture source revision is synthetic in cross-lane check.",
+    "KG-09 distinguishes changed source bytes/pins from input-order determinism; AG-15 uses actual graph status vocabulary.",
+    "Agent approval, clock and tools are synthetic; memory not measured, no hostile-code isolation or real authorization."
+  ]
+}

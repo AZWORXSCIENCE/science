@@ -15,8 +15,27 @@ def main():
     prior = load("evidence/mission-07-closeout.json")
     rows = evidence["domain_results"]
     assert len(registry) == 30 and len({r["name"] for r in registry}) == 30
-    assert sum(r["status"] == "reserved" for r in registry) == 11
-    assert sum(r["status"] == "draft-active" for r in registry) == 14
+    # Mission 08 counts are the historical baseline; only the two explicitly
+    # authorized Mission 10 lanes may change that baseline in this checkpoint.
+    closeout10 = ROOT / "evidence/mission-10-closeout.json"
+    added = {"knowledge-graph", "agents"} if closeout10.exists() else set()
+    assert sum(r["status"] == "reserved" for r in registry) == 11 - len(added)
+    assert sum(r["status"] == "draft-active" for r in registry) == 14 + len(added)
+    if added:
+        newer = load("evidence/mission-10-closeout.json")
+        assert {r["repository"] for r in newer["lanes"]} == added
+        assert newer["total_acceptance_cases"] == 32 and newer["total_additional_tests"] == 3
+        assert newer["validation_level"] == "L0" and newer["license"] == "NOASSERTION"
+        for row in newer["lanes"]:
+            entry = next(r for r in registry if r["name"] == row["repository"])
+            assert entry["status"] == "draft-active"
+            assert entry["engineering_checkpoint"]["revision"] == row["revision"]
+            assert entry["engineering_checkpoint"]["post_merge_ci_run"] == row["post_merge_ci"]["id"]
+            assert row["pr_ci"]["status"] == row["post_merge_ci"]["status"] == "success"
+        assert {r["name"] for r in registry if r["status"] == "reserved"} == {
+            "simulation", "datasets", "research", "validation", "benchmarks",
+            "mcp", "api", "web", "visualization",
+        }
     assert len(rows) == 8 and len({r["repository"] for r in rows}) == 8
     assert all(r["concept_count"] == 6 and r["original_files"] == 53 and r["failed"] == r["skipped"] == 0 for r in rows)
     assert sum(r["cases_passed"] for r in rows) == 586
