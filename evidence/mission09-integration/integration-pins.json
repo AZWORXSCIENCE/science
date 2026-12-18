@@ -13,7 +13,7 @@
     }
   },
   "benchmarks": {
-    "revision": "03493c399db43cc79f03ad7fcea1988812c1d51a",
+    "revision": "f80e1e41628f4b7ac8cb3dbb09a980a7d9ccb077",
     "files": {
       "mission09.py": "1dc2983461c4538668c095ce4f128012040fa8be4efaf87f05f10ae5612ccf4d",
       "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
@@ -22,7 +22,9 @@
       "pins.json": "349a1825018a1d67447f2a2ff3d055df0ceafd32c3e0f7a359f3bbe6963cc4cf",
       "contracts/benchmarks.case-spec.v0.1.schema.json": "ee418c91706049dbfe9f166e84719aa142977729e5be40b7ac6f0ec38bcf1124",
       "contracts/benchmarks.result-record.v0.1.schema.json": "b0cd0c5abea3f0f27b80e07a5d49888eb37c546fa6e742f15c3f27199d9a2528",
-      "resource_worker.py": "2653e2306a660b422ffea5577a7a88131568aeae69bac1fc73e0f750170f427b"
+      "resource_worker.py": "2653e2306a660b422ffea5577a7a88131568aeae69bac1fc73e0f750170f427b",
+      "measurement.py": "fab9be9ef3f837a44af6141b38d8b9e6d183351cda4e94e32d7d74400ef582b6",
+      "test_measurement.py": "c4cbbac118780dcc1bf7f8722594a36563a812befed917a0a28dff72e58f2429"
     }
   },
   "datasets": {
@@ -49,7 +51,7 @@
     }
   },
   "validation": {
-    "revision": "ff40f456da20195dd5c740dd9944d1bd9c285f42",
+    "revision": "d5c4fdeb5406cf253f4c00df077ef0c139290620",
     "files": {
       "mission09.py": "9ac323c8bd4294e84d6c534db640f2f7ee8d8d6b46881f178b9ce86ad5c6d3d6",
       "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
@@ -58,7 +60,9 @@
       "pins.json": "c2e0bcc161408c52758e9e9ecd1cec2c5c2fa947a476c7e79a8e8d9c7c5995b7",
       "contracts/validation.case-spec.v0.1.schema.json": "758a2c7edb10e3af8d9c7e1665bd6a3055b8797373300f07a2527e393b965ff5",
       "contracts/validation.result-record.v0.1.schema.json": "718bfd9ee7825211b4bcf81df87d42b4c34a1b9271c272715dac608a56c5f450",
-      "schema_examples.json": "72a48c713cdc43ced53a1f8cfabc5807cb5647d111bd2782d6c5ac09fd6e8f44"
+      "schema_examples.json": "72a48c713cdc43ced53a1f8cfabc5807cb5647d111bd2782d6c5ac09fd6e8f44",
+      "policies.py": "a3981744f1defc9879c5385b3522b93b3f7f793df31f8f3e8ec990c201e3a468",
+      "test_policies.py": "e294d91b07660687291b09293fc606749d1b11b7ad1cbbc8abbfc9d23a7f2c2c"
     }
   }
 }
