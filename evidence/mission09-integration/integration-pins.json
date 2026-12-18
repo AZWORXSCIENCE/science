@@ -13,7 +13,7 @@
     }
   },
   "benchmarks": {
-    "revision": "f80e1e41628f4b7ac8cb3dbb09a980a7d9ccb077",
+    "revision": "1cb6f8e3d42c7f82fdde9cc46a34504472187047",
     "files": {
       "mission09.py": "1dc2983461c4538668c095ce4f128012040fa8be4efaf87f05f10ae5612ccf4d",
       "support.py": "9f206cefc5eb940db7f1b4a6653ac6eb2d2cb4b62b6191a86ddeaa47a3d9666f",
@@ -21,10 +21,12 @@
       "cases.json": "9937c38f55fa11dfc50cdc4595dbe3401baa7c900f97ba5b78c7d79e973f3802",
       "pins.json": "349a1825018a1d67447f2a2ff3d055df0ceafd32c3e0f7a359f3bbe6963cc4cf",
       "contracts/benchmarks.case-spec.v0.1.schema.json": "ee418c91706049dbfe9f166e84719aa142977729e5be40b7ac6f0ec38bcf1124",
-      "contracts/benchmarks.result-record.v0.1.schema.json": "b0cd0c5abea3f0f27b80e07a5d49888eb37c546fa6e742f15c3f27199d9a2528",
+      "contracts/benchmarks.result-record.v0.1.schema.json": "958c0dd779de535785b62283c8ec2c34be7f9a059d0a088d077eea4e2e6c85d6",
       "resource_worker.py": "2653e2306a660b422ffea5577a7a88131568aeae69bac1fc73e0f750170f427b",
       "measurement.py": "fab9be9ef3f837a44af6141b38d8b9e6d183351cda4e94e32d7d74400ef582b6",
-      "test_measurement.py": "c4cbbac118780dcc1bf7f8722594a36563a812befed917a0a28dff72e58f2429"
+      "test_measurement.py": "c4cbbac118780dcc1bf7f8722594a36563a812befed917a0a28dff72e58f2429",
+      "runner.py": "ae3a7541bd155609a02a6b7724ac99ea55f7f0037bd4fcb2322f9fb929355ca7",
+      "test_runner.py": "5115acb691e18f574dc0998c1e23090099cbe52c8f60a64c6b7bdb1ce0adc595"
     }
   },
   "datasets": {
