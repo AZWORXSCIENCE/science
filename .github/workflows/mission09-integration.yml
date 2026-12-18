@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: AZWORXSCIENCE/benchmarks
-          ref: f80e1e41628f4b7ac8cb3dbb09a980a7d9ccb077
+          ref: 1cb6f8e3d42c7f82fdde9cc46a34504472187047
           path: .m09-lanes/benchmarks
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -54,7 +54,7 @@ jobs:
           mkdir .m09-input
           test "$(git -C .m09-lanes/simulation rev-parse HEAD)" = "6e07dfeb6cee7eb8a377e023b7521b8055cebbcf"
           ln -s "$PWD/.m09-lanes/simulation/candidate/mission09" .m09-input/simulation
-          test "$(git -C .m09-lanes/benchmarks rev-parse HEAD)" = "f80e1e41628f4b7ac8cb3dbb09a980a7d9ccb077"
+          test "$(git -C .m09-lanes/benchmarks rev-parse HEAD)" = "1cb6f8e3d42c7f82fdde9cc46a34504472187047"
           ln -s "$PWD/.m09-lanes/benchmarks/candidate/mission09" .m09-input/benchmarks
           test "$(git -C .m09-lanes/datasets rev-parse HEAD)" = "78edfd10f62ae4e29bd9a897ff451e6fc9d3b2b0"
           ln -s "$PWD/.m09-lanes/datasets/candidate/mission09" .m09-input/datasets
