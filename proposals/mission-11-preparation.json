@@ -1,0 +1,432 @@
+{
+  "mission": "11",
+  "date": "2026-12-18",
+  "phase": "research-only",
+  "activation": "not-authorized",
+  "material_integrated": 0,
+  "baseline": {
+    "science_revision": "9f24cfd863e11a99a27cb02e5e5547ebec9970ea",
+    "mission10_lanes": [
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "acceptance_cases_passed": 16,
+        "additional_tests_passed": 1,
+        "post_merge_ci": {
+          "id": 50229532338,
+          "status": "success"
+        }
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "acceptance_cases_passed": 16,
+        "additional_tests_passed": 2,
+        "post_merge_ci": {
+          "id": 50229526710,
+          "status": "success"
+        }
+      }
+    ],
+    "dependency_graph": {
+      "pinned_manifests": 16,
+      "nodes": 96,
+      "edges": 188,
+      "unresolved_endpoints": 0,
+      "cycles": 0,
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe"
+    },
+    "foundation": 5,
+    "draft_active": 16,
+    "reserved": 9
+  },
+  "source_pins": {
+    "mission10_and_governance": [
+      {
+        "repository": "science",
+        "revision": "9f24cfd863e11a99a27cb02e5e5547ebec9970ea",
+        "path": "evidence/mission-10-closeout.json",
+        "git_blob_sha": "6def5354d66459025c516b1e4b23940dda25743d"
+      },
+      {
+        "repository": "science",
+        "revision": "9f24cfd863e11a99a27cb02e5e5547ebec9970ea",
+        "path": "evidence/mission10-integration/integration.py",
+        "git_blob_sha": "4a5af3d6185a7bccb2738ec3d1840087367119dc"
+      },
+      {
+        "repository": "science",
+        "revision": "9f24cfd863e11a99a27cb02e5e5547ebec9970ea",
+        "path": "proposals/mission-10-preparation.json",
+        "git_blob_sha": "c204bd1aa51e82ffd72fff2063b0e1aa585a069b"
+      },
+      {
+        "repository": "science",
+        "revision": "9f24cfd863e11a99a27cb02e5e5547ebec9970ea",
+        "path": "MASTER_BLUEPRINT.md",
+        "git_blob_sha": "6447cc8214f9f6dcb584d59d4c7e9db5a3789be1"
+      },
+      {
+        "repository": "science",
+        "revision": "9f24cfd863e11a99a27cb02e5e5547ebec9970ea",
+        "path": "standards/SCIENTIFIC_STANDARD.md",
+        "git_blob_sha": "f3ee84e40989624120c16eeb7cb38ff70ed832ca"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/graph.py",
+        "git_blob_sha": "de5b7f79170f47f2ec0222c9ee3e9f0f98f846cf"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/contracts/knowledge-graph.snapshot.v0.1.schema.json",
+        "git_blob_sha": "49b0a5692ea6857c9b619289713695a31ff5b0e6"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/contracts/knowledge-graph.query-spec.v0.1.schema.json",
+        "git_blob_sha": "f24c52e3a31606ea89d25e8733423740a97c0512"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/contracts/knowledge-graph.query-result.v0.1.schema.json",
+        "git_blob_sha": "28bab74784e90dc79cca12ea8b05046ab1e4422f"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/fixtures/graph-interop.json",
+        "git_blob_sha": "2a74a904d723148f9115a1e08db266dd3736c897"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/fixtures/pins.json",
+        "git_blob_sha": "eb20f7d9c29e6a12a04d6622d5c8bb6207ed8d8f"
+      },
+      {
+        "repository": "knowledge-graph",
+        "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+        "path": "candidate/mission10/README.md",
+        "git_blob_sha": "a9e1b81f2e763612b4845e084d08decfc7da78d8"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/agent.py",
+        "git_blob_sha": "46edda01bbcf748fdd812fe0064e8d71a98d59bf"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/contracts/agents.plan.v0.1.schema.json",
+        "git_blob_sha": "e21f91422c2eae7a9406503f1072921106e7b1cf"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/contracts/agents.tool-manifest.v0.1.schema.json",
+        "git_blob_sha": "bd6c4ca4e12f80c41cb9fc4478bf1632600f369e"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/contracts/agents.run-record.v0.1.schema.json",
+        "git_blob_sha": "c46a284e25e9cc92610d55c211d532f052514e23"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/fixtures/graph-interop.json",
+        "git_blob_sha": "2a74a904d723148f9115a1e08db266dd3736c897"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/fixtures/tools.json",
+        "git_blob_sha": "89d8f60056538fa774324c346a3664c6b357ddab"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/fixtures/records.json",
+        "git_blob_sha": "56f93ab9e4067e0d17184ef4fc3e256efb122d47"
+      },
+      {
+        "repository": "agents",
+        "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+        "path": "candidate/mission10/README.md",
+        "git_blob_sha": "2b89a323bcd9b0fb56e51868b2c3cc736f8cb310"
+      }
+    ],
+    "compatibility_only": [
+      {
+        "repository": "core",
+        "revision": "538f9dc36969837593076d0c4921b22f181a10e8",
+        "path": "contracts/concept.schema.v1.2.0.json",
+        "git_blob_sha": "17f7c42e9714b51695a9ee3d969ac35d764cf2d1"
+      },
+      {
+        "repository": "simulation",
+        "revision": "6e07dfeb6cee7eb8a377e023b7521b8055cebbcf",
+        "path": "candidate/mission09/contracts/simulation.run-result.v0.1.schema.json",
+        "git_blob_sha": "20b946c5125378c26848887a27bee22ba9276e2d"
+      },
+      {
+        "repository": "benchmarks",
+        "revision": "1cb6f8e3d42c7f82fdde9cc46a34504472187047",
+        "path": "candidate/mission09/contracts/benchmarks.result-record.v0.1.schema.json",
+        "git_blob_sha": "299ff3011c1a2e521e0bb493751e9366106bfe5f"
+      },
+      {
+        "repository": "datasets",
+        "revision": "78edfd10f62ae4e29bd9a897ff451e6fc9d3b2b0",
+        "path": "candidate/mission09/contracts/datasets.manifest.v0.1.schema.json",
+        "git_blob_sha": "ed790692f786616f188f07b449db87ff465f393f"
+      },
+      {
+        "repository": "research",
+        "revision": "0ab4f3481f84149989b8e13acf737f77bae4df60",
+        "path": "candidate/mission09/contracts/research.experiment-record.v0.1.schema.json",
+        "git_blob_sha": "3676bda5a6e57ba2511b0fb46d420e57f4be5f83"
+      },
+      {
+        "repository": "validation",
+        "revision": "d5c4fdeb5406cf253f4c00df077ef0c139290620",
+        "path": "candidate/mission09/contracts/validation.result-record.v0.1.schema.json",
+        "git_blob_sha": "ca44e782f9b27c2b5f3ee7922883230353c4b0c2"
+      }
+    ],
+    "verified_count": 26,
+    "verification": "Fetched exact pinned content with Git blob identity; Mission 10/governance pins additionally matched Git trees. Compatibility-only pins do not authorize reserved lanes or reuse of code.",
+    "disciplinary_manifest_pins_reference": "proposals/mission-10-preparation.json"
+  },
+  "handoff_files": [
+    "RESEARCH_REPORT.md",
+    "REUSE_MATRIX.json",
+    "CONTRACT_PROPOSAL.json",
+    "ACCEPTANCE_CASES.json",
+    "RISK_REGISTER.md",
+    "SOURCE_REGISTRY.json",
+    "REFERENCES.bib",
+    "IMPLEMENTATION_HANDOFF.md",
+    "MANIFEST.json"
+  ],
+  "prompts": "deferred_by_founder; not created",
+  "lanes": [
+    {
+      "repository": "mcp",
+      "status": "reserved",
+      "preparation_pr": 4,
+      "preparation_head": "4e2653fd4c8eee7b660e047261c1778a67f7c2de",
+      "planned_research_files": 9,
+      "acceptance_cases": [
+        {
+          "id": "MCP-01",
+          "description": "Pinned protocol version and lifecycle/capabilities negotiation with a controlled client",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-02",
+          "description": "Only explicit read-only resources/tools are advertised; no unsupported capabilities",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-03",
+          "description": "Resource list deterministic and discoverable without arbitrary content",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-04",
+          "description": "Known fixed resource read with version and provenance",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-05",
+          "description": "Unknown resource rejected; no arbitrary path or URL resolution",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-06",
+          "description": "Valid get_node query is mapped to the pinned producer query contract",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-07",
+          "description": "Prerequisites/dependents/learning_order mapping preserves producer semantics",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-08",
+          "description": "OK_EMPTY and UNKNOWN_CONCEPT remain distinguishable",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-09",
+          "description": "Truncation and provenance retained without silent transformation",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-10",
+          "description": "Wrong snapshot identity and incompatible schema version rejected",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-11",
+          "description": "Malformed JSON/duplicate keys/oversize or invalid request rejected according to chosen spec",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-12",
+          "description": "Undeclared tool, mutation and execution capability rejected",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-13",
+          "description": "Untrusted resource/tool text remains data, never changes allowed capabilities",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-14",
+          "description": "Input/output/depth/request limits, finite deadline and cancellation verified using controlled fixtures",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-15",
+          "description": "Sanitized error mapping and no secret/raw trace exposure",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "MCP-16",
+          "description": "Local transport smoke, deterministic fixture parity with API and clean shutdown",
+          "status": "NOT_RUN"
+        }
+      ]
+    },
+    {
+      "repository": "api",
+      "status": "reserved",
+      "preparation_pr": 4,
+      "preparation_head": "27267a260c48e7d191317b4c926bab198df170ba",
+      "planned_research_files": 9,
+      "acceptance_cases": [
+        {
+          "id": "API-01",
+          "description": "Versioned OpenAPI proposal validates against the selected version and matches candidate routes",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-02",
+          "description": "Local health response contains only readiness/version and safe metadata",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-03",
+          "description": "Approved snapshot metadata preserves exact identity, provenance, L0 and NOASSERTION",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-04",
+          "description": "Valid graph get_node query parameter mapping",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-05",
+          "description": "Prerequisites/dependents/learning_order mapping preserves producer semantics",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-06",
+          "description": "OK_EMPTY and UNKNOWN_CONCEPT mapped distinctly without changing producer status",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-07",
+          "description": "Pagination/result/depth bounds and explicit truncation",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-08",
+          "description": "Wrong snapshot identity or unsupported contract version rejected",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-09",
+          "description": "Query decoding, unknown/duplicate parameters, malformed/oversize input rejected",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-10",
+          "description": "Unknown route, disallowed method and mutation attempt rejected",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-11",
+          "description": "Allowed synthetic run summary retains immutable reference and producer status",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-12",
+          "description": "Unknown run ID and unsafe path/URL identifiers rejected",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-13",
+          "description": "Content type and distinct sanitized transport/domain error handling",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-14",
+          "description": "Response size/deadline/cancellation behavior and no late success",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-15",
+          "description": "Local-only binding, no unintended cross-origin exposure or secret/raw trace disclosure",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "API-16",
+          "description": "Deterministic query result parity with MCP, local contract smoke and clean shutdown",
+          "status": "NOT_RUN"
+        }
+      ]
+    }
+  ],
+  "cross_lane_acceptance": [
+    {
+      "id": "X11-01",
+      "description": "Both transports accept the same canonical pinned query spec and produce equivalent producer result content for identical input",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "X11-02",
+      "description": "Preserve exact OK, OK_EMPTY, OK_TRUNCATED and UNKNOWN_CONCEPT behavior, provenance and original diagnostics",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "X11-03",
+      "description": "Reject mismatched snapshot identity, unsupported versions and malformed requests without fallback or fabricated producer data",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "X11-04",
+      "description": "Exact allowed synthetic resource projection and producer record status; no arbitrary access or runtime invocation",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "X11-05",
+      "description": "Verify matching immutable artifact/schema identities, local transport isolation and bounded failure behavior",
+      "status": "NOT_RUN"
+    }
+  ],
+  "scientific_review": "pending",
+  "rights_review": "deferred",
+  "security_review": "pending",
+  "validation_level": "L0",
+  "license": "NOASSERTION"
+}
