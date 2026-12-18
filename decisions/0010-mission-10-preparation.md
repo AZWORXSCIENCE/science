@@ -1,0 +1,5 @@
+# Decision 0010 — Mission 10 research preparation
+
+Date: 2026-12-18. Founder Muhammad Fahrul Azwar approved the explicit question about merging Science, Knowledge Graph and Agents preparation documentation after verification: "Ya, langsung merge persiapan". This authorizes only these documentation changes and merges after checks pass. It supersedes the Mission 10 start restriction of Decision 0009 solely for preparation; no implementation or activation is authorized.
+
+[Plan](../proposals/mission-10-plan.md) and [pinned inventory](../proposals/mission-10-preparation.json) define two research-only lanes and their future acceptance gates. Both remain reserved, as do the five Mission 09 lanes. No new license grants, scientific promotion, dataset distribution, deployment or releases. Rights and independent review remain pending/deferred. Gemini research handoffs are obtained externally by the founder; prompts are not committed. Separate founder authorization required for the next implementation phase.
