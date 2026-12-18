@@ -1,0 +1,90 @@
+{
+  "mission": "09",
+  "date": "2026-12-18",
+  "status": "candidate-engineering-checkpoint",
+  "scope": "84 adapted handoff cases plus six added structural/regression cases; no empirical validation",
+  "candidate_prs": [
+    {
+      "repository": "simulation",
+      "pr": 5,
+      "head": "6408974ade17af886511a5d7b5c99eb08620e64d",
+      "adapted_cases": 16,
+      "local_tests_passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "ci_run": 50187903923,
+      "ci_conclusion": "success",
+      "readback_verified": true
+    },
+    {
+      "repository": "datasets",
+      "pr": 5,
+      "head": "1aba2e2b8105cda7356cfff4e9c92a0c77980e98",
+      "adapted_cases": 18,
+      "local_tests_passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "ci_run": 50187906959,
+      "ci_conclusion": "success",
+      "readback_verified": true
+    },
+    {
+      "repository": "research",
+      "pr": 5,
+      "head": "1b8f69818f7e2b8dda4644eeac68a38f250fbc8b",
+      "adapted_cases": 16,
+      "local_tests_passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "ci_run": 50187913578,
+      "ci_conclusion": "success",
+      "readback_verified": true
+    },
+    {
+      "repository": "validation",
+      "pr": 5,
+      "head": "f0a25ce89bec764ed89c0c04797825a10a33fa07",
+      "adapted_cases": 18,
+      "local_tests_passed": 20,
+      "failed": 0,
+      "skipped": 0,
+      "ci_run": 50188119966,
+      "ci_conclusion": "success",
+      "readback_verified": true
+    },
+    {
+      "repository": "benchmarks",
+      "pr": 5,
+      "head": "7eb85ff96cb033c2594489229542b5af69a0796e",
+      "adapted_cases": 16,
+      "local_tests_passed": 20,
+      "failed": 0,
+      "skipped": 0,
+      "ci_run": 50188296513,
+      "ci_conclusion": "success",
+      "readback_verified": true
+    }
+  ],
+  "total_local_tests": 90,
+  "mission08_shadow": {
+    "total": 586,
+    "passed": 586,
+    "failed": 0,
+    "scope": "8 domains; exact code/test-manifest SHA256 verified against pinned integration evidence; CI Validation runs same shadow script"
+  },
+  "cross_lane_reference": {
+    "scope": "actual NOT_RUN producer example read as canonical bytes; digest checked; producer execution_id mapped to benchmark result_id; NOT_RUN cannot pass correctness",
+    "verified_locally": true
+  },
+  "registry_status": "unchanged reserved",
+  "validation_level": "L0",
+  "license": "NOASSERTION",
+  "human_review": "pending",
+  "rights_review": "pending",
+  "remaining": [
+    "simulation host is responsible for binding verified callables; hard process resource isolation not implemented; elapsed limit is post-call",
+    "benchmark resource violation tests use synthetic descriptors, no measured memory claims; validation implements basic policies, not all proposed policies",
+    "full cross-lane artifact resolution and independent source/rights review remain outstanding",
+    "no deployment, package release or activation authorized by CI alone"
+  ]
+}
