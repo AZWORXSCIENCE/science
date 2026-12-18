@@ -390,13 +390,31 @@
     "name": "mcp",
     "group": "Research & Infrastructure",
     "description": "Read-only knowledge gateway and bounded computations",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "11",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_pr": 4,
+      "activation": "not-authorized",
+      "gemini_prompt": "deferred"
+    }
   },
   {
     "name": "api",
     "group": "Research & Infrastructure",
     "description": "Versioned scientific interfaces",
-    "status": "reserved"
+    "status": "reserved",
+    "research_preparation": {
+      "mission": "11",
+      "phase": "research-only",
+      "planned_research_files": 9,
+      "material_integrated": 0,
+      "preparation_pr": 4,
+      "activation": "not-authorized",
+      "gemini_prompt": "deferred"
+    }
   },
   {
     "name": "web",
