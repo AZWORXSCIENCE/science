@@ -1,0 +1,41 @@
+name: Mission 11 cross-transport integration
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/knowledge-graph
+          ref: 22f3962e16039a17c5322560944c7ac31519da9d
+          path: pinned-kg
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/agents
+          ref: 41d9b8170703e8fb27bbcccfcacbe9473e2d0344
+          path: pinned-agents
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/api
+          ref: bb647ba50721fe2d3e7f8a2820465b622ba27ebc
+          path: pinned-api
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/mcp
+          ref: 51f491a72e0223565d0b6fb01853e957641f03c4
+          path: pinned-mcp
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check -r pinned-api/candidate/mission11/requirements.txt
+      - run: python3 -B evidence/mission11-integration/integration.py pinned-api/candidate/mission11 pinned-mcp/candidate/mission11 pinned-kg/candidate/mission10 pinned-agents/candidate/mission10
