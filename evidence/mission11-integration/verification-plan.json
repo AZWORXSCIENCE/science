@@ -1,0 +1,27 @@
+{
+  "mission": 11,
+  "candidate_pins": {
+    "api": "bb647ba50721fe2d3e7f8a2820465b622ba27ebc",
+    "mcp": "51f491a72e0223565d0b6fb01853e957641f03c4"
+  },
+  "producer_pins": {
+    "knowledge_graph": "22f3962e16039a17c5322560944c7ac31519da9d",
+    "agents": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344"
+  },
+  "local_test_methods": {
+    "api": 18,
+    "mcp": 19
+  },
+  "cross_lane_checks": [
+    "X11-01",
+    "X11-02",
+    "X11-03",
+    "X11-04",
+    "X11-05"
+  ],
+  "sdk_prior_run": 50276560417,
+  "openapi_prior_run": 50276355003,
+  "security_scope": "bounded trusted local pilot only; AI-assisted review with residual risks, no independent certification",
+  "status": "CI_PENDING_AT_CREATION",
+  "activation": "NOT_AUTHORIZED_UNTIL_GATE"
+}
