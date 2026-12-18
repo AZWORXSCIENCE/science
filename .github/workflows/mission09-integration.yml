@@ -1,0 +1,68 @@
+name: Mission 09 cross-lane smoke test
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  interoperability:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/simulation
+          ref: 6e07dfeb6cee7eb8a377e023b7521b8055cebbcf
+          path: .m09-lanes/simulation
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/benchmarks
+          ref: 03493c399db43cc79f03ad7fcea1988812c1d51a
+          path: .m09-lanes/benchmarks
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/datasets
+          ref: 78edfd10f62ae4e29bd9a897ff451e6fc9d3b2b0
+          path: .m09-lanes/datasets
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/research
+          ref: 0ab4f3481f84149989b8e13acf737f77bae4df60
+          path: .m09-lanes/research
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/validation
+          ref: ff40f456da20195dd5c740dd9944d1bd9c285f42
+          path: .m09-lanes/validation
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: AZWORXSCIENCE/engineering
+          ref: 61f838a349dd2790f669644f6f86080a7750f0d3
+          path: .m09-anchors/engineering
+          persist-credentials: false
+      - name: Verify pinned revisions and expose candidate paths
+        run: |
+          mkdir .m09-input
+          test "$(git -C .m09-lanes/simulation rev-parse HEAD)" = "6e07dfeb6cee7eb8a377e023b7521b8055cebbcf"
+          ln -s "$PWD/.m09-lanes/simulation/candidate/mission09" .m09-input/simulation
+          test "$(git -C .m09-lanes/benchmarks rev-parse HEAD)" = "03493c399db43cc79f03ad7fcea1988812c1d51a"
+          ln -s "$PWD/.m09-lanes/benchmarks/candidate/mission09" .m09-input/benchmarks
+          test "$(git -C .m09-lanes/datasets rev-parse HEAD)" = "78edfd10f62ae4e29bd9a897ff451e6fc9d3b2b0"
+          ln -s "$PWD/.m09-lanes/datasets/candidate/mission09" .m09-input/datasets
+          test "$(git -C .m09-lanes/research rev-parse HEAD)" = "0ab4f3481f84149989b8e13acf737f77bae4df60"
+          ln -s "$PWD/.m09-lanes/research/candidate/mission09" .m09-input/research
+          test "$(git -C .m09-lanes/validation rev-parse HEAD)" = "ff40f456da20195dd5c740dd9944d1bd9c285f42"
+          ln -s "$PWD/.m09-lanes/validation/candidate/mission09" .m09-input/validation
+      - name: Install pinned structural validator dependencies
+        run: python3 -m pip install --disable-pip-version-check -r .m09-input/simulation/requirements.txt
+      - name: Resolve and reject typed artifact references
+        run: python3 -B evidence/mission09-integration/integration.py .m09-input .m09-anchors
