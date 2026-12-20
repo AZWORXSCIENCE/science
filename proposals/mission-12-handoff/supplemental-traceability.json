@@ -1,0 +1,320 @@
+{
+  "status": "PLANNING_ONLY_NOT_RUN",
+  "source": "Supplemental package 03_ACCESSIBILITY_TRACEABILITY.json and 04_SECURITY_AND_PERFORMANCE_PLAN.json; exact central acceptance IDs at prior Science PR #30 head",
+  "performance_reference": "PERF refers to proposed budgets and benchmark methodology, not measured performance",
+  "cases": [
+    {
+      "id": "WEB-01",
+      "objective": "Accessible page inventory and navigation",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-06",
+        "A11Y-MAP-07"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-02",
+      "objective": "Pinned discipline and concept metadata",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-03",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-03",
+      "objective": "Read-only API contract integration",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-03",
+        "SEC-04",
+        "SEC-06"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-04",
+      "objective": "Search with deterministic results",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-03",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-05",
+      "objective": "Prerequisite and learning path view",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-01",
+        "A11Y-MAP-02"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-06",
+      "objective": "Exact provenance and L0/NOASSERTION",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-02",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-07",
+      "objective": "Empty, missing, truncated and error states",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-13",
+        "SEC-03"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-08",
+      "objective": "English/Indonesian locale parity",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-12"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-09",
+      "objective": "Responsive layouts and theme",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-03",
+        "A11Y-MAP-04",
+        "A11Y-MAP-05",
+        "A11Y-MAP-10"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-10",
+      "objective": "Keyboard, focus and screen reader checks",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-06",
+        "A11Y-MAP-07",
+        "A11Y-MAP-08",
+        "A11Y-MAP-10",
+        "A11Y-MAP-13"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-11",
+      "objective": "Reduced motion and performance bounds",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-11",
+        "PERF"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "WEB-12",
+      "objective": "Local-only preview, no tracking or mutation",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-01",
+        "SEC-06",
+        "SEC-07"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-01",
+      "objective": "Versioned visualization contract",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-03",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-02",
+      "objective": "Pinned graph IDs and edge direction",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-02",
+        "A11Y-MAP-03",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-03",
+      "objective": "Deterministic layout and ordering",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "PERF",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-04",
+      "objective": "Graph truncation/empty states",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-13",
+        "SEC-03"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-05",
+      "objective": "Synthetic mathematical plot reference values",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-04",
+        "PERF"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-06",
+      "objective": "Units, labels and legend",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-01",
+        "A11Y-MAP-02",
+        "A11Y-MAP-03"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-07",
+      "objective": "Textual/table equivalents",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-01",
+        "A11Y-MAP-02"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-08",
+      "objective": "Keyboard and non-color cues",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-03",
+        "A11Y-MAP-06",
+        "A11Y-MAP-08",
+        "A11Y-MAP-09",
+        "A11Y-MAP-10"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-09",
+      "objective": "Contrast and reduced motion",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-04",
+        "A11Y-MAP-11"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-10",
+      "objective": "Responsive viewport bounds",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-05",
+        "PERF"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-11",
+      "objective": "Invalid/oversize input rejected",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-03",
+        "SEC-04",
+        "SEC-05",
+        "PERF"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "VIZ-12",
+      "objective": "No remote data or code execution",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-01",
+        "SEC-02",
+        "SEC-05",
+        "SEC-06",
+        "SEC-07"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "X12-01",
+      "objective": "Web uses exact visualization contract",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "X12-02",
+      "objective": "Metadata, source identity and producer status preserved",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-02",
+        "SEC-03",
+        "SEC-04"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "X12-03",
+      "objective": "Accessibility and keyboard integration",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "A11Y-MAP-01",
+        "A11Y-MAP-02",
+        "A11Y-MAP-06",
+        "A11Y-MAP-08",
+        "A11Y-MAP-09",
+        "A11Y-MAP-13"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "X12-04",
+      "objective": "Bounded rendering and error behavior",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-03",
+        "SEC-04",
+        "A11Y-MAP-13",
+        "PERF"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    },
+    {
+      "id": "X12-05",
+      "objective": "Local preview with no public deployment",
+      "status": "NOT_RUN",
+      "reference_domains": [
+        "SEC-01",
+        "SEC-06",
+        "SEC-07"
+      ],
+      "note": "Planning cross-reference only; exact producer contract and original acceptance criteria remain authoritative. Requires execution evidence."
+    }
+  ]
+}
