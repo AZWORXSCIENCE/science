@@ -94,3 +94,7 @@ Founder approved merge of preparation documentation while all five target reposi
 ## Mission 12 — Conditional preparation (2026-12-18)
 
 Founder approved preparing and merging documentation for Web and Visualization while Mission 11 implementation remains under review. [Plan](proposals/mission-12-plan.md) · [Proposed acceptance inventory](proposals/mission-12-preparation.json) · [Decision 0013](decisions/0013-mission-12-conditional-preparation.md). Both remain reserved; Visualization is a proposed paired lane of the Web mission. No research, implementation, deployment, release or license grant. Mission 11 closeout required before implementation; 29 acceptance cases NOT_RUN. Research prompts deferred until requested individually.
+
+## Mission 11 — Engineering closeout (2026-12-20)
+
+[Decision 0014](decisions/0014-mission-11-draft-activation.md) records the approved bounded local draft transition for API and MCP following 37 local test methods, five cross-transport checks, official SDK and OpenAPI validation, exact readback and green post-merge CI. [Evidence](evidence/mission-11-closeout.json). Registry: 5 foundation, 18 draft-active, 7 reserved. Mission 12 research preparation prerequisite satisfied; Web and Visualization remain reserved. L0/NOASSERTION, independent scientific/security review and rights clearance pending/deferred. No release or deployment.

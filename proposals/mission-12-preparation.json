@@ -8,7 +8,14 @@
     "concept_ids": 96,
     "edges": 188,
     "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
-    "mission11_gate": "PENDING_CLOSEOUT"
+    "mission11_gate": "ENGINEERING_CLOSEOUT_VERIFIED",
+    "mission11_pins": {
+      "api": "4ce5c9434ac4f45dc8a7b5d916fa7c0a4b12f841",
+      "mcp": "a9bc69e569133326d736bc10c2427f4851669621",
+      "science_integration": "5b65cb40296c59d87d87602e9028a424de01aa10",
+      "protocol": "2026-07-28",
+      "openapi": "3.1.2"
+    }
   },
   "lanes": {
     "web": "reserved",

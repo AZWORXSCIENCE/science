@@ -1,0 +1,279 @@
+{
+  "mission": 11,
+  "date": "2026-12-20",
+  "phase": "engineering-closeout",
+  "prerequisite": "Mission 10 pinned baseline",
+  "snapshot": {
+    "concepts": 96,
+    "edges": 188,
+    "disciplines": 16,
+    "sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe"
+  },
+  "handoff": {
+    "files_audited": 18,
+    "non_manifest_checksums_matched": 16
+  },
+  "lanes": [
+    {
+      "repository": "api",
+      "revision": "4ce5c9434ac4f45dc8a7b5d916fa7c0a4b12f841",
+      "pr": 5,
+      "pr_head": "bb647ba50721fe2d3e7f8a2820465b622ba27ebc",
+      "pr_ci": [
+        {
+          "id": 50277060629,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Mission 11 local candidate"
+        }
+      ],
+      "post_merge_ci": [
+        {
+          "id": 50610749047,
+          "name": "Mission 11 local candidate",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "acceptance_test_methods": 16,
+      "additional_tests": 2,
+      "local_tests_passed": 18,
+      "local_tests_failed": 0,
+      "security_review": "AI-assisted trusted local bounded pilot review; independent audit not performed"
+    },
+    {
+      "repository": "mcp",
+      "revision": "a9bc69e569133326d736bc10c2427f4851669621",
+      "pr": 5,
+      "pr_head": "51f491a72e0223565d0b6fb01853e957641f03c4",
+      "pr_ci": [
+        {
+          "id": 50277065431,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Mission 11 local candidate"
+        }
+      ],
+      "post_merge_ci": [
+        {
+          "id": 50610743090,
+          "name": "Mission 11 local candidate",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "acceptance_test_methods": 16,
+      "additional_tests": 3,
+      "local_tests_passed": 19,
+      "local_tests_failed": 0,
+      "security_review": "AI-assisted trusted local bounded pilot review; independent audit not performed"
+    }
+  ],
+  "cross_transport": {
+    "science_integration_revision": "5b65cb40296c59d87d87602e9028a424de01aa10",
+    "pr": 28,
+    "pr_ci": [
+      {
+        "id": 50277160784,
+        "status": "completed",
+        "conclusion": "success",
+        "name": "Mission 10 cross-lane integration"
+      },
+      {
+        "id": 50277160716,
+        "status": "completed",
+        "conclusion": "success",
+        "name": "Mission 08 central closeout checks"
+      },
+      {
+        "id": 50277160703,
+        "status": "completed",
+        "conclusion": "success",
+        "name": "Mission 09 cross-lane smoke test"
+      },
+      {
+        "id": 50277161004,
+        "status": "completed",
+        "conclusion": "success",
+        "name": "Mission 11 cross-transport integration"
+      }
+    ],
+    "post_merge_ci": [
+      {
+        "id": 50610737273,
+        "name": "Mission 11 cross-transport integration",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50610737263,
+        "name": "Mission 08 central closeout checks",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50610737233,
+        "name": "Mission 10 cross-lane integration",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50610737255,
+        "name": "Mission 09 cross-lane smoke test",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "cases": [
+      "X11-01",
+      "X11-02",
+      "X11-03",
+      "X11-04",
+      "X11-05"
+    ],
+    "scope": "controlled local interoperability and rejection checks; no production certification"
+  },
+  "readback": [
+    {
+      "repo": "api",
+      "files": [
+        {
+          "path": ".github/workflows/mission11.yml",
+          "sha": "6f9655e4d2ed43157bacb1f1ccbae6bc660bbd39",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/README.md",
+          "sha": "a1d4fc366ab068e826ccc8bf55be74ead62219cb",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/SECURITY_REVIEW.md",
+          "sha": "250112b8334c5d4a09a33fc0cbb0487ad384ba25",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/api.py",
+          "sha": "e107f502d30461ae42174068758ff032337165fa",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/fixtures/run-summary.json",
+          "sha": "1e8352955f2aa625ac8cbb68825cc02a2c10b7fc",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/openapi.json",
+          "sha": "8bc40d0b4a77e2356e81aa6364403ca372bda683",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/producer.py",
+          "sha": "89fade0538f5abd98b042603b0024bb1945e6472",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/requirements.txt",
+          "sha": "c4744b076d45a040e68b1c562a45def1057d7ace",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/research-audit.json",
+          "sha": "9fd9958ee50faa25c8c2f36009a527315c00e588",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/test_candidate.py",
+          "sha": "6e29149cc8abcb3431e48d625865b18fe53a74bf",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "repo": "mcp",
+      "files": [
+        {
+          "path": ".github/workflows/mission11.yml",
+          "sha": "46bb9d680134fa47a215c80a378ab52a6971a739",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/README.md",
+          "sha": "c1764d3dea957c4b63bd6480b8e10b5fb8fd5858",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/SECURITY_REVIEW.md",
+          "sha": "de3fc4b066abb2c9eef0c86c4e95114170e7d8c8",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/fixtures/run-summary.json",
+          "sha": "1e8352955f2aa625ac8cbb68825cc02a2c10b7fc",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/mcp_server.py",
+          "sha": "01cb30ef7720d088b760c02f872ec49c1345132f",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/producer.py",
+          "sha": "89fade0538f5abd98b042603b0024bb1945e6472",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/requirements.txt",
+          "sha": "c4744b076d45a040e68b1c562a45def1057d7ace",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/research-audit.json",
+          "sha": "1df76717e2873528bde3677a0aa336eff9ccb845",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/sdk_probe.py",
+          "sha": "d34fa448ef0da8687072f560513408f5ebd5f860",
+          "verified": true
+        },
+        {
+          "path": "candidate/mission11/test_candidate.py",
+          "sha": "c0f89e130b126b2dfed06c7bcc33324399a2fc85",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "repo": "science",
+      "files": [
+        {
+          "path": ".github/workflows/mission11.yml",
+          "sha": "51ac26df319f531bacffdcf43f155cc3345e8689",
+          "verified": true
+        },
+        {
+          "path": "evidence/mission11-integration/verification-plan.json",
+          "sha": "ae1718cb8d6995e0ebbbba8a4ab9ac3e0ec895a0",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "sdk_version": "2.3.0",
+  "mcp_protocol": "2026-07-28",
+  "openapi_version": "3.1.2",
+  "scientific_review": "PENDING",
+  "rights_review": "DEFERRED",
+  "validation_level": "L0",
+  "license": "NOASSERTION",
+  "activation": "draft-active only on verified central merge",
+  "reserved": 7,
+  "foundation": 5,
+  "draft_active": 18,
+  "limitations": [
+    "No deployment or public network listener, no user data or autonomous agent dispatch.",
+    "No independent scientific, security or rights certification.",
+    "Mission 09 lanes remain reserved; Mission 12 research preparation only."
+  ]
+}

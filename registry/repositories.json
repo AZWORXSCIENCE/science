@@ -390,30 +390,48 @@
     "name": "mcp",
     "group": "Research & Infrastructure",
     "description": "Read-only knowledge gateway and bounded computations",
-    "status": "reserved",
+    "status": "draft-active",
     "research_preparation": {
       "mission": "11",
-      "phase": "research-only",
+      "phase": "engineering-closeout",
       "planned_research_files": 9,
       "material_integrated": 0,
       "preparation_pr": 4,
-      "activation": "not-authorized",
-      "gemini_prompt": "deferred"
+      "activation": "draft-active",
+      "research_handoff_files_audited": 9,
+      "activation_decision": "0014-mission-11-draft-activation.md"
+    },
+    "engineering_checkpoint": {
+      "mission": "11",
+      "revision": "a9bc69e569133326d736bc10c2427f4851669621",
+      "acceptance_cases_passed": 16,
+      "additional_tests_passed": 3,
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50610743090
     }
   },
   {
     "name": "api",
     "group": "Research & Infrastructure",
     "description": "Versioned scientific interfaces",
-    "status": "reserved",
+    "status": "draft-active",
     "research_preparation": {
       "mission": "11",
-      "phase": "research-only",
+      "phase": "engineering-closeout",
       "planned_research_files": 9,
       "material_integrated": 0,
       "preparation_pr": 4,
-      "activation": "not-authorized",
-      "gemini_prompt": "deferred"
+      "activation": "draft-active",
+      "research_handoff_files_audited": 9,
+      "activation_decision": "0014-mission-11-draft-activation.md"
+    },
+    "engineering_checkpoint": {
+      "mission": "11",
+      "revision": "4ce5c9434ac4f45dc8a7b5d916fa7c0a4b12f841",
+      "acceptance_cases_passed": 16,
+      "additional_tests_passed": 2,
+      "post_merge_ci": "success",
+      "post_merge_ci_run": 50610749047
     }
   },
   {
@@ -423,11 +441,11 @@
     "status": "reserved",
     "research_preparation": {
       "mission": "12",
-      "phase": "conditional-preparation-proposal",
+      "phase": "research-ready-preparation",
       "planned_research_files": 9,
       "material_integrated": 0,
       "activation": "not-authorized",
-      "prerequisite": "Mission 11 approved closeout",
+      "prerequisite": "Mission 11 engineering closeout verified; research handoff ready; implementation separately authorized",
       "gemini_prompt": "deferred"
     }
   },
@@ -438,11 +456,11 @@
     "status": "reserved",
     "research_preparation": {
       "mission": "12",
-      "phase": "conditional-preparation-proposal",
+      "phase": "research-ready-preparation",
       "planned_research_files": 9,
       "material_integrated": 0,
       "activation": "not-authorized",
-      "prerequisite": "Mission 11 approved closeout",
+      "prerequisite": "Mission 11 engineering closeout verified; research handoff ready; implementation separately authorized",
       "gemini_prompt": "deferred"
     }
   }
