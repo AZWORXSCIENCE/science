@@ -1,0 +1,222 @@
+{
+  "approved_budget_ms": {
+    "cold_load": 2000,
+    "interaction": 500
+  },
+  "device": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpu_count": 9,
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "chromium": "131.0.6778.0",
+    "headless": true,
+    "reduced_motion": true
+  },
+  "cold_load": [
+    {
+      "route": "/",
+      "width": 320,
+      "ms": 488.41,
+      "pass_": true
+    },
+    {
+      "route": "/library",
+      "width": 320,
+      "ms": 285.55,
+      "pass_": true
+    },
+    {
+      "route": "/disciplines/mathematics",
+      "width": 320,
+      "ms": 365.79,
+      "pass_": true
+    },
+    {
+      "route": "/concepts/aerospace.fundamentals.aerodynamics",
+      "width": 320,
+      "ms": 415.25,
+      "pass_": true
+    },
+    {
+      "route": "/graph?scope=pinned",
+      "width": 320,
+      "ms": 646.73,
+      "pass_": true
+    },
+    {
+      "route": "/search",
+      "width": 320,
+      "ms": 254.48,
+      "pass_": true
+    },
+    {
+      "route": "/learning-paths?target=aerospace.fundamentals.aerodynamics",
+      "width": 320,
+      "ms": 375.21,
+      "pass_": true
+    },
+    {
+      "route": "/visualizations",
+      "width": 320,
+      "ms": 249.9,
+      "pass_": true
+    },
+    {
+      "route": "/provenance",
+      "width": 320,
+      "ms": 415.51,
+      "pass_": true
+    },
+    {
+      "route": "/about",
+      "width": 320,
+      "ms": 550.94,
+      "pass_": true
+    },
+    {
+      "route": "/system-states",
+      "width": 320,
+      "ms": 644.11,
+      "pass_": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "ms": 388.08,
+      "pass_": true
+    },
+    {
+      "route": "/library",
+      "width": 1440,
+      "ms": 345.05,
+      "pass_": true
+    },
+    {
+      "route": "/disciplines/mathematics",
+      "width": 1440,
+      "ms": 323.09,
+      "pass_": true
+    },
+    {
+      "route": "/concepts/aerospace.fundamentals.aerodynamics",
+      "width": 1440,
+      "ms": 311.97,
+      "pass_": true
+    },
+    {
+      "route": "/graph?scope=pinned",
+      "width": 1440,
+      "ms": 758.27,
+      "pass_": true
+    },
+    {
+      "route": "/search",
+      "width": 1440,
+      "ms": 346.21,
+      "pass_": true
+    },
+    {
+      "route": "/learning-paths?target=aerospace.fundamentals.aerodynamics",
+      "width": 1440,
+      "ms": 398.72,
+      "pass_": true
+    },
+    {
+      "route": "/visualizations",
+      "width": 1440,
+      "ms": 470.08,
+      "pass_": true
+    },
+    {
+      "route": "/provenance",
+      "width": 1440,
+      "ms": 462.66,
+      "pass_": true
+    },
+    {
+      "route": "/about",
+      "width": 1440,
+      "ms": 444.0,
+      "pass_": true
+    },
+    {
+      "route": "/system-states",
+      "width": 1440,
+      "ms": 583.06,
+      "pass_": true
+    }
+  ],
+  "interactions": [
+    {
+      "name": "max_graph",
+      "width": 320,
+      "ms": 907.62,
+      "pass_": false
+    },
+    {
+      "name": "pan",
+      "width": 320,
+      "ms": 120.64,
+      "pass_": true
+    },
+    {
+      "name": "zoom",
+      "width": 320,
+      "ms": 24.5,
+      "pass_": true
+    },
+    {
+      "name": "select",
+      "width": 320,
+      "ms": 119.49,
+      "pass_": true
+    },
+    {
+      "name": "search_filter",
+      "width": 320,
+      "ms": 658.11,
+      "pass_": false
+    },
+    {
+      "name": "plot_200_samples",
+      "width": 320,
+      "ms": 148.34,
+      "pass_": true
+    },
+    {
+      "name": "max_graph",
+      "width": 1440,
+      "ms": 658.62,
+      "pass_": false
+    },
+    {
+      "name": "pan",
+      "width": 1440,
+      "ms": 67.11,
+      "pass_": true
+    },
+    {
+      "name": "zoom",
+      "width": 1440,
+      "ms": 22.56,
+      "pass_": true
+    },
+    {
+      "name": "select",
+      "width": 1440,
+      "ms": 87.24,
+      "pass_": true
+    },
+    {
+      "name": "search_filter",
+      "width": 1440,
+      "ms": 291.43,
+      "pass_": true
+    },
+    {
+      "name": "plot_200_samples",
+      "width": 1440,
+      "ms": 198.48,
+      "pass_": true
+    }
+  ]
+}

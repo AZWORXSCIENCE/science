@@ -1,0 +1,2073 @@
+{
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 9,
+  "method": "headless Chromium, synthetic transport conditions explicitly labeled, 200% effective viewport/DPR emulation",
+  "checks": [
+    {
+      "name": "catalog:aerospace",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:artificial-intelligence",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:astronomy",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:biology",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:chemistry",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:computer-science",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:earth-science",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:energy",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:engineering",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:materials-science",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:mathematics",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:neuroscience",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:physics",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:quantum",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:robotics",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "catalog:statistics",
+      "pass_": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "provenance:aerospace.fundamentals.aerodynamics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:aerospace.fundamentals.aerodynamics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:aerospace.fundamentals.atmosphere",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:aerospace.fundamentals.atmosphere",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:aerospace.fundamentals.flight-forces",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:aerospace.fundamentals.flight-forces",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:aerospace.fundamentals.flight-stability",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:aerospace.fundamentals.flight-stability",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:aerospace.fundamentals.orbital-mechanics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:aerospace.fundamentals.orbital-mechanics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:aerospace.fundamentals.satellite-motion",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:aerospace.fundamentals.satellite-motion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:artificial-intelligence.fundamentals.loss-functions",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:artificial-intelligence.fundamentals.loss-functions",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:artificial-intelligence.fundamentals.machine-learning",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:artificial-intelligence.fundamentals.machine-learning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:artificial-intelligence.fundamentals.model-evaluation",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:artificial-intelligence.fundamentals.model-evaluation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:artificial-intelligence.fundamentals.neural-networks",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:artificial-intelligence.fundamentals.neural-networks",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:artificial-intelligence.fundamentals.supervised-learning",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:artificial-intelligence.fundamentals.supervised-learning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:artificial-intelligence.fundamentals.unsupervised-learning",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:artificial-intelligence.fundamentals.unsupervised-learning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:astronomy.cosmology.expansion",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:astronomy.cosmology.expansion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:astronomy.extragalactic.galaxies",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:astronomy.extragalactic.galaxies",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:astronomy.fundamentals.scales-distances",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:astronomy.fundamentals.scales-distances",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:astronomy.mechanics.gravitation-orbits",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:astronomy.mechanics.gravitation-orbits",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:astronomy.planetary.solar-system",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:astronomy.planetary.solar-system",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:astronomy.stellar.stars-evolution",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:astronomy.stellar.stars-evolution",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:biology.cell.cell-structure",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:biology.cell.cell-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:biology.cell.membrane-transport",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:biology.cell.membrane-transport",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:biology.evolution.natural-selection",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:biology.evolution.natural-selection",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:biology.genetics.dna-gene-expression",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:biology.genetics.dna-gene-expression",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:biology.genetics.inheritance",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:biology.genetics.inheritance",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:biology.metabolism.biomolecules-energy",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:biology.metabolism.biomolecules-energy",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:chemistry.fundamentals.atomic-structure",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:chemistry.fundamentals.atomic-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:chemistry.fundamentals.chemical-bonding",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:chemistry.fundamentals.chemical-bonding",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:chemistry.fundamentals.formulas-equations",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:chemistry.fundamentals.formulas-equations",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:chemistry.fundamentals.periodic-trends",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:chemistry.fundamentals.periodic-trends",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:chemistry.quantitative.solution-concentration",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:chemistry.quantitative.solution-concentration",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:chemistry.quantitative.stoichiometry",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:chemistry.quantitative.stoichiometry",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:computer-science.algorithms.algorithm-design",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:computer-science.algorithms.algorithm-design",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:computer-science.algorithms.complexity",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:computer-science.algorithms.complexity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:computer-science.algorithms.search-sort",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:computer-science.algorithms.search-sort",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:computer-science.data-structures.linear",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:computer-science.data-structures.linear",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:computer-science.data-structures.trees-graphs",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:computer-science.data-structures.trees-graphs",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:computer-science.fundamentals.representation",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:computer-science.fundamentals.representation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:earth-science.atmosphere.weather-climate",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:earth-science.atmosphere.weather-climate",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:earth-science.geology.earth-structure",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:earth-science.geology.earth-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:earth-science.geology.geologic-processes",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:earth-science.geology.geologic-processes",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:earth-science.geology.minerals-rocks",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:earth-science.geology.minerals-rocks",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:earth-science.geology.plate-tectonics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:earth-science.geology.plate-tectonics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:earth-science.hydrology.earth-systems",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:earth-science.hydrology.earth-systems",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:energy.fundamentals.efficiency",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:energy.fundamentals.efficiency",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:energy.fundamentals.energy-conversion",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:energy.fundamentals.energy-conversion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:energy.fundamentals.energy-storage",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:energy.fundamentals.energy-storage",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:energy.fundamentals.solar-energy",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:energy.fundamentals.solar-energy",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:energy.fundamentals.sustainability",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:energy.fundamentals.sustainability",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:energy.fundamentals.wind-energy",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:energy.fundamentals.wind-energy",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:engineering.fundamentals.dynamics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:engineering.fundamentals.dynamics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:engineering.fundamentals.optimization",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:engineering.fundamentals.optimization",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:engineering.fundamentals.statics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:engineering.fundamentals.statics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:engineering.fundamentals.stress-strain",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:engineering.fundamentals.stress-strain",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:engineering.fundamentals.system-modeling",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:engineering.fundamentals.system-modeling",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:engineering.fundamentals.thermodynamics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:engineering.fundamentals.thermodynamics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:materials-science.fundamentals.crystal-structures",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:materials-science.fundamentals.crystal-structures",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:materials-science.fundamentals.elasticity",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:materials-science.fundamentals.elasticity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:materials-science.fundamentals.electrical-properties",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:materials-science.fundamentals.electrical-properties",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:materials-science.fundamentals.material-classification",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:materials-science.fundamentals.material-classification",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:materials-science.fundamentals.material-selection",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:materials-science.fundamentals.material-selection",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:materials-science.fundamentals.thermal-properties",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:materials-science.fundamentals.thermal-properties",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:math.algebra.linear-equations",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:math.algebra.linear-equations",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:math.calculus.derivative-intro",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:math.calculus.derivative-intro",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:math.functions.linear-functions",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:math.functions.linear-functions",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:math.geometry.vectors-2d",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:math.geometry.vectors-2d",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:math.probability.discrete-intro",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:math.probability.discrete-intro",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:math.trigonometry.right-triangles",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:math.trigonometry.right-triangles",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:neuroscience.fundamentals.membrane-potential",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:neuroscience.fundamentals.membrane-potential",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:neuroscience.fundamentals.neural-networks",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:neuroscience.fundamentals.neural-networks",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:neuroscience.fundamentals.neural-signaling",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:neuroscience.fundamentals.neural-signaling",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:neuroscience.fundamentals.neuron-structure",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:neuroscience.fundamentals.neuron-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:neuroscience.fundamentals.neuroplasticity",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:neuroscience.fundamentals.neuroplasticity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:neuroscience.fundamentals.synapses",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:neuroscience.fundamentals.synapses",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:physics.measurement.si-units",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:physics.measurement.si-units",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:physics.mechanics.constant-acceleration",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:physics.mechanics.constant-acceleration",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:physics.mechanics.energy-conservation",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:physics.mechanics.energy-conservation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:physics.mechanics.newtons-second-law",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:physics.mechanics.newtons-second-law",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:physics.mechanics.uniform-motion",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:physics.mechanics.uniform-motion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:physics.oscillations.simple-pendulum",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:physics.oscillations.simple-pendulum",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:quantum.fundamentals.entanglement",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:quantum.fundamentals.entanglement",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:quantum.fundamentals.measurement",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:quantum.fundamentals.measurement",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:quantum.fundamentals.quantum-gates",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:quantum.fundamentals.quantum-gates",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:quantum.fundamentals.quantum-states",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:quantum.fundamentals.quantum-states",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:quantum.fundamentals.qubits",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:quantum.fundamentals.qubits",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:quantum.fundamentals.superposition",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:quantum.fundamentals.superposition",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:robotics.fundamentals.actuators",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:robotics.fundamentals.actuators",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:robotics.fundamentals.coordinate-systems",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:robotics.fundamentals.coordinate-systems",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:robotics.fundamentals.feedback-control",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:robotics.fundamentals.feedback-control",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:robotics.fundamentals.kinematics",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:robotics.fundamentals.kinematics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:robotics.fundamentals.virtual-robot-simulation",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:robotics.fundamentals.virtual-robot-simulation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:robotics.fundamentals.virtual-sensors",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:robotics.fundamentals.virtual-sensors",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:statistics.descriptive.summary",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:statistics.descriptive.summary",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:statistics.inference.estimation",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:statistics.inference.estimation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:statistics.inference.hypothesis-tests",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:statistics.inference.hypothesis-tests",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:statistics.inference.sampling",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:statistics.inference.sampling",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:statistics.modeling.correlation-regression",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:statistics.modeling.correlation-regression",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "provenance:statistics.probability.distributions",
+      "pass_": true,
+      "detail": {}
+    },
+    {
+      "name": "relations:statistics.probability.distributions",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "graph_full_order",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "graph_full_edges",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard_zoom",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard_pan",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard_reset",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard_selected",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "keyboard_escape",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "graph_empty",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:aerospace.fundamentals.aerodynamics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:aerospace.fundamentals.atmosphere",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:aerospace.fundamentals.flight-forces",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:aerospace.fundamentals.flight-stability",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:aerospace.fundamentals.orbital-mechanics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:aerospace.fundamentals.satellite-motion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:artificial-intelligence.fundamentals.loss-functions",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:artificial-intelligence.fundamentals.machine-learning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:artificial-intelligence.fundamentals.model-evaluation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:artificial-intelligence.fundamentals.neural-networks",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:artificial-intelligence.fundamentals.supervised-learning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:artificial-intelligence.fundamentals.unsupervised-learning",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:astronomy.cosmology.expansion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:astronomy.extragalactic.galaxies",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:astronomy.fundamentals.scales-distances",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:astronomy.mechanics.gravitation-orbits",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:astronomy.planetary.solar-system",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:astronomy.stellar.stars-evolution",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:biology.cell.cell-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:biology.cell.membrane-transport",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:biology.evolution.natural-selection",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:biology.genetics.dna-gene-expression",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:biology.genetics.inheritance",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:biology.metabolism.biomolecules-energy",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:chemistry.fundamentals.atomic-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:chemistry.fundamentals.chemical-bonding",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:chemistry.fundamentals.formulas-equations",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:chemistry.fundamentals.periodic-trends",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:chemistry.quantitative.solution-concentration",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:chemistry.quantitative.stoichiometry",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:computer-science.algorithms.algorithm-design",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:computer-science.algorithms.complexity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:computer-science.algorithms.search-sort",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:computer-science.data-structures.linear",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:computer-science.data-structures.trees-graphs",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:computer-science.fundamentals.representation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:earth-science.atmosphere.weather-climate",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:earth-science.geology.earth-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:earth-science.geology.geologic-processes",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:earth-science.geology.minerals-rocks",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:earth-science.geology.plate-tectonics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:earth-science.hydrology.earth-systems",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:energy.fundamentals.efficiency",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:energy.fundamentals.energy-conversion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:energy.fundamentals.energy-storage",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:energy.fundamentals.solar-energy",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:energy.fundamentals.sustainability",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:energy.fundamentals.wind-energy",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:engineering.fundamentals.dynamics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:engineering.fundamentals.optimization",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:engineering.fundamentals.statics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:engineering.fundamentals.stress-strain",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:engineering.fundamentals.system-modeling",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:engineering.fundamentals.thermodynamics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:materials-science.fundamentals.crystal-structures",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:materials-science.fundamentals.elasticity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:materials-science.fundamentals.electrical-properties",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:materials-science.fundamentals.material-classification",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:materials-science.fundamentals.material-selection",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:materials-science.fundamentals.thermal-properties",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:math.algebra.linear-equations",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:math.calculus.derivative-intro",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:math.functions.linear-functions",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:math.geometry.vectors-2d",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:math.probability.discrete-intro",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:math.trigonometry.right-triangles",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:neuroscience.fundamentals.membrane-potential",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:neuroscience.fundamentals.neural-networks",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:neuroscience.fundamentals.neural-signaling",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:neuroscience.fundamentals.neuron-structure",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:neuroscience.fundamentals.neuroplasticity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:neuroscience.fundamentals.synapses",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:physics.measurement.si-units",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:physics.mechanics.constant-acceleration",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:physics.mechanics.energy-conservation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:physics.mechanics.newtons-second-law",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:physics.mechanics.uniform-motion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:physics.oscillations.simple-pendulum",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:quantum.fundamentals.entanglement",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:quantum.fundamentals.measurement",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:quantum.fundamentals.quantum-gates",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:quantum.fundamentals.quantum-states",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:quantum.fundamentals.qubits",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:quantum.fundamentals.superposition",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:robotics.fundamentals.actuators",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:robotics.fundamentals.coordinate-systems",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:robotics.fundamentals.feedback-control",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:robotics.fundamentals.kinematics",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:robotics.fundamentals.virtual-robot-simulation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:robotics.fundamentals.virtual-sensors",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:statistics.descriptive.summary",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:statistics.inference.estimation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:statistics.inference.hypothesis-tests",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:statistics.inference.sampling",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:statistics.modeling.correlation-regression",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "path:statistics.probability.distributions",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "all_math_rows",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "invalid_plot_ui",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "plot_recovery",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:line",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:scatter",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:bar",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:histogram",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:vector_2d",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:discrete_sequence",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "chart:synthetic_distribution",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "scenario:OK",
+      "pass_": true,
+      "detail": {
+        "producer": "OK",
+        "renderer": "RENDER_OK",
+        "transport": "",
+        "nodes": "21",
+        "edges": "22",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:OK_EMPTY",
+      "pass_": true,
+      "detail": {
+        "producer": "OK_EMPTY",
+        "renderer": "RENDER_OK",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:OK_TRUNCATED",
+      "pass_": true,
+      "detail": {
+        "producer": "OK_TRUNCATED",
+        "renderer": "RENDER_OK",
+        "transport": "",
+        "nodes": "1",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:UNKNOWN_CONCEPT",
+      "pass_": true,
+      "detail": {
+        "producer": "UNKNOWN_CONCEPT",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:INVALID_INPUT",
+      "pass_": true,
+      "detail": {
+        "producer": "INVALID_INPUT",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:UNSUPPORTED_SCHEMA",
+      "pass_": true,
+      "detail": {
+        "producer": "UNSUPPORTED_SCHEMA",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:INVALID_SNAPSHOT",
+      "pass_": true,
+      "detail": {
+        "producer": "INVALID_SNAPSHOT",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:INTERNAL_VALIDATION_ERROR",
+      "pass_": true,
+      "detail": {
+        "producer": "INTERNAL_VALIDATION_ERROR",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:STALE",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "",
+        "transport": "STALE",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:MISSING",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "",
+        "transport": "MISSING",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:REJECTED",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "",
+        "transport": "REJECTED",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:LOADING",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "",
+        "transport": "LOADING",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:OFFLINE",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "",
+        "transport": "OFFLINE",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:TRANSPORT_ERROR",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "",
+        "transport": "TRANSPORT_ERROR",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:RENDER_TRUNCATED",
+      "pass_": true,
+      "detail": {
+        "producer": "OK",
+        "renderer": "RENDER_TRUNCATED",
+        "transport": "",
+        "nodes": "1",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:BAD_GRAPH",
+      "pass_": true,
+      "detail": {
+        "producer": "OK",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:BAD_PLOT",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:DUPLICATE_JSON",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:OVERSIZE_JSON",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:UNSAFE_NUMBER",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:FORMULA",
+      "pass_": true,
+      "detail": {
+        "producer": "",
+        "renderer": "RENDER_REJECTED",
+        "transport": "",
+        "nodes": "0",
+        "edges": "0",
+        "points": "0"
+      }
+    },
+    {
+      "name": "scenario:RECOVER",
+      "pass_": true,
+      "detail": {
+        "producer": "OK",
+        "renderer": "RENDER_OK",
+        "transport": "",
+        "nodes": "21",
+        "edges": "22",
+        "points": "0"
+      }
+    },
+    {
+      "name": "graph_bound:320",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "theme_retains_graph:320",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "graph_bound:768",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "theme_retains_graph:768",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "graph_bound:1440",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "theme_retains_graph:1440",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "name": "zoom_2x_emulated:/",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/library",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/disciplines/mathematics",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/concepts/aerospace.fundamentals.aerodynamics",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/graph?scope=pinned",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/search",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/learning-paths",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/visualizations",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/provenance",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/about",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/system-states",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "zoom_2x_emulated:/invalid/unknown-route",
+      "pass_": true,
+      "detail": {
+        "scroll": 320,
+        "width": 320,
+        "dpr": 2
+      }
+    },
+    {
+      "name": "javascript_errors",
+      "pass_": true,
+      "detail": []
+    }
+  ],
+  "complete": true
+}

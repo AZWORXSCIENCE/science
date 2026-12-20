@@ -1,0 +1,32 @@
+{
+  "method": "Chrome AX tree and keyboard automation, not manual screen reader",
+  "checks": {
+    "320:tab_enters_node": true,
+    "320:node_pressed": true,
+    "320:escape_clears": true,
+    "320:tab_exits_svg": true,
+    "320:shift_tab_returns": true,
+    "320:ax_landmarks": true,
+    "320:ax_table": true,
+    "320:ax_node_name": true,
+    "320:mobile_focus_return": true,
+    "320:search_keyboard": true,
+    "320:filter_keyboard": true,
+    "320:focus_after_route": true,
+    "320:live_status": true,
+    "320:reduced_motion": true,
+    "1440:tab_enters_node": true,
+    "1440:node_pressed": true,
+    "1440:escape_clears": true,
+    "1440:tab_exits_svg": true,
+    "1440:shift_tab_returns": true,
+    "1440:ax_landmarks": true,
+    "1440:ax_table": true,
+    "1440:ax_node_name": true,
+    "1440:search_keyboard": true,
+    "1440:filter_keyboard": true,
+    "1440:focus_after_route": true,
+    "1440:live_status": true,
+    "1440:reduced_motion": true
+  }
+}
