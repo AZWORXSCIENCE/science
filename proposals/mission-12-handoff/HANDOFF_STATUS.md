@@ -1,0 +1,5 @@
+# Mission 12 — normalized research and design readiness
+Both lanes RESERVED. Research-only technical normalization authorized; not actual frontend or renderer implementation. No deployment, merge authorization inferred, license, scientific sign-off or security certification.
+Web and Visualization proposed nine-file handoffs normalized. Source pin correction and exact file registry complete; original ZIPs preserved. Shared visualization contract SHA-256: 236f05221bb3128f785f775ad209d43485725948f69949eaad9cf0444c7b76be. 28 local proposal checks passed; 29 application acceptance cases NOT_RUN. 
+Outstanding external sources: W3C accessibility, SVG, JSON Schema, pinned framework options, rendering/benchmark methodology, browser security. Gemini must perform targeted supplemental research with exact sources. No prompt generated until founder asks.
+Stitch page/component handoff ready for review; AI Studio synthetic fixture interaction handoff ready for review. No design artifacts yet produced by either tool. Review supplemental research and external designs, then obtain explicit implementation approval. Do not change central registry or activation status.
