@@ -1,0 +1,9 @@
+# Founder authorization — Mission 12 reserved engineering archive (2026-12-20)
+
+Founder was asked whether to merge the three PRs as an internal candidate that stays RESERVED (no activation/deployment; all unpassed gates remain recorded), or leave the PRs draft until all gates pass. Founder explicitly selected: “Merge kandidat internal RESERVED; catat audit manual dan review sebagai pending”.
+
+This decision permits the narrowly scoped administrative merge of Science PR #30, Visualization PR #5 and Web PR #5 at their audited heads. It authorizes archiving the existing Mission 12 candidate directories and their dev dependencies/fixtures/tests/readmes under candidate/mission12; it does not authorize any additional repository implementation, root-package activation, CI deployment, package publication, public service, licensing or changes to reserved registry status. The original proposal and prior evidence remain preserved.
+
+Engineering tests (139 + 43), 363 browser checks, 120 smoke variants, 36 axe scans, 37 browser keyboard/AX checks, and 34 approved internal performance samples passed. See FOLLOWUP_ACCEPTANCE_RESULTS.json and raw evidence. Acceptance status remains 25 PASS / 4 PARTIAL; WEB-08, WEB-09, WEB-10 and VIZ-09 are not passed or waived as certification criteria. Independent scientific and security review PENDING, rights DEFERRED; L0 / NOASSERTION. Mission 11 independent SDK/security gate is not changed by this authorization.
+
+Audited code heads: Visualization cf5cb0c59302c3f8a1ed5b8762285c86f64fbfd0; Web a405a5a83f3d075dcf6d9d11d144c2b7d94855f7. The authorization is not itself evidence that a merge has occurred; verify actual GitHub merge results separately.

@@ -1,0 +1,315 @@
+{
+  "mission": 12,
+  "status": "DRAFT_CANDIDATE_REVIEW_INCOMPLETE",
+  "registry_status": "reserved",
+  "governance": {
+    "validation_level": "L0",
+    "license": "NOASSERTION",
+    "scientific_review": "PENDING",
+    "security_review": "PENDING",
+    "rights_review": "DEFERRED"
+  },
+  "tested_candidates": {
+    "visualization": "abf6c2979ff29d5d1fa91967a5e462c0bb73efc1",
+    "web": "4e06645243bed53b074a221ae028ef03c0e73a0a"
+  },
+  "contract_sha256": "236f05221bb3128f785f775ad209d43485725948f69949eaad9cf0444c7b76be",
+  "snapshot_canonical_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+  "snapshot_raw_sha256": "4d44c897b7fa207f9b8e656078634713aa57f2cde872ef89b89c0c29aa1ed6a2",
+  "cases": [
+    {
+      "id": "WEB-01",
+      "objective": "Accessible page inventory and navigation",
+      "fixture": "10-route inventory; desktop/mobile mock fixtures",
+      "procedure": "Open every route, navigate via keyboard, browser back/forward and invalid route",
+      "pass_criterion": "All ten reachable; logical headings, named navigation and accessible not-found",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "120 Chromium route loads across widths/locales/themes; keyboard skip link, menu, graph selection, history back/forward; accessible not-found route rendered."
+    },
+    {
+      "id": "WEB-02",
+      "objective": "Pinned discipline and concept metadata",
+      "fixture": "trusted 16/96/188 baseline plus missing/stale fixture",
+      "procedure": "Compare catalog IDs and ownership to pinned snapshot and switch stale fixture",
+      "pass_criterion": "Exact IDs and structural counts, missing/stale distinctly labeled, no invented metadata",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Exact 16/96/188 snapshot and ownership plus stale API status verified; stale real catalog UI transition not exercised."
+    },
+    {
+      "id": "WEB-03",
+      "objective": "Read-only API contract integration",
+      "fixture": "pinned OpenAPI and local adapter; invalid query and non-GET",
+      "procedure": "Exercise four GET endpoints, parameter limits, denied non-GET",
+      "pass_criterion": "Contract conformance; no mutations or external host",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Four in-process GET routes exercised; invalid bounds, stale, unknown routes and non-GET rejected. No live API connection claimed."
+    },
+    {
+      "id": "WEB-04",
+      "objective": "Search with deterministic results",
+      "fixture": "same metadata with permuted ingestion order, ties, unknown and non-ASCII input",
+      "procedure": "Run repeated exact ID and normalized label search in both locales",
+      "pass_criterion": "Same ordered IDs under stable tie-break; unknown returns explicit empty",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Stable search order under ingestion permutation, exact ID, NFKC compatibility characters, unknown input, control rejection, no invented-label search."
+    },
+    {
+      "id": "WEB-05",
+      "objective": "Prerequisite and learning path view",
+      "fixture": "producer learning_order and prerequisite/dependent results",
+      "procedure": "Compare ordered IDs and edge direction against producer response",
+      "pass_criterion": "Exact order and direction; structural/non-curriculum notice",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "114 query digest vectors, topological order tests and both path routes loaded; actual browser list/edge rows not exhaustively compared with every producer response."
+    },
+    {
+      "id": "WEB-06",
+      "objective": "Exact provenance and L0/NOASSERTION",
+      "fixture": "source ref/revision/path/blob/digest and L0 NOASSERTION",
+      "procedure": "Inspect UI provenance and synthetic badge; inject mismatching digest",
+      "pass_criterion": "Every source field shown or explicitly unavailable; mismatches rejected",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Exact source ownership and all source fields included in pinned detail; digest/provenance tampering rejected. Full field-by-field visual inspection not completed."
+    },
+    {
+      "id": "WEB-07",
+      "objective": "Empty, missing, truncated and error states",
+      "fixture": "all 8 producer statuses plus transport/loading/stale/missing",
+      "procedure": "Render each independently",
+      "pass_criterion": "Meaningful distinct visible/announced states; no false OK",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "All eight producer status contracts tested; separate state reference page rendered, but every transport condition has not been induced in the real UI."
+    },
+    {
+      "id": "WEB-08",
+      "objective": "English/Indonesian locale parity",
+      "fixture": "EN/ID translation inventory and missing label",
+      "procedure": "Navigate all routes, switch locales, compare keys",
+      "pass_criterion": "All UI strings parity; stable IDs unchanged; missing source translations explicit",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "EN/ID dictionary key parity and missing-source-label fallback tested. Some diagnostic/UI prose remains English; complete string audit open."
+    },
+    {
+      "id": "WEB-09",
+      "objective": "Responsive layouts and theme",
+      "fixture": "320, 768, 1440 CSS px; light dark system",
+      "procedure": "Inspect all routes and zoom 200%; toggle themes",
+      "pass_criterion": "No unintended overflow/clipping; theme works without losing state",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "120 route/width/theme/locale checks clean at 320/390/768/1440; System theme keyboard check passed. Explicit native 200% zoom and physical devices still open."
+    },
+    {
+      "id": "WEB-10",
+      "objective": "Keyboard, focus and screen reader checks",
+      "fixture": "keyboard and screen reader desktop/mobile",
+      "procedure": "Navigate search, filter, graph, dialogs and focus return",
+      "pass_criterion": "No trap; logical focus, names, roles, announced states; manual evidence",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "36 axe scans and 10 keyboard checks passed; independent desktop/mobile screen reader and comprehensive keyboard checks remain manual."
+    },
+    {
+      "id": "WEB-11",
+      "objective": "Reduced motion and performance bounds",
+      "fixture": "reduced motion preference and max-bound fixtures",
+      "procedure": "Disable motion; measure cold local load and interaction on recorded reference device",
+      "pass_criterion": "No required motion; record measured performance and compare pre-approved budget; no unmeasured pass",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Reduced-motion preference enabled in browser harness, timings recorded as diagnostics, preapproved reference-device budget absent; no performance pass."
+    },
+    {
+      "id": "WEB-12",
+      "objective": "Local-only preview, no tracking or mutation",
+      "fixture": "offline network instrumentation and mutation attempt",
+      "procedure": "Load local preview, navigate all pages, inspect network/storage",
+      "pass_criterion": "No remote requests/credentials/tracking/mutation; loopback only",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Local loopback preview; no external requests in 120 checks, CSP, read-only mutation rejection. No deploy."
+    },
+    {
+      "id": "VIZ-01",
+      "objective": "Versioned visualization contract",
+      "fixture": "exact schema digest and valid/invalid fixtures",
+      "procedure": "Validate contracts and mutate required fields",
+      "pass_criterion": "Valid accepted; invalid rejected; upstream schema resolved offline",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Byte-pinned exact proposal and upstream schemas; offline generated validators; schema mutation tests."
+    },
+    {
+      "id": "VIZ-02",
+      "objective": "Pinned graph IDs and edge direction",
+      "fixture": "producer ordered IDs, edges, provenance; reversed edge",
+      "procedure": "Render and compare original ID/edge subsets; inject invented/reversed edge",
+      "pass_criterion": "No reversal, reordering or invention; invalid rejected",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Pinned full producer exact replay and 96/188 output; invented/reversed data rejected."
+    },
+    {
+      "id": "VIZ-03",
+      "objective": "Deterministic layout and ordering",
+      "fixture": "identical input repeated; stable deterministic ordering",
+      "procedure": "Render twice within same renderer version, compare coordinate/layout IDs",
+      "pass_criterion": "Identical results; deterministic tie-break; no random layout",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Layout and identity deterministic repeat test, stable ordering."
+    },
+    {
+      "id": "VIZ-04",
+      "objective": "Graph truncation/empty states",
+      "fixture": "OK_EMPTY, OK_TRUNCATED, unknown/error and render truncation",
+      "procedure": "Render each status and enforce smaller visible bound",
+      "pass_criterion": "Correct text/empty diagnostic; producer and renderer statuses independent",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Independent producer/render statuses, empty/truncated/unknown and renderer rejection tested; exhaustive eight-status rendering inspection open."
+    },
+    {
+      "id": "VIZ-05",
+      "objective": "Synthetic mathematical plot reference values",
+      "fixture": "linear/quadratic/sin/cos analytic reference points, null gaps",
+      "procedure": "Compare generated numeric samples with independent expected values",
+      "pass_criterion": "Absolute error <=1e-9 within declared bounded domain; null breaks line",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Analytic plot numeric tests including all four allowlisted functions and null breaks; max sample count and rejection of out-of-bound outputs."
+    },
+    {
+      "id": "VIZ-06",
+      "objective": "Units, labels and legend",
+      "fixture": "axis units, series label, declarative data",
+      "procedure": "Render each supported chart and compare input labels/units",
+      "pass_criterion": "Exact text, units and legend; no implied conversions",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Exact axis labels/units/series core fixture, visible plot description and vector/bar fixes. Full visual verification of every supported declarative chart remains open."
+    },
+    {
+      "id": "VIZ-07",
+      "objective": "Textual/table equivalents",
+      "fixture": "graph/learning order and chart with nulls",
+      "procedure": "Compare actual displayed table/list to graphic and data rows",
+      "pass_criterion": "Equivalent ordered IDs, directed edges and points including gaps",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Core synchronized alternative rows; actual graph, path and plot alternatives present. Exhaustive browser row-by-row equivalence inspection open."
+    },
+    {
+      "id": "VIZ-08",
+      "objective": "Keyboard and non-color cues",
+      "fixture": "keyboard-only focus, zoom/reset, non-color state",
+      "procedure": "Perform selection, reset, navigation and escape",
+      "pass_criterion": "Keyboard equivalents; visible focus, cues beyond hue",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Keyboard node selection and navigation passed; full pan/zoom/reset/non-color interaction review not performed."
+    },
+    {
+      "id": "VIZ-09",
+      "objective": "Contrast and reduced motion",
+      "fixture": "each theme, reduced motion, contrast samples",
+      "procedure": "Measure applicable WCAG contrast and operate reduced-motion mode",
+      "pass_criterion": "Applicable WCAG 2.2 AA criteria met; independent/manual evidence pending",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "36 automated axe checks clean after dark contrast and scroll-focus changes. Manual WCAG 2.2 AA checks remain open."
+    },
+    {
+      "id": "VIZ-10",
+      "objective": "Responsive viewport bounds",
+      "fixture": "320/768/1440px, max graph/plot and zoom",
+      "procedure": "Resize and pan; measure bounds on recorded devices",
+      "pass_criterion": "No uncontrolled overflow, render stays bounded, text alternative usable",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Responsive viewport automation and maximum bounded core rendering passed; physical reference device and pan/zoom stress review open."
+    },
+    {
+      "id": "VIZ-11",
+      "objective": "Invalid/oversize input rejected",
+      "fixture": "invalid schemas, payload 1,000,001 bytes, duplicate keys, NaN, unbounded samples/params",
+      "procedure": "Run malformed/oversize inputs before layout",
+      "pass_criterion": "Fail closed with safe diagnostics; no partial misleading graphic",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Rejects malformed/oversized JSON, duplicate keys, nonfinite/unsafe numbers, invalid domains, samples and evaluation bounds; no getter access in rejected layout."
+    },
+    {
+      "id": "VIZ-12",
+      "objective": "No remote data or code execution",
+      "fixture": "malicious labels, formula strings, URLs and network monitoring",
+      "procedure": "Render as text or reject; run offline; inspect network",
+      "pass_criterion": "No arbitrary execution, external fetch, unsafe markup or credentials",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Formula execution rejected, labels remain data, offline local browser monitor zero external requests, runtime visualization has no npm dependencies."
+    },
+    {
+      "id": "X12-01",
+      "objective": "Web uses exact visualization contract",
+      "fixture": "exact visualization proposal digest, mismatch fixture",
+      "procedure": "Web consumes owner interface; attempt mismatched schema digest",
+      "pass_criterion": "Matching version works; mismatch fails closed, no duplicate engine",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Web verifies exact independent contract digest and snapshot/API fixture integrity; mismatch rejected; shared visualization imports."
+    },
+    {
+      "id": "X12-02",
+      "objective": "Metadata, source identity and producer status preserved",
+      "fixture": "exact producer bytes, identity and status; synthetic fixture",
+      "procedure": "Compare input and presented/returned source identity and classifications",
+      "pass_criterion": "Producer unchanged; no status substitution or claim inflation",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "114 independent Python reference digests verified; trusted producer unchanged even on renderer-only rejection; full field-by-field Web presentation audit remains open."
+    },
+    {
+      "id": "X12-03",
+      "objective": "Accessibility and keyboard integration",
+      "fixture": "embedded graph + screen reader, navigation and keyboard",
+      "procedure": "Operate as part of Web page including focus return",
+      "pass_criterion": "No focus traps; semantic equivalents remain accessible",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "10 keyboard interactions and 36 axe scans clean; screen reader and complete focus/interaction audit still pending."
+    },
+    {
+      "id": "X12-04",
+      "objective": "Bounded rendering and error behavior",
+      "fixture": "max allowed, oversized and malformed graph/plot",
+      "procedure": "Run all from integrated Web view",
+      "pass_criterion": "Bounded or explicit rejection/truncation; safe diagnostic and recoverable UI",
+      "status": "PARTIAL",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Core bounded render tests and Web integration/truncation/fail-closed tests; not every malformed case injected through integrated UI."
+    },
+    {
+      "id": "X12-05",
+      "objective": "Local preview with no public deployment",
+      "fixture": "loopback-only build and offline/network logs",
+      "procedure": "Start local preview; inspect requests and hosts",
+      "pass_criterion": "No public deployment, telemetry, mutation, or remote runtime calls",
+      "status": "PASS",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed.",
+      "observed_evidence": "Loopback-only build and preview, no external network in tested routes, no deployments or activation."
+    }
+  ],
+  "counts": {
+    "PASS": 12,
+    "PARTIAL": 17
+  }
+}
