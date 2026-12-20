@@ -1,0 +1,360 @@
+{
+  "axe": [
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/library",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 24
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/graph",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 31
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/graph?scope=pinned",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 31
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/search",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/learning-paths",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 29
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/visualizations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/provenance",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "route": "/system-states",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 24
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/library",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 24
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/graph",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 31
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/graph?scope=pinned",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 31
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/search",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/learning-paths",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 29
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/visualizations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/provenance",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 27
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "route": "/system-states",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 24
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/library",
+      "violations": [],
+      "incomplete": [],
+      "passes": 24
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/graph",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 31
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/graph?scope=pinned",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 30
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/search",
+      "violations": [],
+      "incomplete": [],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/learning-paths",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/visualizations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/provenance",
+      "violations": [],
+      "incomplete": [],
+      "passes": 26
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/system-states",
+      "violations": [],
+      "incomplete": [],
+      "passes": 24
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/library",
+      "violations": [],
+      "incomplete": [],
+      "passes": 24
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/graph",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 31
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/graph?scope=pinned",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 30
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/search",
+      "violations": [],
+      "incomplete": [],
+      "passes": 25
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/learning-paths",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/visualizations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/provenance",
+      "violations": [],
+      "incomplete": [],
+      "passes": 26
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/system-states",
+      "violations": [],
+      "incomplete": [],
+      "passes": 24
+    }
+  ],
+  "keyboard": {
+    "system_theme": true,
+    "skip_link_focus": true,
+    "skip_link_main": true,
+    "menu_open": true,
+    "menu_escape_focus": true,
+    "navigation_focus": true,
+    "graph_keyboard_select": true,
+    "back": true,
+    "forward": true,
+    "plot_math": true
+  }
+}
